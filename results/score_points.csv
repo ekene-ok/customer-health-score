@@ -1,0 +1,10 @@
+flag,signal,coefficient,points_subtracted,tier
+no_telemetry,No telemetry shared,0.98,10,Tier 1 (all accounts)
+sentiment_red,CSM sentiment red,1.03,10,Tier 1 (all accounts)
+ticket_spike,3+ severe tickets in 90 days,0.82,8,Tier 1 (all accounts)
+sentiment_amber,CSM sentiment amber,0.765,8,Tier 1 (all accounts)
+low_utilization,Utilization under 50%,0.613,6,Tier 2 (telemetry)
+usage_declining,Usage down 10%+ in 90 days,0.603,6,Tier 2 (telemetry)
+champion_left,Champion left,0.502,5,Tier 1 (all accounts)
+no_exec_meeting,No exec meeting in 90 days,0.317,3,Tier 1 (all accounts)
+payment_late,Payment 30+ days late,-0.262,0,Tier 1 (all accounts)

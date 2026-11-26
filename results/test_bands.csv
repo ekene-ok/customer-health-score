@@ -1,0 +1,4 @@
+band,accounts,churn_rate,churned_arr
+At risk,133,0.353,3664700.0
+Watch,194,0.165,2776500.0
+Healthy,363,0.055,1816100.0
