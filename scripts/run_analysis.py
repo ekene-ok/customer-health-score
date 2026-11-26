@@ -52,7 +52,7 @@ def main():
     for t in ["signal_validation", "telemetry_gap", "expansion_signal"]:
         con.execute(f"SELECT * FROM {t}").df().to_csv(RES / f"{t}.csv", index=False)
 
-    df = con.execute("SELECT v.*, l.legacy_score FROM account_view v JOIN legacy_score l USING (account_id)").df()
+    df = con.execute("SELECT v.*, l.legacy_score FROM account_view v JOIN legacy_score l USING (account_id) ORDER BY account_id").df()
     for f in FLAGS + ["churned", "expanded"]:
         df[f] = df[f].astype(bool)
 
