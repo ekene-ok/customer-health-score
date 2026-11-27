@@ -1,6 +1,37 @@
 # Customer Health Score: Does Our Score Warn Us About Churn in Time to Act?
 
-A customer health score for Larkline, a fictional enterprise workflow software company that sells both SaaS and self-managed subscriptions. It defines the signals, tests whether they predict churn and expansion 120 days before renewal, turns them into a points score a CS platform can hold, and maps each signal to a call to action.
+**In one line:** a new customer health score spots far more of the customers who later leave, by using signals every customer has instead of product usage alone.
+
+A health score tells the customer success team which customers are at risk of leaving, so they can step in before renewal. Larkline, a fictional software company, scores customers on product usage only. But many customers run the software on their own servers and don't share usage data, so they all get a neutral score. **Does the score warn the team in time, and can a better one do more?**
+
+## What I found
+
+- **The new score catches 45% of the revenue that later leaves, up from 26%,** when the team focuses on the riskiest 20% of customers
+- **Not sharing usage data is itself a warning sign.** Those customers leave at 21%, twice the rate of customers who share it, and the current score can't see them
+- **The risk groups mean what they say:** "At risk" customers left at 35%, "Watch" at 16% and "Healthy" at 6%
+- **Using more than they pay for signals growth:** those customers expanded 71% of the time
+
+![The new score puts 45% of churned ARR in front of CS, up from 26%](charts/01_churned_arr_in_view.png)
+
+**How to read it:** both bars ask the same question: if the team works the riskiest 20% of customers, how much of the revenue that later leaves do they see? The new score sees far more.
+
+![Self-managed accounts that share no telemetry churn twice as often](charts/02_telemetry_gap.png)
+
+## Why it matters
+
+The new score puts an extra $3.09M a year of at-risk revenue in front of the team. If they save 20% to 40% of it (an assumption), that's $0.6M to $1.2M a year kept.
+
+## Words used here
+
+- **Churn:** customers who don't renew
+- **ARR (annual recurring revenue):** what customers pay per year
+- **CS (customer success):** the team that helps customers succeed and renew
+- **Telemetry:** usage data the software sends back to the company
+
+<details>
+<summary><b>The full analysis: method, detail and how to run it</b> (for technical readers)</summary>
+
+## Tools and data
 
 Built in **DuckDB SQL**, with Python for the data generation, scoring model, bootstrap and charts.
 
@@ -19,10 +50,6 @@ Larkline's current health score uses product usage only. Most self-managed custo
 - **One signal was dropped.** Late payment adds no warning once the other signals are known, so it scores 0 points and goes to Finance's non-payment process instead
 
 ## Charts
-
-![The new score puts 45% of churned ARR in front of CS, up from 26%](charts/01_churned_arr_in_view.png)
-
-![Self-managed accounts that share no telemetry churn twice as often](charts/02_telemetry_gap.png)
 
 ![At-risk accounts churned at 6 times the rate of healthy ones](charts/03_churn_by_band.png)
 
@@ -83,3 +110,5 @@ pytest tests
 | `tests/` | Reproducibility and result checks |
 
 All companies, accounts and figures are fictional. The data is synthetic.
+
+</details>
