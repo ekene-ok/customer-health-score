@@ -11,11 +11,17 @@ A health score tells the customer success team which customers are at risk of le
 - **The risk groups mean what they say:** "At risk" customers left at 35%, "Watch" at 16% and "Healthy" at 6%
 - **Using more than they pay for signals growth:** those customers expanded 71% of the time
 
-![The new score puts 45% of churned ARR in front of CS, up from 26%](charts/01_churned_arr_in_view.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/01_churned_arr_in_view_dark.png">
+  <img alt="The new score puts 45% of churned ARR in front of CS, up from 26%" src="charts/01_churned_arr_in_view.png">
+</picture>
 
 **How to read it:** both bars ask the same question: if the team works the riskiest 20% of customers, how much of the revenue that later leaves do they see? The new score sees far more.
 
-![Self-managed accounts that share no telemetry churn twice as often](charts/02_telemetry_gap.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/02_telemetry_gap_dark.png">
+  <img alt="Self-managed accounts that share no telemetry churn twice as often" src="charts/02_telemetry_gap.png">
+</picture>
 
 ## Why it matters
 
@@ -51,9 +57,15 @@ Larkline's current health score uses product usage only. Most self-managed custo
 
 ## Charts
 
-![At-risk accounts churned at 6 times the rate of healthy ones](charts/03_churn_by_band.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/03_churn_by_band_dark.png">
+  <img alt="At-risk accounts churned at 6 times the rate of healthy ones" src="charts/03_churn_by_band.png">
+</picture>
 
-![Accounts using more than their licence expanded 6 times as often](charts/04_expansion_signal.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/04_expansion_signal_dark.png">
+  <img alt="Accounts using more than their licence expanded 6 times as often" src="charts/04_expansion_signal.png">
+</picture>
 
 ## The score
 

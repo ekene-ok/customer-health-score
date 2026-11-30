@@ -25,6 +25,7 @@ def main():
     bs.hbar(ax, ["Two-tier score", "Usage-only score"], [new, old], {0}, pct, C, xmax=100,
             sublabels=["new: works without telemetry", "today: no telemetry scores 50"])
     bs.credit(fig, SRC)
+    bs.note_after(ax, pct(new), f"{round(new) / round(old):.1f} times today's score")
     bs.save(fig, OUT / "01_churned_arr_in_view.png")
 
     # 2. Telemetry gap
