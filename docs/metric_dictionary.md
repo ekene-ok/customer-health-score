@@ -20,6 +20,10 @@ One definition per metric, one source of truth for each, so dashboards, the CS p
 | Health band | At risk (77 or below), Watch (78 to 86), Healthy (87 and above) | CS platform scorecard | Daily | CS Ops | CTAs, capacity planning |
 | Churned | Subscription not renewed by 30 days after the renewal date | Billing system | Monthly | Finance | Score validation |
 | Expanded | Renewed at 10% or more above prior ARR | Billing system | Monthly | Finance | Expansion signal validation |
+| GRR (gross revenue retention) | ARR renewed from a cohort, excluding expansion, divided by the cohort's starting ARR | Billing system | Monthly | Finance | Retention reporting, QBRs |
+| NRR (net revenue retention) | ARR renewed from a cohort including expansion, divided by the cohort's starting ARR | Billing system | Monthly | Finance | Retention reporting, QBRs |
+| Early-warning catch rate | Share of churned accounts that were flagged At risk at the snapshot (120 days before renewal) | CS platform scorecard plus billing | Quarterly | CS Ops | Score review |
+| Early-warning hit rate | Share of accounts flagged At risk that went on to churn; always reported next to the catch rate | CS platform scorecard plus billing | Quarterly | CS Ops | Score review, CS capacity |
 
 ## Rules
 - A metric changes definition only through CS Ops, with the change logged here and dated

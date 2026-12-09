@@ -10,6 +10,7 @@ A health score tells the customer success team which customers are at risk of le
 - **Not sharing usage data is itself a warning sign.** Those customers leave at 21%, twice the rate of customers who share it, and the current score can't see them
 - **The risk groups mean what they say:** "At risk" customers left at 35%, "Watch" at 16% and "Healthy" at 6%
 - **Using more than they pay for signals growth:** those customers expanded 71% of the time
+- **A 90% early-warning target needs a partner measure.** The score flags accounts 120 days before renewal. Its "At risk" group is 19% of accounts and holds 48% of those that later left. To flag 90% of them, it would have to flag 77% of all accounts, and only 17% of those would actually leave
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/01_churned_arr_in_view_dark.png">
@@ -23,6 +24,13 @@ A health score tells the customer success team which customers are at risk of le
   <img alt="Self-managed accounts that share no telemetry churn twice as often" src="charts/02_telemetry_gap.png">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/05_early_warning_tradeoff_dark.png">
+  <img alt="Flagging 90% of churned accounts early would mean flagging 77% of all accounts" src="charts/05_early_warning_tradeoff.png">
+</picture>
+
+**How to read it:** the grey bars show how many of all accounts get flagged, and the coloured bars how many of the accounts that later left were among them. A target on the coloured bar alone can be hit by flagging almost everyone.
+
 ## Why it matters
 
 The new score puts an extra $3.09M a year of at-risk revenue in front of the team. If they save 20% to 40% of it (an assumption), that's $0.6M to $1.2M a year kept.
@@ -33,6 +41,7 @@ The new score puts an extra $3.09M a year of at-risk revenue in front of the tea
 - **ARR (annual recurring revenue):** what customers pay per year
 - **CS (customer success):** the team that helps customers succeed and renew
 - **Telemetry:** usage data the software sends back to the company
+- **GRR and NRR (gross and net revenue retention):** the share of last year's ARR kept, before and after customers expanded
 
 <details>
 <summary><b>The full analysis: method, detail and how to run it</b> (for technical readers)</summary>
@@ -91,6 +100,35 @@ Each signal's call to action, owner and deadline are in [docs/signal_playbooks.m
 
 Over six months of renewals, the new score puts an extra **$1.54M** of later-churned ARR in front of CS (about $3.09M a year). If CS keeps 20% to 40% of the at-risk ARR it works (an assumption, not a result), that is **$0.6M to $1.2M a year in retained ARR**, from rules any CS platform scorecard can hold.
 
+## Retention reporting
+
+GRR and NRR for every 2026 renewal, from `scripts/retention_metrics.py`. GRR counts only ARR lost to churn, because the data has no downgrades. The data records whether an account expanded, not by how much, so each expansion is sized at 15% to 40% of its ARR (seeded). That makes NRR an estimate; GRR comes straight from the data.
+
+| Cohort | Accounts | Starting ARR | Churned ARR | Expansion ARR (estimated) | GRR | NRR |
+|---|---|---|---|---|---|---|
+| All 2026 renewals | 1,400 | $120.6M | $16.36M | $4.98M | 86.4% | 90.6% |
+| Q1 2026 | 348 | $28.7M | $4.06M | $1.27M | 85.8% | 90.2% |
+| Q2 2026 | 362 | $29.6M | $4.04M | $1.03M | 86.3% | 89.8% |
+| Q3 2026 | 341 | $30.9M | $4.89M | $1.44M | 84.2% | 88.8% |
+| Q4 2026 | 349 | $31.5M | $3.37M | $1.25M | 89.3% | 93.3% |
+| Enterprise | 489 | $80.4M | $9.09M | $3.30M | 88.7% | 92.8% |
+| Mid-market | 911 | $40.2M | $7.28M | $1.69M | 81.9% | 86.1% |
+
+Mid-market keeps less than Enterprise on both measures (81.9% against 88.7% GRR), which is where the score's riskiest accounts sit. At 86.4% GRR and 90.6% NRR overall, this fictional company sits well below common SaaS targets such as 95% and 110%.
+
+## Early-warning check
+
+Every signal is read 120 days before renewal, so every flag comes at least 90 days early. On the held-back July to December renewals:
+
+| Score | Rule | Accounts flagged | Churned accounts caught | Flagged accounts that churned |
+|---|---|---|---|---|
+| New score | at-risk band (riskiest 20% in training) | 19% | 48% | 35% |
+| New score | lowest cutoff that flags 90% of churned accounts | 77% | 91% | 17% |
+| Current usage-only score | at-risk band (riskiest 20% in training) | 52% | 75% | 20% |
+| Current usage-only score | lowest cutoff that flags 90% of churned accounts | 74% | 91% | 18% |
+
+A target such as "90% of churned accounts flagged 90 days ahead" is easy to hit by flagging nearly everyone, and the CS team would soon ignore the flags. It needs a partner measure: the share of flagged accounts that actually leave, and a cap on how many accounts CS can work. For this book, the honest pairing is the At risk band (catches about half of churned accounts, a third of flagged accounts leave) plus the Watch band for lighter-touch follow-up. The current usage-only score's "at risk" group is large because it rates every account without usage data as neutral, so many accounts tie at the cutoff.
+
 ## Method
 
 1. **Data:** 1,400 accounts renewing across 2026, with signals captured 120 days before each renewal. The data is synthetic, generated with planted effects (see `scripts/generate_data.py`)
@@ -105,6 +143,7 @@ Over six months of renewals, the new score puts an extra **$1.54M** of later-chu
 pip install -r requirements.txt
 python scripts/generate_data.py
 python scripts/run_analysis.py
+python scripts/retention_metrics.py
 python scripts/make_charts.py
 pytest tests
 ```
@@ -116,7 +155,8 @@ pytest tests
 | `scripts/generate_data.py` | Synthetic accounts, signals and renewal outcomes (fixed seed) |
 | `sql/` | Load, flag, signal validation, telemetry gap, expansion signal and the current usage-only score |
 | `scripts/run_analysis.py` | Fits the points, sets bands, runs the held-back test and bootstrap |
-| `scripts/make_charts.py` | The four charts |
+| `scripts/retention_metrics.py` | GRR and NRR by cohort, and the early-warning check |
+| `scripts/make_charts.py` | The five charts |
 | `results/` | Every table the README quotes |
 | `docs/` | Metric dictionary and signal playbooks |
 | `tests/` | Reproducibility and result checks |
