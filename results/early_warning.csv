@@ -1,0 +1,5 @@
+score,cutoff,share_of_accounts_flagged,share_of_churned_flagged,share_of_flagged_that_churned,accounts_flagged,rule
+health_score,77.0,0.193,0.475,0.353,133,at-risk band (riskiest 20% in training)
+health_score,92.0,0.772,0.909,0.169,533,lowest cutoff that flags 90% of churned accounts
+legacy_score,50.0,0.523,0.747,0.205,361,at-risk band (riskiest 20% in training)
+legacy_score,67.8,0.741,0.909,0.176,511,lowest cutoff that flags 90% of churned accounts
