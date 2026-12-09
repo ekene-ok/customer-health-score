@@ -61,6 +61,18 @@ def main():
             sublabels=[f"{e.accounts.iloc[0]} accounts", f"{e.accounts.iloc[1]} accounts"])
     bs.credit(fig, SRC)
     bs.save(fig, OUT / "04_expansion_signal.png")
+
+    # 5. What a 90% early-warning target costs
+    w = pd.read_csv(RES / "early_warning.csv").query("score == 'health_score'").reset_index(drop=True)
+    tgt = w.iloc[1]
+    fig, ax = bs.chart(height=3.6, label_in=2.3)
+    bs.titles(fig, f"Flagging 90% of churned accounts early would mean flagging {tgt.share_of_accounts_flagged:.0%} of all accounts",
+              "Share of all accounts flagged, and of churned accounts caught, July to December renewals")
+    bs.paired_hbar(ax, ["At-risk band", "Cutoff set to catch 90%"], list(w.share_of_accounts_flagged),
+                   list(w.share_of_churned_flagged), {1}, lambda v: f"{v:.0%}", C,
+                   names=("All accounts", "Churned"))
+    bs.credit(fig, SRC)
+    bs.save(fig, OUT / "05_early_warning_tradeoff.png")
     print("charts saved")
 
 
