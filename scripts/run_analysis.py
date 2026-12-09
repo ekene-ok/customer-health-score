@@ -83,6 +83,10 @@ def main():
         return np.where(s <= at_risk_cut, "At risk", np.where(s <= watch_cut, "Watch", "Healthy"))
 
     test["band"] = band(test.health_score)
+    # Account-level scores, for the retention and early-warning checks in scripts/retention_metrics.py
+    keep = ["account_id", "segment", "arr", "renewal_date", "period", "telemetry_shared", "churned", "expanded",
+            "health_score", "legacy_score"]
+    df[keep].assign(band=band(df.health_score)).to_csv(RES / "account_scores.csv", index=False)
     bands = (test.groupby("band")
              .agg(accounts=("account_id", "size"), churn_rate=("churned", "mean"),
                   churned_arr=("arr", lambda s: s[test.loc[s.index, "churned"]].sum()))

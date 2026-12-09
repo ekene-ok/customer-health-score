@@ -1,0 +1,1401 @@
+account_id,segment,arr,renewal_date,period,telemetry_shared,churned,expanded,health_score,legacy_score,band
+ACC-00001,Mid-market,28000.0,2026-05-02,train,False,False,False,67,50.0,At risk
+ACC-00002,Mid-market,40700.0,2026-07-13,test,False,False,False,90,50.0,Healthy
+ACC-00003,Mid-market,30900.0,2026-10-18,test,True,False,False,100,64.0,Healthy
+ACC-00004,Enterprise,194100.0,2026-11-21,test,True,False,False,97,78.0,Healthy
+ACC-00005,Mid-market,39600.0,2026-10-20,test,False,False,False,67,50.0,At risk
+ACC-00006,Mid-market,48100.0,2026-04-04,train,True,False,False,87,57.9,Healthy
+ACC-00007,Mid-market,29900.0,2026-08-31,test,True,False,True,95,84.3,Healthy
+ACC-00008,Mid-market,42500.0,2026-09-02,test,True,False,True,92,49.8,Healthy
+ACC-00009,Mid-market,48800.0,2026-10-25,test,False,True,False,69,50.0,At risk
+ACC-00010,Mid-market,29200.0,2026-02-09,train,True,False,False,94,79.9,Healthy
+ACC-00011,Enterprise,90100.0,2026-03-02,train,True,False,False,94,51.1,Healthy
+ACC-00012,Enterprise,229300.0,2026-10-28,test,True,False,True,68,55.0,At risk
+ACC-00013,Mid-market,23300.0,2026-10-30,test,True,False,False,90,67.0,Healthy
+ACC-00014,Mid-market,56500.0,2026-05-26,train,False,False,False,82,50.0,Watch
+ACC-00015,Enterprise,89600.0,2026-11-29,test,True,False,False,92,59.6,Healthy
+ACC-00016,Mid-market,38300.0,2026-11-21,test,True,False,True,100,83.3,Healthy
+ACC-00017,Mid-market,29900.0,2026-06-13,train,False,False,False,87,50.0,Healthy
+ACC-00018,Mid-market,41500.0,2026-07-24,test,True,True,False,87,70.3,Healthy
+ACC-00019,Mid-market,25500.0,2026-09-14,test,True,False,False,94,52.4,Healthy
+ACC-00020,Mid-market,30100.0,2026-12-06,test,True,False,False,82,51.9,Watch
+ACC-00021,Enterprise,233700.0,2026-10-06,test,True,False,False,84,81.7,Watch
+ACC-00022,Mid-market,75600.0,2026-09-26,test,False,False,False,90,50.0,Healthy
+ACC-00023,Mid-market,89600.0,2026-05-18,train,True,False,False,92,60.6,Healthy
+ACC-00024,Mid-market,28400.0,2026-01-08,train,True,False,True,100,62.7,Healthy
+ACC-00025,Enterprise,95700.0,2026-12-02,test,True,False,True,89,91.8,Healthy
+ACC-00026,Mid-market,31600.0,2026-10-18,test,False,False,False,79,50.0,Watch
+ACC-00027,Mid-market,57700.0,2026-08-08,test,False,False,False,80,50.0,Watch
+ACC-00028,Enterprise,170600.0,2026-05-27,train,False,False,False,82,50.0,Watch
+ACC-00029,Enterprise,75100.0,2026-09-06,test,True,False,False,100,90.3,Healthy
+ACC-00030,Enterprise,148800.0,2026-08-05,test,False,False,False,71,50.0,At risk
+ACC-00031,Enterprise,104400.0,2026-10-08,test,True,False,False,73,52.9,At risk
+ACC-00032,Enterprise,95400.0,2026-08-30,test,True,True,False,84,54.7,Watch
+ACC-00033,Enterprise,375900.0,2026-07-05,test,False,False,False,74,50.0,At risk
+ACC-00034,Mid-market,31800.0,2026-03-09,train,True,False,False,90,58.5,Healthy
+ACC-00035,Enterprise,199500.0,2026-10-21,test,True,True,False,81,67.8,Watch
+ACC-00036,Mid-market,39500.0,2026-03-13,train,True,False,False,90,56.1,Healthy
+ACC-00037,Enterprise,184400.0,2026-12-25,test,False,False,False,90,50.0,Healthy
+ACC-00038,Mid-market,45200.0,2026-05-05,train,False,False,True,82,50.0,Watch
+ACC-00039,Enterprise,110200.0,2026-10-24,test,False,True,False,77,50.0,At risk
+ACC-00040,Enterprise,176700.0,2026-08-09,test,False,False,False,90,50.0,Healthy
+ACC-00041,Mid-market,63600.0,2026-11-10,test,True,False,False,92,64.3,Healthy
+ACC-00042,Mid-market,50000.0,2026-05-28,train,True,False,False,92,75.0,Healthy
+ACC-00043,Enterprise,97300.0,2026-10-03,test,True,False,True,89,72.3,Healthy
+ACC-00044,Mid-market,43100.0,2026-10-22,test,True,True,False,81,48.1,Watch
+ACC-00045,Enterprise,114700.0,2026-10-16,test,False,False,False,79,50.0,Watch
+ACC-00046,Enterprise,194100.0,2026-10-07,test,False,False,False,69,50.0,At risk
+ACC-00047,Mid-market,53100.0,2026-04-09,train,True,False,False,90,56.2,Healthy
+ACC-00048,Mid-market,41200.0,2026-12-25,test,False,False,False,79,50.0,Watch
+ACC-00049,Mid-market,36400.0,2026-01-10,train,False,False,False,82,50.0,Watch
+ACC-00050,Mid-market,17600.0,2026-12-27,test,True,False,False,100,63.3,Healthy
+ACC-00051,Mid-market,65600.0,2026-06-12,train,True,False,False,84,45.8,Watch
+ACC-00052,Mid-market,39600.0,2026-04-01,train,False,False,False,72,50.0,At risk
+ACC-00053,Enterprise,283800.0,2026-10-30,test,True,False,False,70,39.1,At risk
+ACC-00054,Enterprise,272700.0,2026-06-17,train,False,True,False,90,50.0,Healthy
+ACC-00055,Mid-market,57600.0,2026-03-04,train,False,False,False,87,50.0,Healthy
+ACC-00056,Mid-market,42700.0,2026-11-12,test,True,False,False,92,59.9,Healthy
+ACC-00057,Mid-market,18500.0,2026-07-24,test,True,False,True,100,95.0,Healthy
+ACC-00058,Mid-market,31700.0,2026-04-18,train,False,False,False,79,50.0,Watch
+ACC-00059,Enterprise,95500.0,2026-09-22,test,True,False,False,92,62.4,Healthy
+ACC-00060,Mid-market,32300.0,2026-06-22,train,True,False,False,94,51.2,Healthy
+ACC-00061,Mid-market,22700.0,2026-07-03,test,False,False,False,82,50.0,Watch
+ACC-00062,Mid-market,41400.0,2026-09-26,test,True,False,False,87,75.1,Healthy
+ACC-00063,Mid-market,30000.0,2026-11-10,test,True,False,False,100,94.3,Healthy
+ACC-00064,Enterprise,228400.0,2026-03-02,train,True,False,False,76,45.0,At risk
+ACC-00065,Enterprise,116900.0,2026-11-03,test,True,False,False,100,87.3,Healthy
+ACC-00066,Enterprise,711200.0,2026-11-06,test,True,False,False,100,70.5,Healthy
+ACC-00067,Mid-market,47400.0,2026-04-22,train,True,False,False,87,55.5,Healthy
+ACC-00068,Mid-market,87800.0,2026-11-14,test,False,False,True,90,50.0,Healthy
+ACC-00069,Mid-market,40000.0,2026-12-10,test,False,False,False,90,50.0,Healthy
+ACC-00070,Mid-market,22600.0,2026-04-19,train,True,False,False,89,89.0,Healthy
+ACC-00071,Enterprise,202300.0,2026-04-27,train,True,False,False,100,85.9,Healthy
+ACC-00072,Mid-market,85500.0,2026-02-13,train,True,False,False,82,62.4,Watch
+ACC-00073,Enterprise,84100.0,2026-10-14,test,False,False,False,64,50.0,At risk
+ACC-00074,Enterprise,308300.0,2026-12-07,test,True,False,False,92,54.4,Healthy
+ACC-00075,Mid-market,62700.0,2026-11-16,test,True,False,False,100,77.5,Healthy
+ACC-00076,Mid-market,22700.0,2026-06-14,train,True,False,False,78,35.3,Watch
+ACC-00077,Mid-market,11400.0,2026-02-05,train,False,False,False,85,50.0,Watch
+ACC-00078,Mid-market,30300.0,2026-12-04,test,True,False,False,92,99.5,Healthy
+ACC-00079,Enterprise,122300.0,2026-08-22,test,True,False,False,97,90.0,Healthy
+ACC-00080,Mid-market,45100.0,2026-02-21,train,True,False,False,81,57.8,Watch
+ACC-00081,Enterprise,135600.0,2026-12-01,test,True,False,False,92,50.3,Healthy
+ACC-00082,Enterprise,125900.0,2026-12-24,test,True,False,False,92,74.8,Healthy
+ACC-00083,Mid-market,45300.0,2026-01-12,train,True,False,True,100,90.0,Healthy
+ACC-00084,Mid-market,39300.0,2026-03-10,train,False,False,False,69,50.0,At risk
+ACC-00085,Mid-market,64000.0,2026-02-23,train,True,True,False,72,21.5,At risk
+ACC-00086,Enterprise,146700.0,2026-07-19,test,False,False,False,77,50.0,At risk
+ACC-00087,Mid-market,34000.0,2026-09-03,test,True,False,False,92,86.3,Healthy
+ACC-00088,Enterprise,145300.0,2026-02-05,train,True,False,False,75,37.0,At risk
+ACC-00089,Mid-market,23100.0,2026-09-23,test,True,False,False,87,60.8,Healthy
+ACC-00090,Enterprise,198100.0,2026-10-27,test,True,True,False,67,25.0,At risk
+ACC-00091,Mid-market,27600.0,2026-01-22,train,True,False,False,100,87.7,Healthy
+ACC-00092,Mid-market,54700.0,2026-03-25,train,True,False,False,95,76.8,Healthy
+ACC-00093,Mid-market,45000.0,2026-11-09,test,False,False,False,79,50.0,Watch
+ACC-00094,Enterprise,104700.0,2026-05-11,train,False,False,False,80,50.0,Watch
+ACC-00095,Mid-market,63100.0,2026-01-09,train,True,True,False,87,72.0,Healthy
+ACC-00096,Enterprise,284600.0,2026-01-07,train,True,False,False,77,17.6,At risk
+ACC-00097,Enterprise,230800.0,2026-05-06,train,False,False,False,79,50.0,Watch
+ACC-00098,Mid-market,39500.0,2026-01-21,train,False,False,False,77,50.0,At risk
+ACC-00099,Mid-market,21000.0,2026-07-26,test,True,False,False,86,42.8,Watch
+ACC-00100,Mid-market,37200.0,2026-06-09,train,True,True,False,82,72.2,Watch
+ACC-00101,Mid-market,46400.0,2026-11-11,test,False,False,False,82,50.0,Watch
+ACC-00102,Enterprise,245800.0,2026-11-24,test,True,False,True,86,54.9,Watch
+ACC-00103,Enterprise,105600.0,2026-08-11,test,True,False,False,100,67.8,Healthy
+ACC-00104,Mid-market,32600.0,2026-06-04,train,False,False,False,74,50.0,At risk
+ACC-00105,Enterprise,61100.0,2026-10-20,test,False,False,False,74,50.0,At risk
+ACC-00106,Mid-market,28500.0,2026-03-27,train,True,False,False,87,74.8,Healthy
+ACC-00107,Mid-market,26100.0,2026-03-03,train,False,False,False,82,50.0,Watch
+ACC-00108,Mid-market,9900.0,2026-02-23,train,False,False,True,87,50.0,Healthy
+ACC-00109,Mid-market,24800.0,2026-11-22,test,True,False,False,100,68.5,Healthy
+ACC-00110,Enterprise,105800.0,2026-02-12,train,False,False,False,74,50.0,At risk
+ACC-00111,Mid-market,22400.0,2026-02-08,train,True,False,False,100,82.4,Healthy
+ACC-00112,Mid-market,36200.0,2026-05-01,train,True,False,False,100,81.6,Healthy
+ACC-00113,Enterprise,198900.0,2026-05-20,train,False,False,True,90,50.0,Healthy
+ACC-00114,Mid-market,29000.0,2026-05-31,train,False,False,False,80,50.0,Watch
+ACC-00115,Enterprise,147800.0,2026-09-16,test,False,False,False,69,50.0,At risk
+ACC-00116,Mid-market,59900.0,2026-08-02,test,False,False,False,90,50.0,Healthy
+ACC-00117,Mid-market,45900.0,2026-07-21,test,False,False,False,85,50.0,Watch
+ACC-00118,Enterprise,147800.0,2026-02-03,train,True,True,False,70,29.6,At risk
+ACC-00119,Mid-market,69500.0,2026-09-17,test,False,True,False,72,50.0,At risk
+ACC-00120,Mid-market,70400.0,2026-04-24,train,False,False,False,90,50.0,Healthy
+ACC-00121,Mid-market,36100.0,2026-03-29,train,True,True,False,73,43.0,At risk
+ACC-00122,Mid-market,122500.0,2026-01-02,train,True,True,False,69,42.0,At risk
+ACC-00123,Enterprise,118000.0,2026-07-17,test,False,False,False,80,50.0,Watch
+ACC-00124,Mid-market,36400.0,2026-02-17,train,False,True,False,80,50.0,Watch
+ACC-00125,Mid-market,39800.0,2026-04-17,train,False,False,True,90,50.0,Healthy
+ACC-00126,Enterprise,177500.0,2026-05-14,train,False,False,False,74,50.0,At risk
+ACC-00127,Enterprise,130000.0,2026-05-30,train,True,False,False,90,53.7,Healthy
+ACC-00128,Mid-market,56600.0,2026-05-08,train,True,False,True,100,88.3,Healthy
+ACC-00129,Mid-market,25900.0,2026-11-26,test,True,False,False,84,50.5,Watch
+ACC-00130,Enterprise,150500.0,2026-10-27,test,True,False,False,95,67.8,Healthy
+ACC-00131,Mid-market,27800.0,2026-05-07,train,True,False,False,89,88.9,Healthy
+ACC-00132,Enterprise,122300.0,2026-12-24,test,False,False,False,90,50.0,Healthy
+ACC-00133,Mid-market,78500.0,2026-05-25,train,True,False,False,97,71.8,Healthy
+ACC-00134,Enterprise,234500.0,2026-06-08,train,True,False,False,97,58.6,Healthy
+ACC-00135,Mid-market,60500.0,2026-01-26,train,True,True,False,76,28.7,At risk
+ACC-00136,Mid-market,41600.0,2026-04-27,train,False,False,True,77,50.0,At risk
+ACC-00137,Enterprise,303400.0,2026-03-16,train,True,False,False,100,90.2,Healthy
+ACC-00138,Mid-market,26200.0,2026-04-15,train,True,False,False,90,59.7,Healthy
+ACC-00139,Enterprise,355000.0,2026-01-21,train,True,False,True,94,77.3,Healthy
+ACC-00140,Enterprise,117400.0,2026-01-18,train,True,False,False,100,78.3,Healthy
+ACC-00141,Mid-market,52600.0,2026-04-18,train,True,False,False,67,38.8,At risk
+ACC-00142,Enterprise,376500.0,2026-04-29,train,True,False,False,80,36.0,Watch
+ACC-00143,Enterprise,198800.0,2026-01-02,train,True,False,False,90,64.9,Healthy
+ACC-00144,Enterprise,140300.0,2026-10-08,test,False,False,False,82,50.0,Watch
+ACC-00145,Mid-market,22800.0,2026-01-20,train,True,False,False,83,61.4,Watch
+ACC-00146,Mid-market,53800.0,2026-05-26,train,False,False,True,74,50.0,At risk
+ACC-00147,Mid-market,82200.0,2026-12-22,test,False,False,False,87,50.0,Healthy
+ACC-00148,Enterprise,238100.0,2026-12-29,test,True,False,False,82,88.5,Watch
+ACC-00149,Mid-market,36500.0,2026-04-07,train,True,False,False,92,60.0,Healthy
+ACC-00150,Mid-market,79800.0,2026-03-12,train,True,False,False,87,62.7,Healthy
+ACC-00151,Mid-market,27100.0,2026-12-03,test,True,True,False,86,25.3,Watch
+ACC-00152,Mid-market,17100.0,2026-05-28,train,False,False,False,87,50.0,Healthy
+ACC-00153,Mid-market,88900.0,2026-12-30,test,True,False,False,92,47.2,Healthy
+ACC-00154,Mid-market,56600.0,2026-04-25,train,False,False,False,82,50.0,Watch
+ACC-00155,Mid-market,43800.0,2026-07-31,test,True,False,False,91,56.0,Healthy
+ACC-00156,Mid-market,24600.0,2026-05-03,train,True,False,False,100,63.5,Healthy
+ACC-00157,Mid-market,32300.0,2026-06-23,train,True,False,False,100,91.3,Healthy
+ACC-00158,Enterprise,80800.0,2026-05-24,train,True,True,False,72,34.6,At risk
+ACC-00159,Mid-market,46600.0,2026-09-01,test,True,False,True,100,89.5,Healthy
+ACC-00160,Enterprise,228000.0,2026-12-27,test,True,False,False,90,60.6,Healthy
+ACC-00161,Mid-market,34200.0,2026-01-03,train,True,False,False,73,35.9,At risk
+ACC-00162,Mid-market,10300.0,2026-07-14,test,True,False,False,86,71.1,Watch
+ACC-00163,Enterprise,58800.0,2026-08-24,test,True,False,False,100,81.6,Healthy
+ACC-00164,Mid-market,67700.0,2026-10-05,test,True,False,True,100,97.2,Healthy
+ACC-00165,Mid-market,27000.0,2026-05-21,train,False,False,False,90,50.0,Healthy
+ACC-00166,Mid-market,47800.0,2026-08-03,test,True,False,False,85,60.8,Watch
+ACC-00167,Enterprise,135000.0,2026-03-12,train,False,False,False,79,50.0,Watch
+ACC-00168,Mid-market,24800.0,2026-02-13,train,False,False,True,82,50.0,Watch
+ACC-00169,Mid-market,37300.0,2026-05-18,train,True,False,False,78,36.0,Watch
+ACC-00170,Enterprise,93200.0,2026-06-11,train,True,False,False,81,66.4,Watch
+ACC-00171,Mid-market,27100.0,2026-11-26,test,True,False,False,89,63.5,Healthy
+ACC-00172,Enterprise,90700.0,2026-05-04,train,True,False,False,97,59.4,Healthy
+ACC-00173,Mid-market,19400.0,2026-05-27,train,False,False,True,82,50.0,Watch
+ACC-00174,Enterprise,150200.0,2026-02-04,train,True,False,False,100,96.3,Healthy
+ACC-00175,Mid-market,60100.0,2026-05-10,train,True,False,True,100,49.3,Healthy
+ACC-00176,Enterprise,144800.0,2026-04-14,train,True,False,False,90,80.8,Healthy
+ACC-00177,Mid-market,40800.0,2026-01-03,train,True,False,False,92,68.4,Healthy
+ACC-00178,Mid-market,34700.0,2026-10-05,test,True,False,True,100,83.7,Healthy
+ACC-00179,Mid-market,35500.0,2026-04-07,train,True,False,False,89,59.7,Healthy
+ACC-00180,Enterprise,172700.0,2026-10-26,test,False,False,False,85,50.0,Watch
+ACC-00181,Enterprise,159300.0,2026-02-27,train,True,False,False,95,78.9,Healthy
+ACC-00182,Enterprise,141400.0,2026-01-17,train,True,False,False,94,67.7,Healthy
+ACC-00183,Mid-market,71700.0,2026-03-18,train,True,False,False,83,44.2,Watch
+ACC-00184,Mid-market,32900.0,2026-12-26,test,True,False,False,100,95.5,Healthy
+ACC-00185,Mid-market,39000.0,2026-12-05,test,False,False,False,85,50.0,Watch
+ACC-00186,Mid-market,35100.0,2026-11-08,test,False,False,False,90,50.0,Healthy
+ACC-00187,Mid-market,24500.0,2026-03-05,train,True,False,True,82,82.5,Watch
+ACC-00188,Mid-market,30000.0,2026-03-10,train,True,False,False,89,61.8,Healthy
+ACC-00189,Mid-market,25300.0,2026-07-07,test,False,False,False,69,50.0,At risk
+ACC-00190,Mid-market,62500.0,2026-07-26,test,True,False,False,87,99.9,Healthy
+ACC-00191,Enterprise,164100.0,2026-02-12,train,False,False,False,72,50.0,At risk
+ACC-00192,Mid-market,48900.0,2026-02-27,train,True,False,False,92,65.1,Healthy
+ACC-00193,Mid-market,14700.0,2026-02-01,train,False,False,False,80,50.0,Watch
+ACC-00194,Mid-market,14100.0,2026-09-05,test,True,False,False,100,82.6,Healthy
+ACC-00195,Enterprise,201800.0,2026-08-19,test,True,True,False,72,27.4,At risk
+ACC-00196,Enterprise,231600.0,2026-04-19,train,False,False,False,82,50.0,Watch
+ACC-00197,Mid-market,68000.0,2026-02-01,train,True,True,False,78,50.5,Watch
+ACC-00198,Mid-market,110200.0,2026-08-02,test,True,False,False,92,72.7,Healthy
+ACC-00199,Mid-market,64200.0,2026-08-23,test,False,True,False,72,50.0,At risk
+ACC-00200,Enterprise,179700.0,2026-10-04,test,False,False,False,82,50.0,Watch
+ACC-00201,Mid-market,47300.0,2026-10-28,test,True,False,False,100,68.2,Healthy
+ACC-00202,Mid-market,72800.0,2026-04-23,train,False,False,True,90,50.0,Healthy
+ACC-00203,Mid-market,52400.0,2026-11-08,test,False,False,False,90,50.0,Healthy
+ACC-00204,Enterprise,137200.0,2026-11-26,test,True,False,True,86,71.9,Watch
+ACC-00205,Enterprise,66400.0,2026-11-10,test,True,False,False,92,81.8,Healthy
+ACC-00206,Enterprise,150200.0,2026-12-02,test,True,False,False,94,37.6,Healthy
+ACC-00207,Mid-market,33700.0,2026-09-05,test,True,False,False,100,80.7,Healthy
+ACC-00208,Mid-market,69800.0,2026-11-13,test,True,False,False,86,45.8,Watch
+ACC-00209,Mid-market,52900.0,2026-08-02,test,True,False,True,100,92.3,Healthy
+ACC-00210,Enterprise,65100.0,2026-03-25,train,False,False,True,74,50.0,At risk
+ACC-00211,Mid-market,45000.0,2026-06-01,train,True,True,False,67,19.9,At risk
+ACC-00212,Mid-market,33900.0,2026-04-21,train,False,True,False,82,50.0,Watch
+ACC-00213,Mid-market,48000.0,2026-10-03,test,True,False,True,100,91.0,Healthy
+ACC-00214,Mid-market,33500.0,2026-07-28,test,True,False,False,90,58.1,Healthy
+ACC-00215,Enterprise,219900.0,2026-02-16,train,True,False,False,89,83.5,Healthy
+ACC-00216,Mid-market,21400.0,2026-07-30,test,True,False,False,97,78.4,Healthy
+ACC-00217,Mid-market,27900.0,2026-09-14,test,True,True,False,73,25.7,At risk
+ACC-00218,Mid-market,67700.0,2026-11-04,test,True,False,False,92,86.2,Healthy
+ACC-00219,Mid-market,59500.0,2026-08-29,test,True,False,True,94,47.8,Healthy
+ACC-00220,Mid-market,42900.0,2026-10-09,test,True,False,True,84,47.6,Watch
+ACC-00221,Mid-market,24900.0,2026-04-18,train,True,True,False,100,75.5,Healthy
+ACC-00222,Mid-market,15800.0,2026-09-07,test,True,True,False,67,26.3,At risk
+ACC-00223,Mid-market,29300.0,2026-02-19,train,True,False,False,92,64.7,Healthy
+ACC-00224,Mid-market,28000.0,2026-01-18,train,True,False,True,95,100.0,Healthy
+ACC-00225,Enterprise,79000.0,2026-08-31,test,False,False,False,90,50.0,Healthy
+ACC-00226,Enterprise,123900.0,2026-01-06,train,True,False,False,85,64.4,Watch
+ACC-00227,Enterprise,285800.0,2026-09-23,test,True,False,True,100,81.1,Healthy
+ACC-00228,Mid-market,42400.0,2026-08-05,test,True,False,True,94,62.6,Healthy
+ACC-00229,Mid-market,64900.0,2026-10-21,test,False,False,False,72,50.0,At risk
+ACC-00230,Mid-market,29400.0,2026-12-29,test,True,False,False,89,66.8,Healthy
+ACC-00231,Mid-market,143100.0,2026-03-03,train,False,False,True,77,50.0,At risk
+ACC-00232,Mid-market,31200.0,2026-01-22,train,True,False,False,97,71.5,Healthy
+ACC-00233,Enterprise,171500.0,2026-10-17,test,False,False,False,79,50.0,Watch
+ACC-00234,Mid-market,46200.0,2026-11-04,test,True,False,False,87,54.7,Healthy
+ACC-00235,Mid-market,20700.0,2026-11-27,test,False,False,False,67,50.0,At risk
+ACC-00236,Mid-market,18100.0,2026-11-24,test,False,False,False,90,50.0,Healthy
+ACC-00237,Enterprise,149900.0,2026-05-09,train,True,False,False,81,58.0,Watch
+ACC-00238,Mid-market,19800.0,2026-11-30,test,True,False,False,95,49.1,Healthy
+ACC-00239,Mid-market,37200.0,2026-01-04,train,True,False,False,92,81.5,Healthy
+ACC-00240,Mid-market,16600.0,2026-09-04,test,True,True,False,100,49.2,Healthy
+ACC-00241,Mid-market,32400.0,2026-04-24,train,False,False,False,82,50.0,Watch
+ACC-00242,Mid-market,38000.0,2026-11-14,test,True,False,False,92,57.7,Healthy
+ACC-00243,Enterprise,46800.0,2026-11-26,test,True,False,False,100,87.4,Healthy
+ACC-00244,Enterprise,120300.0,2026-01-16,train,False,True,False,74,50.0,At risk
+ACC-00245,Mid-market,21100.0,2026-01-10,train,True,False,False,89,63.1,Healthy
+ACC-00246,Enterprise,197000.0,2026-02-07,train,True,False,False,68,48.0,At risk
+ACC-00247,Enterprise,281400.0,2026-10-03,test,True,True,False,73,54.4,At risk
+ACC-00248,Enterprise,99300.0,2026-06-17,train,False,False,False,90,50.0,Healthy
+ACC-00249,Mid-market,56800.0,2026-10-08,test,False,False,False,74,50.0,At risk
+ACC-00250,Mid-market,37200.0,2026-05-07,train,True,True,False,100,62.2,Healthy
+ACC-00251,Mid-market,37600.0,2026-08-28,test,True,False,False,100,76.4,Healthy
+ACC-00252,Enterprise,200900.0,2026-05-28,train,False,False,False,69,50.0,At risk
+ACC-00253,Mid-market,20000.0,2026-02-09,train,True,False,False,100,85.9,Healthy
+ACC-00254,Enterprise,105300.0,2026-02-06,train,True,False,False,81,53.0,Watch
+ACC-00255,Enterprise,115800.0,2026-08-27,test,True,False,False,97,66.3,Healthy
+ACC-00256,Mid-market,68000.0,2026-05-11,train,True,True,False,89,80.3,Healthy
+ACC-00257,Enterprise,38400.0,2026-04-05,train,True,False,False,100,70.1,Healthy
+ACC-00258,Enterprise,44100.0,2026-02-05,train,False,False,False,82,50.0,Watch
+ACC-00259,Mid-market,17800.0,2026-08-12,test,True,False,False,84,83.7,Watch
+ACC-00260,Mid-market,16600.0,2026-01-20,train,True,False,True,90,71.7,Healthy
+ACC-00261,Mid-market,32800.0,2026-03-24,train,False,False,False,79,50.0,Watch
+ACC-00262,Mid-market,48600.0,2026-07-19,test,True,False,False,76,57.3,At risk
+ACC-00263,Mid-market,46600.0,2026-04-22,train,True,False,False,100,73.9,Healthy
+ACC-00264,Mid-market,25700.0,2026-02-13,train,False,False,False,79,50.0,Watch
+ACC-00265,Enterprise,153100.0,2026-02-14,train,True,False,False,100,73.4,Healthy
+ACC-00266,Mid-market,45300.0,2026-12-04,test,True,False,False,92,57.5,Healthy
+ACC-00267,Enterprise,116500.0,2026-05-07,train,True,False,False,90,97.0,Healthy
+ACC-00268,Enterprise,102000.0,2026-12-20,test,False,True,False,72,50.0,At risk
+ACC-00269,Mid-market,36700.0,2026-04-24,train,False,False,False,90,50.0,Healthy
+ACC-00270,Mid-market,37900.0,2026-07-04,test,False,True,False,79,50.0,Watch
+ACC-00271,Mid-market,39300.0,2026-04-27,train,True,False,False,84,64.1,Watch
+ACC-00272,Enterprise,102800.0,2026-10-30,test,True,False,False,92,57.7,Healthy
+ACC-00273,Enterprise,52200.0,2026-07-27,test,True,False,False,100,76.5,Healthy
+ACC-00274,Mid-market,44100.0,2026-12-25,test,False,False,False,82,50.0,Watch
+ACC-00275,Mid-market,31800.0,2026-08-25,test,False,False,False,90,50.0,Healthy
+ACC-00276,Mid-market,112800.0,2026-02-28,train,True,False,True,89,66.3,Healthy
+ACC-00277,Mid-market,45400.0,2026-09-27,test,True,False,False,100,55.0,Healthy
+ACC-00278,Mid-market,53700.0,2026-07-27,test,False,False,False,82,50.0,Watch
+ACC-00279,Mid-market,50100.0,2026-12-10,test,False,False,True,90,50.0,Healthy
+ACC-00280,Mid-market,27300.0,2026-01-16,train,False,True,False,67,50.0,At risk
+ACC-00281,Mid-market,77900.0,2026-07-16,test,True,False,True,100,87.0,Healthy
+ACC-00282,Mid-market,45600.0,2026-07-25,test,True,True,False,100,68.9,Healthy
+ACC-00283,Mid-market,55300.0,2026-09-13,test,False,False,False,90,50.0,Healthy
+ACC-00284,Enterprise,123400.0,2026-02-03,train,True,False,False,92,61.0,Healthy
+ACC-00285,Enterprise,111400.0,2026-06-06,train,True,False,False,86,52.1,Watch
+ACC-00286,Enterprise,401400.0,2026-05-02,train,True,False,False,97,81.7,Healthy
+ACC-00287,Mid-market,44300.0,2026-06-12,train,True,False,True,92,92.5,Healthy
+ACC-00288,Mid-market,53100.0,2026-05-01,train,True,False,False,76,76.4,At risk
+ACC-00289,Mid-market,38600.0,2026-05-05,train,True,False,False,78,50.6,Watch
+ACC-00290,Enterprise,143200.0,2026-04-25,train,True,False,False,84,62.6,Watch
+ACC-00291,Enterprise,218800.0,2026-09-07,test,True,False,False,83,54.1,Watch
+ACC-00292,Mid-market,45400.0,2026-01-21,train,False,False,False,69,50.0,At risk
+ACC-00293,Mid-market,29000.0,2026-03-25,train,True,False,False,100,69.0,Healthy
+ACC-00294,Enterprise,84500.0,2026-09-21,test,False,False,False,77,50.0,At risk
+ACC-00295,Mid-market,81800.0,2026-06-19,train,False,False,False,90,50.0,Healthy
+ACC-00296,Enterprise,160700.0,2026-10-03,test,True,False,True,100,69.1,Healthy
+ACC-00297,Mid-market,42100.0,2026-01-26,train,False,False,False,77,50.0,At risk
+ACC-00298,Mid-market,51400.0,2026-05-09,train,True,False,False,76,51.9,At risk
+ACC-00299,Mid-market,75800.0,2026-02-10,train,False,False,False,90,50.0,Healthy
+ACC-00300,Mid-market,20200.0,2026-09-08,test,True,False,False,100,88.7,Healthy
+ACC-00301,Mid-market,66400.0,2026-03-24,train,True,False,False,89,59.2,Healthy
+ACC-00302,Enterprise,114900.0,2026-09-22,test,False,False,False,82,50.0,Watch
+ACC-00303,Enterprise,237400.0,2026-03-16,train,False,False,False,72,50.0,At risk
+ACC-00304,Mid-market,33900.0,2026-01-13,train,True,False,False,86,57.5,Watch
+ACC-00305,Mid-market,24900.0,2026-03-16,train,False,True,False,72,50.0,At risk
+ACC-00306,Enterprise,145300.0,2026-02-12,train,False,True,False,72,50.0,At risk
+ACC-00307,Mid-market,35400.0,2026-10-01,test,True,False,False,100,79.6,Healthy
+ACC-00308,Mid-market,35000.0,2026-08-26,test,True,True,False,81,53.0,Watch
+ACC-00309,Mid-market,45800.0,2026-08-19,test,True,False,False,100,57.9,Healthy
+ACC-00310,Mid-market,51400.0,2026-05-19,train,False,False,False,79,50.0,Watch
+ACC-00311,Enterprise,237600.0,2026-04-16,train,True,False,False,100,82.9,Healthy
+ACC-00312,Mid-market,98100.0,2026-04-24,train,False,False,False,90,50.0,Healthy
+ACC-00313,Mid-market,26900.0,2026-10-16,test,True,False,False,75,41.5,At risk
+ACC-00314,Mid-market,22500.0,2026-12-15,test,True,False,False,100,78.7,Healthy
+ACC-00315,Mid-market,65900.0,2026-08-04,test,False,False,False,90,50.0,Healthy
+ACC-00316,Enterprise,165800.0,2026-01-31,train,False,False,False,82,50.0,Watch
+ACC-00317,Enterprise,229600.0,2026-09-21,test,True,False,False,100,50.8,Healthy
+ACC-00318,Mid-market,30600.0,2026-06-02,train,True,False,False,100,85.9,Healthy
+ACC-00319,Enterprise,120100.0,2026-10-23,test,False,False,False,72,50.0,At risk
+ACC-00320,Enterprise,502700.0,2026-07-19,test,True,False,False,87,83.1,Healthy
+ACC-00321,Mid-market,32200.0,2026-01-17,train,True,False,False,79,65.7,Watch
+ACC-00322,Enterprise,84400.0,2026-03-22,train,True,False,False,100,74.8,Healthy
+ACC-00323,Mid-market,38700.0,2026-07-21,test,True,False,False,76,58.5,At risk
+ACC-00324,Enterprise,129000.0,2026-06-10,train,True,False,False,84,37.4,Watch
+ACC-00325,Enterprise,236100.0,2026-08-30,test,False,True,False,87,50.0,Healthy
+ACC-00326,Mid-market,53500.0,2026-07-30,test,True,False,True,81,81.9,Watch
+ACC-00327,Mid-market,23100.0,2026-01-27,train,True,False,False,97,94.0,Healthy
+ACC-00328,Mid-market,30100.0,2026-05-19,train,False,False,False,90,50.0,Healthy
+ACC-00329,Enterprise,130400.0,2026-07-28,test,True,False,False,83,37.1,Watch
+ACC-00330,Mid-market,20400.0,2026-09-27,test,True,False,True,100,81.5,Healthy
+ACC-00331,Enterprise,265200.0,2026-09-06,test,True,False,False,92,65.2,Healthy
+ACC-00332,Mid-market,86700.0,2026-02-22,train,True,False,False,92,62.6,Healthy
+ACC-00333,Mid-market,20300.0,2026-02-26,train,True,False,False,80,44.5,Watch
+ACC-00334,Mid-market,36900.0,2026-07-25,test,False,True,False,74,50.0,At risk
+ACC-00335,Enterprise,90800.0,2026-04-26,train,True,True,False,70,23.3,At risk
+ACC-00336,Mid-market,39000.0,2026-11-19,test,False,False,False,90,50.0,Healthy
+ACC-00337,Mid-market,73800.0,2026-08-08,test,True,False,False,87,56.7,Healthy
+ACC-00338,Mid-market,52100.0,2026-06-22,train,False,False,False,82,50.0,Watch
+ACC-00339,Mid-market,38500.0,2026-04-19,train,True,False,False,89,69.4,Healthy
+ACC-00340,Enterprise,100300.0,2026-11-03,test,True,False,False,100,71.1,Healthy
+ACC-00341,Mid-market,22700.0,2026-12-11,test,True,False,False,76,45.0,At risk
+ACC-00342,Mid-market,17800.0,2026-01-22,train,True,False,False,76,52.2,At risk
+ACC-00343,Mid-market,28900.0,2026-10-06,test,True,False,False,100,61.6,Healthy
+ACC-00344,Enterprise,97100.0,2026-01-23,train,False,False,False,77,50.0,At risk
+ACC-00345,Mid-market,108400.0,2026-01-23,train,True,False,False,65,34.8,At risk
+ACC-00346,Mid-market,66700.0,2026-07-31,test,True,False,False,80,33.0,Watch
+ACC-00347,Enterprise,315200.0,2026-10-27,test,True,False,True,92,69.0,Healthy
+ACC-00348,Enterprise,100400.0,2026-01-24,train,True,False,False,84,53.5,Watch
+ACC-00349,Enterprise,182200.0,2026-11-20,test,True,False,False,100,68.5,Healthy
+ACC-00350,Mid-market,29400.0,2026-08-31,test,True,True,False,76,29.1,At risk
+ACC-00351,Mid-market,38900.0,2026-11-25,test,True,False,False,92,73.6,Healthy
+ACC-00352,Mid-market,37300.0,2026-09-25,test,False,False,False,90,50.0,Healthy
+ACC-00353,Enterprise,106700.0,2026-09-29,test,True,True,False,79,60.7,Watch
+ACC-00354,Mid-market,47400.0,2026-07-25,test,True,True,False,79,49.0,Watch
+ACC-00355,Enterprise,159300.0,2026-01-13,train,True,False,False,86,63.3,Watch
+ACC-00356,Enterprise,150300.0,2026-06-25,train,True,False,False,100,78.6,Healthy
+ACC-00357,Mid-market,75200.0,2026-05-29,train,False,False,True,79,50.0,Watch
+ACC-00358,Enterprise,95300.0,2026-05-19,train,True,False,False,92,52.7,Healthy
+ACC-00359,Enterprise,184100.0,2026-07-12,test,True,False,True,100,59.2,Healthy
+ACC-00360,Enterprise,98300.0,2026-07-27,test,False,False,False,79,50.0,Watch
+ACC-00361,Enterprise,272600.0,2026-12-20,test,True,False,False,100,75.0,Healthy
+ACC-00362,Mid-market,24000.0,2026-01-23,train,True,False,False,92,91.2,Healthy
+ACC-00363,Enterprise,235700.0,2026-04-07,train,True,False,False,74,54.1,At risk
+ACC-00364,Enterprise,468100.0,2026-08-19,test,True,False,False,100,64.8,Healthy
+ACC-00365,Mid-market,61500.0,2026-11-03,test,False,False,False,87,50.0,Healthy
+ACC-00366,Mid-market,51500.0,2026-01-20,train,True,False,False,89,65.6,Healthy
+ACC-00367,Mid-market,75300.0,2026-02-03,train,True,False,False,92,57.4,Healthy
+ACC-00368,Mid-market,46800.0,2026-02-22,train,True,False,True,100,88.7,Healthy
+ACC-00369,Mid-market,69800.0,2026-07-21,test,True,False,False,100,78.3,Healthy
+ACC-00370,Mid-market,25000.0,2026-05-08,train,True,True,False,84,75.6,Watch
+ACC-00371,Enterprise,119300.0,2026-08-21,test,True,False,False,100,76.1,Healthy
+ACC-00372,Mid-market,39900.0,2026-11-27,test,True,True,False,73,39.5,At risk
+ACC-00373,Enterprise,155500.0,2026-06-22,train,False,True,False,69,50.0,At risk
+ACC-00374,Mid-market,40400.0,2026-03-06,train,True,False,False,76,35.4,At risk
+ACC-00375,Mid-market,58300.0,2026-08-29,test,True,False,False,92,67.9,Healthy
+ACC-00376,Mid-market,14900.0,2026-08-24,test,False,False,False,71,50.0,At risk
+ACC-00377,Enterprise,90000.0,2026-10-07,test,True,False,False,92,84.1,Healthy
+ACC-00378,Enterprise,282200.0,2026-03-24,train,True,False,False,100,88.1,Healthy
+ACC-00379,Mid-market,92000.0,2026-08-20,test,True,False,False,83,43.7,Watch
+ACC-00380,Mid-market,100000.0,2026-09-20,test,False,False,False,85,50.0,Watch
+ACC-00381,Mid-market,33800.0,2026-02-26,train,True,False,False,82,61.8,Watch
+ACC-00382,Enterprise,165200.0,2026-08-31,test,True,False,False,76,57.9,At risk
+ACC-00383,Enterprise,332200.0,2026-07-29,test,False,False,False,82,50.0,Watch
+ACC-00384,Enterprise,130000.0,2026-02-14,train,False,False,False,82,50.0,Watch
+ACC-00385,Enterprise,129100.0,2026-10-02,test,False,True,False,77,50.0,At risk
+ACC-00386,Mid-market,37200.0,2026-12-09,test,True,False,False,86,45.4,Watch
+ACC-00387,Mid-market,49200.0,2026-01-23,train,False,False,False,82,50.0,Watch
+ACC-00388,Enterprise,144200.0,2026-07-10,test,False,True,False,80,50.0,Watch
+ACC-00389,Enterprise,172500.0,2026-06-28,train,True,False,False,78,41.4,Watch
+ACC-00390,Enterprise,105100.0,2026-06-01,train,False,True,False,77,50.0,At risk
+ACC-00391,Mid-market,37200.0,2026-08-17,test,True,False,True,97,98.6,Healthy
+ACC-00392,Enterprise,94900.0,2026-05-26,train,True,False,False,100,100.0,Healthy
+ACC-00393,Mid-market,60200.0,2026-10-05,test,False,False,True,90,50.0,Healthy
+ACC-00394,Mid-market,24800.0,2026-11-04,test,False,False,False,90,50.0,Healthy
+ACC-00395,Mid-market,22700.0,2026-11-22,test,False,False,False,74,50.0,At risk
+ACC-00396,Mid-market,35100.0,2026-03-04,train,True,True,False,92,63.7,Healthy
+ACC-00397,Enterprise,147500.0,2026-11-21,test,True,False,False,100,77.4,Healthy
+ACC-00398,Enterprise,253600.0,2026-10-31,test,True,False,True,100,75.7,Healthy
+ACC-00399,Enterprise,109000.0,2026-06-02,train,False,False,True,82,50.0,Watch
+ACC-00400,Enterprise,95300.0,2026-05-05,train,True,False,False,89,71.6,Healthy
+ACC-00401,Mid-market,106200.0,2026-06-04,train,True,False,False,92,57.6,Healthy
+ACC-00402,Enterprise,217800.0,2026-11-10,test,True,True,False,92,69.0,Healthy
+ACC-00403,Mid-market,44800.0,2026-11-02,test,False,False,False,80,50.0,Watch
+ACC-00404,Mid-market,40100.0,2026-06-05,train,False,True,False,69,50.0,At risk
+ACC-00405,Mid-market,11800.0,2026-02-18,train,True,False,False,97,57.6,Healthy
+ACC-00406,Mid-market,27000.0,2026-02-10,train,True,False,False,92,83.3,Healthy
+ACC-00407,Enterprise,118500.0,2026-02-01,train,True,True,False,72,38.7,At risk
+ACC-00408,Enterprise,102400.0,2026-02-17,train,True,False,True,86,52.2,Watch
+ACC-00409,Enterprise,77000.0,2026-12-05,test,True,False,False,92,82.7,Healthy
+ACC-00410,Enterprise,160900.0,2026-09-18,test,False,False,False,79,50.0,Watch
+ACC-00411,Enterprise,132300.0,2026-06-21,train,False,False,False,72,50.0,At risk
+ACC-00412,Enterprise,143800.0,2026-03-02,train,True,False,False,97,69.2,Healthy
+ACC-00413,Mid-market,28100.0,2026-04-04,train,True,False,False,82,86.9,Watch
+ACC-00414,Enterprise,104900.0,2026-11-12,test,True,True,False,87,79.5,Healthy
+ACC-00415,Enterprise,193500.0,2026-06-12,train,True,False,False,92,76.8,Healthy
+ACC-00416,Enterprise,64700.0,2026-08-15,test,False,False,False,74,50.0,At risk
+ACC-00417,Mid-market,59700.0,2026-05-03,train,True,False,False,86,61.4,Watch
+ACC-00418,Enterprise,195300.0,2026-12-22,test,True,False,False,100,60.0,Healthy
+ACC-00419,Mid-market,46600.0,2026-03-01,train,True,False,True,83,76.8,Watch
+ACC-00420,Mid-market,40800.0,2026-02-13,train,True,True,False,89,77.8,Healthy
+ACC-00421,Mid-market,56000.0,2026-04-14,train,False,False,False,90,50.0,Healthy
+ACC-00422,Enterprise,319800.0,2026-09-23,test,True,False,True,100,82.7,Healthy
+ACC-00423,Mid-market,33300.0,2026-04-25,train,False,False,True,90,50.0,Healthy
+ACC-00424,Mid-market,30800.0,2026-03-30,train,True,False,False,85,83.7,Watch
+ACC-00425,Enterprise,107400.0,2026-07-13,test,True,False,False,79,68.3,Watch
+ACC-00426,Mid-market,48400.0,2026-11-12,test,False,True,False,71,50.0,At risk
+ACC-00427,Mid-market,30200.0,2026-03-19,train,True,False,False,91,51.6,Healthy
+ACC-00428,Mid-market,38800.0,2026-04-19,train,True,False,False,92,54.0,Healthy
+ACC-00429,Enterprise,175000.0,2026-01-09,train,True,False,False,92,86.1,Healthy
+ACC-00430,Mid-market,44000.0,2026-07-25,test,True,False,False,90,67.5,Healthy
+ACC-00431,Enterprise,227400.0,2026-01-16,train,True,False,False,78,33.3,Watch
+ACC-00432,Mid-market,54500.0,2026-06-14,train,True,True,False,72,40.9,At risk
+ACC-00433,Mid-market,30900.0,2026-08-18,test,False,False,True,82,50.0,Watch
+ACC-00434,Mid-market,38500.0,2026-06-30,train,True,False,False,95,63.5,Healthy
+ACC-00435,Mid-market,23400.0,2026-04-16,train,True,False,False,94,63.8,Healthy
+ACC-00436,Enterprise,330700.0,2026-10-25,test,False,False,False,82,50.0,Watch
+ACC-00437,Enterprise,316400.0,2026-01-07,train,False,False,False,72,50.0,At risk
+ACC-00438,Enterprise,78200.0,2026-06-20,train,False,True,False,69,50.0,At risk
+ACC-00439,Enterprise,127100.0,2026-03-26,train,True,False,True,100,81.2,Healthy
+ACC-00440,Mid-market,30200.0,2026-05-16,train,True,False,False,76,43.9,At risk
+ACC-00441,Mid-market,30800.0,2026-02-24,train,False,False,False,90,50.0,Healthy
+ACC-00442,Mid-market,30300.0,2026-12-17,test,False,False,False,90,50.0,Healthy
+ACC-00443,Mid-market,34100.0,2026-01-05,train,True,False,False,79,45.0,Watch
+ACC-00444,Mid-market,21200.0,2026-05-01,train,False,False,False,77,50.0,At risk
+ACC-00445,Mid-market,32000.0,2026-11-04,test,True,False,False,100,72.7,Healthy
+ACC-00446,Enterprise,115000.0,2026-04-05,train,False,False,True,82,50.0,Watch
+ACC-00447,Mid-market,13200.0,2026-09-05,test,False,False,False,90,50.0,Healthy
+ACC-00448,Mid-market,75300.0,2026-01-08,train,True,False,False,92,69.1,Healthy
+ACC-00449,Mid-market,26600.0,2026-04-18,train,False,False,False,90,50.0,Healthy
+ACC-00450,Mid-market,24500.0,2026-09-05,test,True,False,False,77,38.4,At risk
+ACC-00451,Mid-market,44700.0,2026-04-29,train,True,False,False,70,24.4,At risk
+ACC-00452,Enterprise,312700.0,2026-01-06,train,True,False,False,90,57.5,Healthy
+ACC-00453,Mid-market,64700.0,2026-08-22,test,True,False,False,79,64.1,Watch
+ACC-00454,Enterprise,371900.0,2026-12-17,test,True,False,False,92,54.5,Healthy
+ACC-00455,Mid-market,16600.0,2026-03-09,train,True,False,True,92,87.5,Healthy
+ACC-00456,Enterprise,151200.0,2026-06-20,train,False,False,False,90,50.0,Healthy
+ACC-00457,Enterprise,156100.0,2026-09-25,test,True,True,False,86,50.8,Watch
+ACC-00458,Mid-market,56900.0,2026-10-10,test,True,False,False,100,63.9,Healthy
+ACC-00459,Mid-market,20700.0,2026-02-23,train,True,False,False,100,76.1,Healthy
+ACC-00460,Mid-market,41700.0,2026-03-18,train,False,True,False,71,50.0,At risk
+ACC-00461,Mid-market,81400.0,2026-09-28,test,True,False,True,90,70.2,Healthy
+ACC-00462,Mid-market,28400.0,2026-01-28,train,False,True,False,69,50.0,At risk
+ACC-00463,Mid-market,101400.0,2026-08-26,test,True,False,False,78,36.2,Watch
+ACC-00464,Mid-market,31400.0,2026-01-07,train,True,False,True,100,89.8,Healthy
+ACC-00465,Mid-market,38400.0,2026-05-24,train,False,False,True,80,50.0,Watch
+ACC-00466,Mid-market,13400.0,2026-10-14,test,True,False,False,100,65.2,Healthy
+ACC-00467,Mid-market,22800.0,2026-04-10,train,True,False,False,75,60.2,At risk
+ACC-00468,Enterprise,113000.0,2026-12-10,test,False,False,False,74,50.0,At risk
+ACC-00469,Enterprise,226900.0,2026-12-15,test,False,False,False,82,50.0,Watch
+ACC-00470,Mid-market,25300.0,2026-04-20,train,True,True,False,92,61.4,Healthy
+ACC-00471,Enterprise,386800.0,2026-06-21,train,True,False,False,83,46.6,Watch
+ACC-00472,Mid-market,71000.0,2026-06-18,train,False,False,False,77,50.0,At risk
+ACC-00473,Mid-market,56500.0,2026-03-04,train,True,False,True,100,92.5,Healthy
+ACC-00474,Mid-market,16600.0,2026-03-28,train,False,False,False,77,50.0,At risk
+ACC-00475,Mid-market,19500.0,2026-05-19,train,True,False,False,92,71.9,Healthy
+ACC-00476,Mid-market,27300.0,2026-01-10,train,False,False,False,90,50.0,Healthy
+ACC-00477,Enterprise,115900.0,2026-07-24,test,False,False,False,82,50.0,Watch
+ACC-00478,Enterprise,44900.0,2026-03-19,train,True,False,True,84,45.0,Watch
+ACC-00479,Enterprise,105500.0,2026-11-15,test,True,False,False,100,54.0,Healthy
+ACC-00480,Mid-market,52500.0,2026-03-06,train,True,False,False,100,81.0,Healthy
+ACC-00481,Mid-market,22100.0,2026-01-18,train,False,False,False,85,50.0,Watch
+ACC-00482,Mid-market,19700.0,2026-12-01,test,True,False,False,100,82.3,Healthy
+ACC-00483,Mid-market,38400.0,2026-08-20,test,True,True,False,97,54.2,Healthy
+ACC-00484,Mid-market,28000.0,2026-01-08,train,False,False,False,80,50.0,Watch
+ACC-00485,Mid-market,32900.0,2026-10-31,test,False,True,False,77,50.0,At risk
+ACC-00486,Mid-market,80600.0,2026-02-25,train,False,False,False,90,50.0,Healthy
+ACC-00487,Mid-market,29700.0,2026-06-04,train,True,False,False,100,64.8,Healthy
+ACC-00488,Mid-market,63300.0,2026-09-13,test,False,False,True,90,50.0,Healthy
+ACC-00489,Mid-market,91400.0,2026-06-12,train,False,False,False,79,50.0,Watch
+ACC-00490,Mid-market,33600.0,2026-03-09,train,False,False,False,71,50.0,At risk
+ACC-00491,Enterprise,196200.0,2026-01-08,train,True,False,False,80,26.9,Watch
+ACC-00492,Mid-market,33800.0,2026-12-08,test,True,False,True,92,71.6,Healthy
+ACC-00493,Mid-market,28200.0,2026-03-28,train,True,False,False,94,36.5,Healthy
+ACC-00494,Enterprise,137200.0,2026-12-31,test,True,False,False,90,50.5,Healthy
+ACC-00495,Mid-market,41100.0,2026-08-03,test,True,True,False,75,57.6,At risk
+ACC-00496,Enterprise,467000.0,2026-01-08,train,False,False,False,72,50.0,At risk
+ACC-00497,Mid-market,44800.0,2026-04-15,train,False,False,False,90,50.0,Healthy
+ACC-00498,Mid-market,54600.0,2026-12-20,test,False,True,False,72,50.0,At risk
+ACC-00499,Mid-market,70300.0,2026-05-06,train,True,False,True,89,48.0,Healthy
+ACC-00500,Mid-market,12100.0,2026-07-06,test,False,False,True,82,50.0,Watch
+ACC-00501,Enterprise,75500.0,2026-06-23,train,True,False,False,76,54.9,At risk
+ACC-00502,Enterprise,221600.0,2026-07-19,test,True,False,False,90,50.5,Healthy
+ACC-00503,Mid-market,65100.0,2026-03-16,train,False,True,False,82,50.0,Watch
+ACC-00504,Enterprise,100200.0,2026-04-05,train,True,False,False,100,73.3,Healthy
+ACC-00505,Enterprise,180100.0,2026-10-18,test,False,False,False,77,50.0,At risk
+ACC-00506,Mid-market,14100.0,2026-01-30,train,True,False,False,92,78.6,Healthy
+ACC-00507,Enterprise,156800.0,2026-02-14,train,False,False,False,69,50.0,At risk
+ACC-00508,Enterprise,182500.0,2026-04-22,train,False,False,False,90,50.0,Healthy
+ACC-00509,Mid-market,25800.0,2026-07-01,test,True,False,False,92,84.8,Healthy
+ACC-00510,Mid-market,42300.0,2026-03-04,train,True,False,False,90,67.9,Healthy
+ACC-00511,Mid-market,25200.0,2026-05-13,train,True,False,True,92,87.2,Healthy
+ACC-00512,Enterprise,294800.0,2026-01-31,train,True,True,False,84,51.9,Watch
+ACC-00513,Mid-market,82800.0,2026-12-21,test,False,False,False,80,50.0,Watch
+ACC-00514,Mid-market,73100.0,2026-06-06,train,False,False,False,87,50.0,Healthy
+ACC-00515,Mid-market,59700.0,2026-03-09,train,False,False,False,72,50.0,At risk
+ACC-00516,Enterprise,71100.0,2026-08-22,test,True,True,False,74,58.7,At risk
+ACC-00517,Mid-market,26800.0,2026-02-01,train,True,False,False,92,76.4,Healthy
+ACC-00518,Enterprise,98100.0,2026-10-22,test,False,False,False,72,50.0,At risk
+ACC-00519,Enterprise,150900.0,2026-03-20,train,True,False,False,67,37.8,At risk
+ACC-00520,Mid-market,29300.0,2026-08-17,test,True,False,True,100,78.4,Healthy
+ACC-00521,Mid-market,38500.0,2026-11-27,test,False,False,False,82,50.0,Watch
+ACC-00522,Enterprise,161700.0,2026-09-26,test,True,False,False,87,56.0,Healthy
+ACC-00523,Enterprise,339400.0,2026-12-27,test,True,False,False,92,100.0,Healthy
+ACC-00524,Mid-market,47100.0,2026-11-07,test,True,False,False,94,49.2,Healthy
+ACC-00525,Mid-market,18200.0,2026-03-20,train,True,True,False,75,35.6,At risk
+ACC-00526,Enterprise,100200.0,2026-08-22,test,True,False,False,81,42.8,Watch
+ACC-00527,Enterprise,79500.0,2026-02-25,train,True,False,True,100,73.3,Healthy
+ACC-00528,Enterprise,64900.0,2026-11-06,test,True,False,True,100,72.5,Healthy
+ACC-00529,Mid-market,26800.0,2026-05-02,train,False,False,False,72,50.0,At risk
+ACC-00530,Mid-market,18600.0,2026-11-21,test,False,False,False,85,50.0,Watch
+ACC-00531,Mid-market,20000.0,2026-07-21,test,True,False,False,92,54.4,Healthy
+ACC-00532,Mid-market,47700.0,2026-01-05,train,False,False,False,72,50.0,At risk
+ACC-00533,Mid-market,109900.0,2026-08-22,test,True,True,False,79,47.3,Watch
+ACC-00534,Mid-market,20100.0,2026-11-18,test,True,False,False,90,76.9,Healthy
+ACC-00535,Mid-market,50400.0,2026-10-26,test,True,False,False,100,61.2,Healthy
+ACC-00536,Mid-market,19500.0,2026-07-08,test,True,False,False,92,63.7,Healthy
+ACC-00537,Enterprise,415500.0,2026-07-12,test,False,False,False,90,50.0,Healthy
+ACC-00538,Mid-market,52100.0,2026-05-25,train,True,False,False,81,52.6,Watch
+ACC-00539,Mid-market,49600.0,2026-11-25,test,True,False,False,87,85.1,Healthy
+ACC-00540,Mid-market,21800.0,2026-02-13,train,True,True,False,92,68.8,Healthy
+ACC-00541,Mid-market,20600.0,2026-06-17,train,False,False,False,90,50.0,Healthy
+ACC-00542,Enterprise,229600.0,2026-10-30,test,False,False,True,80,50.0,Watch
+ACC-00543,Enterprise,69300.0,2026-07-15,test,True,False,False,100,72.3,Healthy
+ACC-00544,Mid-market,58100.0,2026-06-24,train,False,True,False,77,50.0,At risk
+ACC-00545,Mid-market,30000.0,2026-11-10,test,True,False,False,81,39.1,Watch
+ACC-00546,Mid-market,83200.0,2026-11-01,test,True,False,True,100,70.0,Healthy
+ACC-00547,Mid-market,68500.0,2026-04-23,train,True,False,False,92,88.1,Healthy
+ACC-00548,Mid-market,30800.0,2026-02-21,train,True,False,True,100,87.3,Healthy
+ACC-00549,Enterprise,65600.0,2026-12-11,test,True,False,False,90,62.9,Healthy
+ACC-00550,Enterprise,272900.0,2026-03-24,train,False,False,False,90,50.0,Healthy
+ACC-00551,Mid-market,18700.0,2026-12-26,test,True,False,True,82,61.2,Watch
+ACC-00552,Enterprise,145000.0,2026-12-20,test,False,False,False,74,50.0,At risk
+ACC-00553,Mid-market,32700.0,2026-10-08,test,True,False,False,76,41.5,At risk
+ACC-00554,Enterprise,64300.0,2026-09-05,test,True,False,True,100,90.8,Healthy
+ACC-00555,Mid-market,30100.0,2026-07-26,test,False,False,True,90,50.0,Healthy
+ACC-00556,Enterprise,112800.0,2026-10-21,test,True,False,False,92,48.4,Healthy
+ACC-00557,Mid-market,23500.0,2026-12-07,test,True,False,False,82,52.7,Watch
+ACC-00558,Mid-market,27900.0,2026-11-26,test,True,False,False,84,47.1,Watch
+ACC-00559,Enterprise,199800.0,2026-07-16,test,True,False,True,91,61.9,Healthy
+ACC-00560,Mid-market,59000.0,2026-11-02,test,True,False,False,92,62.7,Healthy
+ACC-00561,Mid-market,43100.0,2026-04-06,train,False,True,False,80,50.0,Watch
+ACC-00562,Mid-market,27900.0,2026-04-09,train,True,False,False,100,85.1,Healthy
+ACC-00563,Mid-market,35100.0,2026-05-15,train,False,True,False,69,50.0,At risk
+ACC-00564,Mid-market,72000.0,2026-09-23,test,False,True,False,80,50.0,Watch
+ACC-00565,Mid-market,27900.0,2026-03-11,train,False,False,False,80,50.0,Watch
+ACC-00566,Mid-market,43800.0,2026-07-31,test,True,False,False,82,65.3,Watch
+ACC-00567,Mid-market,19500.0,2026-04-16,train,True,False,False,92,67.3,Healthy
+ACC-00568,Enterprise,191100.0,2026-02-11,train,False,False,False,87,50.0,Healthy
+ACC-00569,Mid-market,28700.0,2026-04-09,train,True,False,False,100,100.0,Healthy
+ACC-00570,Mid-market,41800.0,2026-12-17,test,False,False,False,69,50.0,At risk
+ACC-00571,Mid-market,30600.0,2026-01-24,train,True,False,True,92,70.6,Healthy
+ACC-00572,Enterprise,123700.0,2026-05-16,train,False,False,False,74,50.0,At risk
+ACC-00573,Mid-market,51500.0,2026-07-27,test,True,False,False,91,51.5,Healthy
+ACC-00574,Enterprise,64700.0,2026-08-11,test,True,False,False,100,72.8,Healthy
+ACC-00575,Enterprise,339700.0,2026-09-26,test,True,False,False,92,55.5,Healthy
+ACC-00576,Mid-market,16900.0,2026-05-13,train,False,True,False,72,50.0,At risk
+ACC-00577,Mid-market,34300.0,2026-10-03,test,True,False,True,86,71.6,Watch
+ACC-00578,Enterprise,203500.0,2026-06-08,train,False,False,False,79,50.0,Watch
+ACC-00579,Enterprise,133000.0,2026-11-24,test,True,False,True,97,83.4,Healthy
+ACC-00580,Enterprise,168500.0,2026-02-02,train,False,False,False,69,50.0,At risk
+ACC-00581,Enterprise,44900.0,2026-03-21,train,True,False,True,76,47.5,At risk
+ACC-00582,Mid-market,20700.0,2026-06-09,train,True,False,False,100,68.6,Healthy
+ACC-00583,Mid-market,35400.0,2026-07-16,test,True,False,False,89,65.5,Healthy
+ACC-00584,Mid-market,35800.0,2026-10-07,test,True,True,False,78,46.3,Watch
+ACC-00585,Mid-market,30400.0,2026-02-14,train,True,False,False,76,31.1,At risk
+ACC-00586,Enterprise,160400.0,2026-03-12,train,True,False,False,100,65.3,Healthy
+ACC-00587,Mid-market,27200.0,2026-03-07,train,True,False,False,94,74.1,Healthy
+ACC-00588,Mid-market,54900.0,2026-09-17,test,True,False,False,87,72.4,Healthy
+ACC-00589,Mid-market,25600.0,2026-04-16,train,True,False,False,100,57.0,Healthy
+ACC-00590,Mid-market,21300.0,2026-06-15,train,False,False,False,87,50.0,Healthy
+ACC-00591,Enterprise,134600.0,2026-06-27,train,True,False,False,92,77.6,Healthy
+ACC-00592,Enterprise,352700.0,2026-06-16,train,False,False,False,90,50.0,Healthy
+ACC-00593,Enterprise,192100.0,2026-10-26,test,False,False,False,67,50.0,At risk
+ACC-00594,Mid-market,31400.0,2026-07-27,test,True,False,False,80,5.6,Watch
+ACC-00595,Mid-market,53700.0,2026-06-22,train,False,True,False,67,50.0,At risk
+ACC-00596,Mid-market,35100.0,2026-08-21,test,False,False,True,90,50.0,Healthy
+ACC-00597,Mid-market,78100.0,2026-04-30,train,True,False,False,69,22.7,At risk
+ACC-00598,Mid-market,27100.0,2026-06-07,train,False,False,False,80,50.0,Watch
+ACC-00599,Mid-market,39700.0,2026-12-28,test,True,True,False,97,71.6,Healthy
+ACC-00600,Mid-market,119700.0,2026-06-12,train,True,False,True,90,80.9,Healthy
+ACC-00601,Enterprise,66700.0,2026-05-09,train,True,False,False,100,91.7,Healthy
+ACC-00602,Mid-market,20500.0,2026-03-24,train,True,False,False,92,64.6,Healthy
+ACC-00603,Enterprise,35900.0,2026-03-20,train,True,False,True,90,100.0,Healthy
+ACC-00604,Mid-market,43700.0,2026-09-11,test,True,False,False,92,85.3,Healthy
+ACC-00605,Mid-market,25700.0,2026-10-08,test,False,False,False,90,50.0,Healthy
+ACC-00606,Enterprise,254700.0,2026-11-09,test,True,False,False,73,44.7,At risk
+ACC-00607,Enterprise,214200.0,2026-11-18,test,True,False,False,100,54.9,Healthy
+ACC-00608,Mid-market,171400.0,2026-01-20,train,True,False,False,100,85.3,Healthy
+ACC-00609,Mid-market,45400.0,2026-11-18,test,False,True,False,74,50.0,At risk
+ACC-00610,Enterprise,103200.0,2026-01-08,train,True,False,False,69,31.6,At risk
+ACC-00611,Mid-market,83600.0,2026-02-09,train,True,False,False,73,33.4,At risk
+ACC-00612,Enterprise,122700.0,2026-04-22,train,False,False,True,79,50.0,Watch
+ACC-00613,Mid-market,42500.0,2026-01-13,train,False,False,False,90,50.0,Healthy
+ACC-00614,Enterprise,125400.0,2026-04-27,train,True,False,True,100,87.7,Healthy
+ACC-00615,Mid-market,58600.0,2026-02-22,train,False,False,False,72,50.0,At risk
+ACC-00616,Mid-market,28000.0,2026-09-05,test,True,False,False,100,83.8,Healthy
+ACC-00617,Mid-market,53900.0,2026-02-06,train,True,False,True,84,40.8,Watch
+ACC-00618,Mid-market,41200.0,2026-06-16,train,True,False,False,75,42.2,At risk
+ACC-00619,Mid-market,38700.0,2026-05-13,train,True,False,False,84,66.8,Watch
+ACC-00620,Mid-market,178000.0,2026-07-30,test,True,True,False,97,55.0,Healthy
+ACC-00621,Enterprise,81700.0,2026-05-01,train,False,False,True,77,50.0,At risk
+ACC-00622,Mid-market,14900.0,2026-08-26,test,False,True,False,74,50.0,At risk
+ACC-00623,Enterprise,65600.0,2026-11-07,test,False,True,False,72,50.0,At risk
+ACC-00624,Enterprise,176500.0,2026-03-30,train,True,False,False,90,71.1,Healthy
+ACC-00625,Enterprise,117500.0,2026-03-09,train,True,False,True,100,80.0,Healthy
+ACC-00626,Enterprise,266800.0,2026-11-19,test,False,True,False,80,50.0,Watch
+ACC-00627,Enterprise,211800.0,2026-11-18,test,False,False,False,77,50.0,At risk
+ACC-00628,Mid-market,42000.0,2026-06-15,train,True,False,False,74,60.6,At risk
+ACC-00629,Enterprise,90500.0,2026-08-21,test,True,True,False,91,35.6,Healthy
+ACC-00630,Mid-market,26900.0,2026-03-27,train,True,False,True,100,85.7,Healthy
+ACC-00631,Enterprise,318600.0,2026-05-15,train,False,False,False,72,50.0,At risk
+ACC-00632,Enterprise,93600.0,2026-07-27,test,True,False,False,84,61.4,Watch
+ACC-00633,Enterprise,120900.0,2026-06-18,train,True,False,False,100,91.9,Healthy
+ACC-00634,Enterprise,244900.0,2026-09-28,test,True,False,False,84,58.0,Watch
+ACC-00635,Mid-market,47600.0,2026-03-05,train,False,False,False,85,50.0,Watch
+ACC-00636,Mid-market,143000.0,2026-01-27,train,False,False,False,69,50.0,At risk
+ACC-00637,Mid-market,61100.0,2026-05-17,train,False,False,True,82,50.0,Watch
+ACC-00638,Enterprise,101700.0,2026-11-09,test,True,False,True,89,89.4,Healthy
+ACC-00639,Mid-market,116500.0,2026-04-30,train,False,True,False,72,50.0,At risk
+ACC-00640,Enterprise,98000.0,2026-05-12,train,True,False,False,100,84.9,Healthy
+ACC-00641,Mid-market,22900.0,2026-10-19,test,True,False,False,92,58.6,Healthy
+ACC-00642,Enterprise,174200.0,2026-07-25,test,False,False,False,85,50.0,Watch
+ACC-00643,Enterprise,181600.0,2026-02-22,train,False,False,False,82,50.0,Watch
+ACC-00644,Mid-market,55800.0,2026-09-22,test,False,False,False,79,50.0,Watch
+ACC-00645,Mid-market,22300.0,2026-09-16,test,True,False,True,100,87.3,Healthy
+ACC-00646,Mid-market,68700.0,2026-12-22,test,True,False,False,94,37.2,Healthy
+ACC-00647,Enterprise,83800.0,2026-10-04,test,False,True,False,80,50.0,Watch
+ACC-00648,Mid-market,51000.0,2026-05-06,train,False,False,False,82,50.0,Watch
+ACC-00649,Enterprise,114300.0,2026-09-08,test,False,False,True,82,50.0,Watch
+ACC-00650,Mid-market,41700.0,2026-09-15,test,True,False,False,84,71.5,Watch
+ACC-00651,Mid-market,35900.0,2026-07-15,test,True,False,False,97,48.9,Healthy
+ACC-00652,Mid-market,32800.0,2026-06-24,train,False,False,False,69,50.0,At risk
+ACC-00653,Mid-market,16400.0,2026-06-02,train,False,False,False,90,50.0,Healthy
+ACC-00654,Mid-market,45300.0,2026-01-29,train,True,False,True,100,91.0,Healthy
+ACC-00655,Mid-market,51000.0,2026-05-03,train,True,False,False,89,74.9,Healthy
+ACC-00656,Mid-market,34200.0,2026-02-12,train,False,True,False,64,50.0,At risk
+ACC-00657,Mid-market,158800.0,2026-03-02,train,False,True,False,71,50.0,At risk
+ACC-00658,Enterprise,155400.0,2026-03-02,train,False,False,False,82,50.0,Watch
+ACC-00659,Enterprise,105800.0,2026-04-08,train,True,False,False,100,71.5,Healthy
+ACC-00660,Mid-market,24800.0,2026-11-25,test,True,False,False,78,32.2,Watch
+ACC-00661,Enterprise,110800.0,2026-02-04,train,True,False,True,100,77.6,Healthy
+ACC-00662,Mid-market,29900.0,2026-06-21,train,False,False,False,79,50.0,Watch
+ACC-00663,Mid-market,34900.0,2026-12-18,test,True,False,False,86,53.1,Watch
+ACC-00664,Enterprise,370900.0,2026-05-26,train,True,False,False,84,52.4,Watch
+ACC-00665,Mid-market,23200.0,2026-07-03,test,True,False,False,90,79.8,Healthy
+ACC-00666,Mid-market,19500.0,2026-07-28,test,False,True,False,69,50.0,At risk
+ACC-00667,Enterprise,151100.0,2026-04-25,train,False,False,False,82,50.0,Watch
+ACC-00668,Enterprise,102000.0,2026-11-18,test,False,False,False,90,50.0,Healthy
+ACC-00669,Mid-market,39300.0,2026-08-14,test,True,False,False,100,73.0,Healthy
+ACC-00670,Enterprise,173300.0,2026-01-15,train,True,False,True,100,98.5,Healthy
+ACC-00671,Enterprise,101100.0,2026-05-01,train,True,False,False,80,41.1,Watch
+ACC-00672,Mid-market,76400.0,2026-01-25,train,True,True,False,92,100.0,Healthy
+ACC-00673,Mid-market,54000.0,2026-04-18,train,False,False,False,90,50.0,Healthy
+ACC-00674,Mid-market,42400.0,2026-01-12,train,True,True,False,76,39.0,At risk
+ACC-00675,Mid-market,31300.0,2026-12-07,test,True,False,False,92,69.4,Healthy
+ACC-00676,Enterprise,152600.0,2026-09-20,test,False,False,False,90,50.0,Healthy
+ACC-00677,Enterprise,174200.0,2026-04-16,train,True,False,False,100,67.5,Healthy
+ACC-00678,Mid-market,9500.0,2026-05-02,train,True,False,False,92,80.5,Healthy
+ACC-00679,Mid-market,20500.0,2026-10-08,test,True,False,False,100,84.8,Healthy
+ACC-00680,Enterprise,318000.0,2026-05-10,train,True,True,False,80,36.9,Watch
+ACC-00681,Mid-market,28300.0,2026-03-11,train,True,False,False,100,83.7,Healthy
+ACC-00682,Mid-market,81300.0,2026-07-16,test,True,False,False,92,91.9,Healthy
+ACC-00683,Enterprise,117500.0,2026-08-24,test,True,False,True,100,93.0,Healthy
+ACC-00684,Enterprise,224400.0,2026-07-07,test,True,False,False,92,83.9,Healthy
+ACC-00685,Enterprise,46700.0,2026-10-17,test,True,False,False,90,79.3,Healthy
+ACC-00686,Mid-market,41700.0,2026-05-25,train,True,False,False,84,62.8,Watch
+ACC-00687,Mid-market,18700.0,2026-03-27,train,True,False,False,92,64.2,Healthy
+ACC-00688,Mid-market,44600.0,2026-08-06,test,True,False,False,70,34.0,At risk
+ACC-00689,Enterprise,137000.0,2026-02-03,train,True,False,True,85,59.8,Watch
+ACC-00690,Mid-market,52400.0,2026-02-27,train,True,False,False,92,57.9,Healthy
+ACC-00691,Enterprise,125400.0,2026-07-28,test,True,True,False,91,34.6,Healthy
+ACC-00692,Mid-market,37800.0,2026-12-15,test,True,False,False,100,90.1,Healthy
+ACC-00693,Mid-market,24000.0,2026-05-26,train,False,False,True,82,50.0,Watch
+ACC-00694,Mid-market,54500.0,2026-04-07,train,True,True,False,86,46.9,Watch
+ACC-00695,Enterprise,126800.0,2026-12-21,test,True,False,False,100,60.2,Healthy
+ACC-00696,Mid-market,83600.0,2026-06-04,train,True,True,False,100,56.0,Healthy
+ACC-00697,Mid-market,42800.0,2026-11-11,test,False,False,False,72,50.0,At risk
+ACC-00698,Mid-market,59100.0,2026-11-24,test,True,False,False,87,54.8,Healthy
+ACC-00699,Mid-market,80900.0,2026-06-24,train,True,False,False,100,73.3,Healthy
+ACC-00700,Enterprise,85800.0,2026-02-24,train,True,False,True,81,50.4,Watch
+ACC-00701,Enterprise,110100.0,2026-04-09,train,True,False,False,94,60.9,Healthy
+ACC-00702,Mid-market,68300.0,2026-10-08,test,True,False,False,76,46.7,At risk
+ACC-00703,Mid-market,59300.0,2026-10-23,test,True,False,False,83,41.0,Watch
+ACC-00704,Enterprise,126800.0,2026-11-14,test,False,False,False,90,50.0,Healthy
+ACC-00705,Mid-market,29500.0,2026-05-05,train,True,False,False,100,84.7,Healthy
+ACC-00706,Mid-market,19000.0,2026-06-01,train,True,False,True,94,79.8,Healthy
+ACC-00707,Enterprise,96900.0,2026-04-26,train,False,False,False,66,50.0,At risk
+ACC-00708,Enterprise,130800.0,2026-09-01,test,True,False,False,76,84.0,At risk
+ACC-00709,Mid-market,26000.0,2026-07-16,test,False,False,True,82,50.0,Watch
+ACC-00710,Mid-market,23300.0,2026-08-29,test,True,False,False,90,71.7,Healthy
+ACC-00711,Mid-market,31400.0,2026-11-22,test,True,False,True,90,71.4,Healthy
+ACC-00712,Mid-market,49100.0,2026-03-27,train,True,False,False,89,53.1,Healthy
+ACC-00713,Mid-market,20700.0,2026-08-14,test,False,False,False,72,50.0,At risk
+ACC-00714,Mid-market,57300.0,2026-10-31,test,False,False,False,77,50.0,At risk
+ACC-00715,Mid-market,98100.0,2026-01-24,train,True,False,False,79,58.5,Watch
+ACC-00716,Mid-market,29200.0,2026-05-22,train,True,False,True,100,67.0,Healthy
+ACC-00717,Mid-market,35100.0,2026-07-23,test,False,False,False,72,50.0,At risk
+ACC-00718,Enterprise,90000.0,2026-11-19,test,True,False,False,80,27.7,Watch
+ACC-00719,Mid-market,58100.0,2026-03-06,train,True,False,False,95,65.3,Healthy
+ACC-00720,Mid-market,28600.0,2026-12-29,test,False,True,False,79,50.0,Watch
+ACC-00721,Enterprise,188100.0,2026-05-13,train,True,False,False,100,77.6,Healthy
+ACC-00722,Mid-market,55400.0,2026-09-12,test,True,True,False,65,3.5,At risk
+ACC-00723,Mid-market,55000.0,2026-06-28,train,True,True,False,65,21.4,At risk
+ACC-00724,Mid-market,23700.0,2026-01-23,train,True,False,False,94,58.5,Healthy
+ACC-00725,Enterprise,166900.0,2026-09-26,test,False,False,False,90,50.0,Healthy
+ACC-00726,Mid-market,128600.0,2026-02-14,train,False,True,False,80,50.0,Watch
+ACC-00727,Enterprise,98200.0,2026-09-26,test,True,False,False,82,56.5,Watch
+ACC-00728,Enterprise,116200.0,2026-07-26,test,True,False,True,90,65.9,Healthy
+ACC-00729,Enterprise,215400.0,2026-05-04,train,True,False,False,83,46.9,Watch
+ACC-00730,Mid-market,19000.0,2026-02-14,train,False,True,False,66,50.0,At risk
+ACC-00731,Mid-market,29900.0,2026-12-22,test,True,False,False,90,66.5,Healthy
+ACC-00732,Mid-market,57500.0,2026-09-21,test,False,True,False,82,50.0,Watch
+ACC-00733,Mid-market,22400.0,2026-01-11,train,False,False,False,80,50.0,Watch
+ACC-00734,Mid-market,25200.0,2026-07-11,test,True,False,False,79,57.9,Watch
+ACC-00735,Enterprise,59500.0,2026-12-07,test,False,False,False,82,50.0,Watch
+ACC-00736,Enterprise,50300.0,2026-06-28,train,False,False,True,90,50.0,Healthy
+ACC-00737,Mid-market,43300.0,2026-09-30,test,False,False,False,80,50.0,Watch
+ACC-00738,Mid-market,27700.0,2026-08-20,test,False,False,False,90,50.0,Healthy
+ACC-00739,Mid-market,66400.0,2026-09-18,test,True,False,False,82,68.5,Watch
+ACC-00740,Enterprise,81200.0,2026-10-23,test,True,True,False,70,28.1,At risk
+ACC-00741,Mid-market,61300.0,2026-06-06,train,False,False,False,72,50.0,At risk
+ACC-00742,Mid-market,89800.0,2026-11-22,test,True,False,False,82,72.1,Watch
+ACC-00743,Mid-market,40800.0,2026-08-19,test,False,False,False,82,50.0,Watch
+ACC-00744,Enterprise,152200.0,2026-05-15,train,False,True,False,69,50.0,At risk
+ACC-00745,Enterprise,119600.0,2026-06-04,train,False,True,False,82,50.0,Watch
+ACC-00746,Mid-market,40300.0,2026-01-15,train,False,False,False,90,50.0,Healthy
+ACC-00747,Mid-market,13700.0,2026-01-04,train,False,True,False,77,50.0,At risk
+ACC-00748,Mid-market,48800.0,2026-12-23,test,True,False,False,89,59.1,Healthy
+ACC-00749,Mid-market,18800.0,2026-07-20,test,False,False,True,87,50.0,Healthy
+ACC-00750,Enterprise,66400.0,2026-12-16,test,True,False,True,95,92.9,Healthy
+ACC-00751,Mid-market,47500.0,2026-06-09,train,True,False,False,92,47.5,Healthy
+ACC-00752,Mid-market,25700.0,2026-08-23,test,True,True,False,87,74.3,Healthy
+ACC-00753,Enterprise,157400.0,2026-06-28,train,True,False,True,86,79.3,Watch
+ACC-00754,Mid-market,38600.0,2026-02-24,train,True,False,True,87,92.5,Healthy
+ACC-00755,Mid-market,44200.0,2026-07-24,test,False,False,False,82,50.0,Watch
+ACC-00756,Mid-market,41100.0,2026-08-16,test,True,False,False,100,88.2,Healthy
+ACC-00757,Enterprise,144500.0,2026-10-24,test,True,False,False,92,90.9,Healthy
+ACC-00758,Mid-market,74200.0,2026-04-10,train,False,True,False,90,50.0,Healthy
+ACC-00759,Mid-market,23400.0,2026-07-29,test,True,True,False,100,82.2,Healthy
+ACC-00760,Mid-market,93300.0,2026-06-17,train,False,True,False,72,50.0,At risk
+ACC-00761,Mid-market,34500.0,2026-07-16,test,False,False,False,82,50.0,Watch
+ACC-00762,Mid-market,32500.0,2026-07-26,test,False,True,False,69,50.0,At risk
+ACC-00763,Mid-market,91500.0,2026-06-16,train,False,True,False,69,50.0,At risk
+ACC-00764,Enterprise,81200.0,2026-12-14,test,True,True,False,80,31.7,Watch
+ACC-00765,Mid-market,65700.0,2026-07-13,test,True,False,True,92,52.3,Healthy
+ACC-00766,Mid-market,58900.0,2026-07-28,test,True,False,False,100,82.0,Healthy
+ACC-00767,Enterprise,158800.0,2026-10-06,test,True,False,True,100,74.0,Healthy
+ACC-00768,Mid-market,27800.0,2026-11-15,test,True,False,False,92,78.8,Healthy
+ACC-00769,Mid-market,25800.0,2026-09-02,test,False,False,False,69,50.0,At risk
+ACC-00770,Mid-market,29200.0,2026-12-14,test,True,False,False,86,46.5,Watch
+ACC-00771,Mid-market,34800.0,2026-07-23,test,True,False,False,92,59.5,Healthy
+ACC-00772,Enterprise,72700.0,2026-01-08,train,True,False,False,89,48.3,Healthy
+ACC-00773,Enterprise,59400.0,2026-07-02,test,True,False,False,92,62.0,Healthy
+ACC-00774,Mid-market,13700.0,2026-03-10,train,False,False,False,82,50.0,Watch
+ACC-00775,Enterprise,305400.0,2026-09-03,test,True,False,True,100,81.1,Healthy
+ACC-00776,Enterprise,98100.0,2026-12-30,test,True,False,False,90,65.8,Healthy
+ACC-00777,Mid-market,32300.0,2026-01-09,train,True,True,False,72,25.4,At risk
+ACC-00778,Mid-market,44300.0,2026-09-04,test,False,False,False,87,50.0,Healthy
+ACC-00779,Mid-market,52100.0,2026-06-04,train,True,False,True,100,65.2,Healthy
+ACC-00780,Mid-market,47400.0,2026-10-04,test,True,False,False,92,57.0,Healthy
+ACC-00781,Enterprise,130800.0,2026-08-09,test,True,False,False,95,84.8,Healthy
+ACC-00782,Mid-market,33700.0,2026-04-19,train,True,False,False,100,46.7,Healthy
+ACC-00783,Mid-market,28800.0,2026-11-26,test,False,False,True,87,50.0,Healthy
+ACC-00784,Mid-market,42400.0,2026-04-07,train,True,False,False,92,58.1,Healthy
+ACC-00785,Enterprise,384600.0,2026-05-02,train,True,False,False,92,77.0,Healthy
+ACC-00786,Mid-market,30600.0,2026-08-11,test,False,False,False,82,50.0,Watch
+ACC-00787,Enterprise,117500.0,2026-08-06,test,False,True,False,77,50.0,At risk
+ACC-00788,Mid-market,17900.0,2026-06-29,train,True,False,False,87,62.8,Healthy
+ACC-00789,Enterprise,205300.0,2026-01-10,train,True,False,False,90,73.5,Healthy
+ACC-00790,Enterprise,194500.0,2026-01-03,train,True,False,True,100,92.8,Healthy
+ACC-00791,Mid-market,35000.0,2026-03-04,train,False,True,False,77,50.0,At risk
+ACC-00792,Enterprise,126400.0,2026-03-10,train,True,False,False,86,53.0,Watch
+ACC-00793,Enterprise,104400.0,2026-06-02,train,True,False,True,97,92.5,Healthy
+ACC-00794,Mid-market,40300.0,2026-09-07,test,True,True,False,79,49.0,Watch
+ACC-00795,Enterprise,347000.0,2026-02-09,train,True,False,False,92,78.0,Healthy
+ACC-00796,Enterprise,302300.0,2026-09-20,test,True,False,False,91,67.2,Healthy
+ACC-00797,Mid-market,35700.0,2026-12-27,test,True,False,True,100,68.7,Healthy
+ACC-00798,Enterprise,148700.0,2026-01-01,train,True,False,False,78,54.7,Watch
+ACC-00799,Mid-market,22000.0,2026-06-06,train,False,False,False,82,50.0,Watch
+ACC-00800,Enterprise,125100.0,2026-10-21,test,True,False,False,82,57.3,Watch
+ACC-00801,Enterprise,137100.0,2026-12-18,test,True,False,False,85,49.6,Watch
+ACC-00802,Mid-market,49700.0,2026-03-14,train,True,False,True,92,92.0,Healthy
+ACC-00803,Enterprise,132400.0,2026-10-05,test,False,False,False,90,50.0,Healthy
+ACC-00804,Mid-market,26100.0,2026-07-05,test,True,False,False,100,86.2,Healthy
+ACC-00805,Enterprise,169900.0,2026-02-05,train,False,False,False,77,50.0,At risk
+ACC-00806,Mid-market,92300.0,2026-08-14,test,False,False,False,82,50.0,Watch
+ACC-00807,Mid-market,32100.0,2026-05-27,train,True,False,False,84,62.5,Watch
+ACC-00808,Enterprise,98200.0,2026-10-14,test,True,False,False,78,37.5,Watch
+ACC-00809,Enterprise,190400.0,2026-06-10,train,False,False,False,74,50.0,At risk
+ACC-00810,Enterprise,201500.0,2026-08-04,test,True,False,True,90,96.8,Healthy
+ACC-00811,Enterprise,166700.0,2026-04-14,train,False,False,False,82,50.0,Watch
+ACC-00812,Mid-market,36000.0,2026-04-12,train,True,True,False,100,88.3,Healthy
+ACC-00813,Enterprise,171900.0,2026-11-01,test,False,False,False,80,50.0,Watch
+ACC-00814,Mid-market,119200.0,2026-08-24,test,True,False,False,84,35.6,Watch
+ACC-00815,Enterprise,193100.0,2026-09-12,test,True,False,True,92,89.3,Healthy
+ACC-00816,Mid-market,38200.0,2026-06-17,train,False,False,False,82,50.0,Watch
+ACC-00817,Mid-market,28100.0,2026-05-14,train,False,True,False,79,50.0,Watch
+ACC-00818,Mid-market,155300.0,2026-05-28,train,True,True,False,76,37.9,At risk
+ACC-00819,Enterprise,169600.0,2026-10-15,test,True,False,False,100,71.7,Healthy
+ACC-00820,Mid-market,41900.0,2026-11-26,test,True,False,True,92,69.6,Healthy
+ACC-00821,Enterprise,117400.0,2026-12-29,test,True,True,False,70,3.5,At risk
+ACC-00822,Enterprise,260600.0,2026-03-15,train,True,False,False,100,84.1,Healthy
+ACC-00823,Mid-market,47200.0,2026-12-19,test,False,False,False,80,50.0,Watch
+ACC-00824,Mid-market,84800.0,2026-05-17,train,True,False,False,100,79.1,Healthy
+ACC-00825,Mid-market,72400.0,2026-06-29,train,False,False,True,80,50.0,Watch
+ACC-00826,Mid-market,41700.0,2026-12-12,test,True,False,False,71,55.7,At risk
+ACC-00827,Mid-market,41500.0,2026-07-11,test,False,False,True,80,50.0,Watch
+ACC-00828,Enterprise,163800.0,2026-01-09,train,True,False,True,100,65.1,Healthy
+ACC-00829,Mid-market,50800.0,2026-01-20,train,True,False,False,100,82.2,Healthy
+ACC-00830,Enterprise,90100.0,2026-08-28,test,False,False,True,72,50.0,At risk
+ACC-00831,Enterprise,131800.0,2026-03-02,train,True,False,False,92,89.5,Healthy
+ACC-00832,Mid-market,35000.0,2026-03-29,train,False,False,False,82,50.0,Watch
+ACC-00833,Mid-market,21800.0,2026-04-04,train,True,False,False,100,67.9,Healthy
+ACC-00834,Mid-market,84000.0,2026-09-06,test,True,True,False,62,36.6,At risk
+ACC-00835,Mid-market,30300.0,2026-03-10,train,True,True,False,89,69.0,Healthy
+ACC-00836,Enterprise,97700.0,2026-07-05,test,False,False,True,80,50.0,Watch
+ACC-00837,Mid-market,49100.0,2026-07-31,test,True,False,False,100,67.9,Healthy
+ACC-00838,Mid-market,27800.0,2026-02-06,train,False,True,False,79,50.0,Watch
+ACC-00839,Enterprise,170200.0,2026-07-07,test,False,True,False,79,50.0,Watch
+ACC-00840,Enterprise,286400.0,2026-06-11,train,False,False,False,87,50.0,Healthy
+ACC-00841,Enterprise,205100.0,2026-11-22,test,False,False,False,79,50.0,Watch
+ACC-00842,Mid-market,79200.0,2026-03-23,train,True,False,False,84,56.1,Watch
+ACC-00843,Mid-market,66600.0,2026-05-05,train,True,True,False,70,15.4,At risk
+ACC-00844,Mid-market,33900.0,2026-07-01,test,True,False,False,95,75.3,Healthy
+ACC-00845,Enterprise,163700.0,2026-01-19,train,True,False,False,100,77.1,Healthy
+ACC-00846,Mid-market,49200.0,2026-04-26,train,True,False,True,100,69.8,Healthy
+ACC-00847,Mid-market,24900.0,2026-01-15,train,True,False,False,100,88.7,Healthy
+ACC-00848,Mid-market,30900.0,2026-08-11,test,True,False,False,75,49.7,At risk
+ACC-00849,Mid-market,42800.0,2026-10-05,test,False,False,False,87,50.0,Healthy
+ACC-00850,Enterprise,212400.0,2026-07-04,test,False,True,False,80,50.0,Watch
+ACC-00851,Mid-market,48700.0,2026-04-24,train,True,False,False,89,76.7,Healthy
+ACC-00852,Mid-market,49200.0,2026-09-01,test,True,False,False,77,15.8,At risk
+ACC-00853,Mid-market,37000.0,2026-05-26,train,False,True,False,72,50.0,At risk
+ACC-00854,Mid-market,52700.0,2026-01-02,train,True,False,False,100,75.2,Healthy
+ACC-00855,Enterprise,142900.0,2026-03-27,train,True,False,False,83,19.2,Watch
+ACC-00856,Enterprise,238000.0,2026-04-06,train,True,False,False,92,73.5,Healthy
+ACC-00857,Mid-market,97800.0,2026-12-06,test,False,False,False,74,50.0,At risk
+ACC-00858,Enterprise,402000.0,2026-09-13,test,True,False,False,100,72.8,Healthy
+ACC-00859,Mid-market,62200.0,2026-05-15,train,True,False,True,100,88.2,Healthy
+ACC-00860,Enterprise,282500.0,2026-04-27,train,False,False,False,80,50.0,Watch
+ACC-00861,Enterprise,91400.0,2026-08-23,test,False,False,False,90,50.0,Healthy
+ACC-00862,Mid-market,46500.0,2026-08-29,test,True,False,False,97,59.0,Healthy
+ACC-00863,Enterprise,142900.0,2026-10-31,test,False,False,False,82,50.0,Watch
+ACC-00864,Mid-market,32200.0,2026-05-19,train,False,False,False,82,50.0,Watch
+ACC-00865,Mid-market,57700.0,2026-02-19,train,True,False,True,100,92.6,Healthy
+ACC-00866,Mid-market,39300.0,2026-08-05,test,True,False,False,84,44.4,Watch
+ACC-00867,Mid-market,70100.0,2026-06-19,train,True,False,False,92,98.3,Healthy
+ACC-00868,Mid-market,25500.0,2026-04-16,train,True,False,False,94,59.5,Healthy
+ACC-00869,Mid-market,47400.0,2026-09-25,test,False,False,False,82,50.0,Watch
+ACC-00870,Enterprise,423200.0,2026-09-01,test,False,False,False,79,50.0,Watch
+ACC-00871,Enterprise,94900.0,2026-10-16,test,False,False,False,82,50.0,Watch
+ACC-00872,Mid-market,24300.0,2026-06-13,train,True,False,False,84,60.6,Watch
+ACC-00873,Mid-market,53600.0,2026-07-22,test,True,False,False,90,54.1,Healthy
+ACC-00874,Mid-market,40100.0,2026-05-15,train,True,False,False,92,72.5,Healthy
+ACC-00875,Mid-market,26600.0,2026-11-03,test,False,True,False,80,50.0,Watch
+ACC-00876,Mid-market,67500.0,2026-04-13,train,True,False,True,100,98.9,Healthy
+ACC-00877,Mid-market,38800.0,2026-06-05,train,False,True,False,80,50.0,Watch
+ACC-00878,Mid-market,73700.0,2026-08-24,test,True,False,False,95,61.7,Healthy
+ACC-00879,Mid-market,32200.0,2026-08-10,test,True,True,False,76,42.3,At risk
+ACC-00880,Mid-market,103100.0,2026-06-15,train,True,False,False,91,41.1,Healthy
+ACC-00881,Mid-market,42300.0,2026-04-30,train,False,False,True,80,50.0,Watch
+ACC-00882,Mid-market,32300.0,2026-08-06,test,True,False,True,75,33.0,At risk
+ACC-00883,Mid-market,24100.0,2026-04-08,train,True,False,False,82,94.1,Watch
+ACC-00884,Mid-market,33300.0,2026-10-21,test,True,False,False,72,41.6,At risk
+ACC-00885,Enterprise,94700.0,2026-12-26,test,False,False,False,80,50.0,Watch
+ACC-00886,Mid-market,27400.0,2026-09-25,test,True,False,False,100,93.3,Healthy
+ACC-00887,Mid-market,25100.0,2026-06-30,train,True,False,True,100,84.4,Healthy
+ACC-00888,Mid-market,20200.0,2026-06-24,train,False,False,False,72,50.0,At risk
+ACC-00889,Mid-market,73600.0,2026-02-23,train,True,False,False,97,68.7,Healthy
+ACC-00890,Enterprise,231000.0,2026-10-17,test,True,False,False,100,71.5,Healthy
+ACC-00891,Mid-market,29500.0,2026-05-30,train,True,False,False,92,73.8,Healthy
+ACC-00892,Enterprise,140700.0,2026-08-06,test,False,False,False,90,50.0,Healthy
+ACC-00893,Mid-market,45400.0,2026-04-08,train,True,True,False,92,70.3,Healthy
+ACC-00894,Mid-market,26800.0,2026-02-23,train,False,False,False,90,50.0,Healthy
+ACC-00895,Enterprise,124300.0,2026-04-20,train,False,False,False,87,50.0,Healthy
+ACC-00896,Mid-market,28800.0,2026-04-15,train,False,True,False,87,50.0,Healthy
+ACC-00897,Mid-market,89600.0,2026-02-21,train,True,False,False,78,50.1,Watch
+ACC-00898,Mid-market,31600.0,2026-05-31,train,True,False,True,78,58.6,Watch
+ACC-00899,Mid-market,39200.0,2026-04-29,train,True,True,False,77,28.3,At risk
+ACC-00900,Enterprise,199900.0,2026-07-01,test,False,False,False,90,50.0,Healthy
+ACC-00901,Mid-market,20300.0,2026-02-08,train,True,True,False,100,70.3,Healthy
+ACC-00902,Enterprise,83400.0,2026-02-02,train,True,False,False,72,36.9,At risk
+ACC-00903,Mid-market,67800.0,2026-03-17,train,False,False,True,79,50.0,Watch
+ACC-00904,Enterprise,218300.0,2026-11-18,test,False,False,False,90,50.0,Healthy
+ACC-00905,Mid-market,52900.0,2026-02-06,train,True,False,False,84,70.2,Watch
+ACC-00906,Mid-market,71900.0,2026-03-31,train,True,False,False,92,80.7,Healthy
+ACC-00907,Enterprise,269400.0,2026-06-02,train,False,False,False,90,50.0,Healthy
+ACC-00908,Mid-market,52900.0,2026-11-17,test,True,False,False,73,41.9,At risk
+ACC-00909,Enterprise,140600.0,2026-07-27,test,True,False,True,97,93.0,Healthy
+ACC-00910,Mid-market,23300.0,2026-02-06,train,True,False,True,100,98.8,Healthy
+ACC-00911,Mid-market,39900.0,2026-09-15,test,True,False,False,100,90.0,Healthy
+ACC-00912,Mid-market,49200.0,2026-02-11,train,True,False,True,97,66.5,Healthy
+ACC-00913,Mid-market,71200.0,2026-11-20,test,True,False,False,89,63.4,Healthy
+ACC-00914,Mid-market,50200.0,2026-08-24,test,True,False,False,80,38.7,Watch
+ACC-00915,Enterprise,99900.0,2026-08-07,test,False,False,False,72,50.0,At risk
+ACC-00916,Enterprise,60300.0,2026-04-12,train,True,False,False,100,67.1,Healthy
+ACC-00917,Mid-market,67900.0,2026-07-15,test,True,False,True,94,50.1,Healthy
+ACC-00918,Mid-market,24600.0,2026-02-09,train,True,False,False,70,53.8,At risk
+ACC-00919,Mid-market,20900.0,2026-06-24,train,True,False,True,95,84.0,Healthy
+ACC-00920,Mid-market,41600.0,2026-11-11,test,False,False,True,90,50.0,Healthy
+ACC-00921,Enterprise,273900.0,2026-07-03,test,True,False,False,71,53.6,At risk
+ACC-00922,Mid-market,54800.0,2026-09-25,test,False,False,False,90,50.0,Healthy
+ACC-00923,Enterprise,97800.0,2026-09-30,test,False,False,False,80,50.0,Watch
+ACC-00924,Mid-market,67500.0,2026-08-06,test,False,False,False,82,50.0,Watch
+ACC-00925,Enterprise,218000.0,2026-12-22,test,True,False,True,86,49.5,Watch
+ACC-00926,Enterprise,190200.0,2026-07-06,test,True,False,False,82,68.1,Watch
+ACC-00927,Mid-market,39300.0,2026-09-16,test,False,False,False,72,50.0,At risk
+ACC-00928,Mid-market,54200.0,2026-02-17,train,True,True,False,75,17.1,At risk
+ACC-00929,Mid-market,39400.0,2026-11-25,test,False,False,True,90,50.0,Healthy
+ACC-00930,Enterprise,172600.0,2026-12-17,test,True,False,True,92,88.7,Healthy
+ACC-00931,Enterprise,76900.0,2026-07-25,test,True,False,False,82,65.0,Watch
+ACC-00932,Mid-market,21900.0,2026-04-25,train,False,False,True,82,50.0,Watch
+ACC-00933,Mid-market,57500.0,2026-09-12,test,True,False,False,75,43.2,At risk
+ACC-00934,Enterprise,291600.0,2026-09-08,test,True,False,True,92,83.4,Healthy
+ACC-00935,Enterprise,161300.0,2026-09-14,test,True,False,False,94,65.6,Healthy
+ACC-00936,Mid-market,21700.0,2026-12-26,test,False,False,False,82,50.0,Watch
+ACC-00937,Enterprise,125000.0,2026-01-05,train,False,False,False,90,50.0,Healthy
+ACC-00938,Mid-market,34900.0,2026-05-02,train,True,False,False,81,69.3,Watch
+ACC-00939,Mid-market,45400.0,2026-09-15,test,True,True,False,84,65.2,Watch
+ACC-00940,Mid-market,31100.0,2026-03-20,train,True,False,False,92,63.4,Healthy
+ACC-00941,Mid-market,32500.0,2026-10-18,test,True,False,False,97,66.8,Healthy
+ACC-00942,Mid-market,113400.0,2026-04-30,train,False,False,False,72,50.0,At risk
+ACC-00943,Mid-market,16300.0,2026-08-06,test,False,False,False,90,50.0,Healthy
+ACC-00944,Enterprise,106400.0,2026-05-06,train,False,False,False,90,50.0,Healthy
+ACC-00945,Mid-market,65600.0,2026-03-28,train,False,True,False,69,50.0,At risk
+ACC-00946,Mid-market,93600.0,2026-07-24,test,True,False,False,100,68.0,Healthy
+ACC-00947,Enterprise,209600.0,2026-10-07,test,False,False,False,67,50.0,At risk
+ACC-00948,Mid-market,44300.0,2026-01-25,train,True,False,True,90,86.5,Healthy
+ACC-00949,Enterprise,280300.0,2026-11-22,test,True,False,False,100,87.5,Healthy
+ACC-00950,Enterprise,160100.0,2026-07-16,test,True,False,False,86,49.7,Watch
+ACC-00951,Mid-market,79800.0,2026-07-08,test,True,False,False,90,55.3,Healthy
+ACC-00952,Mid-market,28000.0,2026-12-11,test,True,False,True,94,78.9,Healthy
+ACC-00953,Mid-market,55600.0,2026-05-05,train,True,True,False,95,54.8,Healthy
+ACC-00954,Mid-market,43600.0,2026-05-15,train,True,True,False,76,59.7,At risk
+ACC-00955,Mid-market,49300.0,2026-11-21,test,False,False,False,79,50.0,Watch
+ACC-00956,Mid-market,19400.0,2026-05-30,train,True,False,True,92,71.7,Healthy
+ACC-00957,Enterprise,64500.0,2026-01-10,train,True,False,False,94,51.1,Healthy
+ACC-00958,Mid-market,90500.0,2026-09-03,test,False,False,False,87,50.0,Healthy
+ACC-00959,Mid-market,24100.0,2026-05-12,train,True,False,False,83,47.0,Watch
+ACC-00960,Enterprise,184900.0,2026-08-17,test,True,False,False,85,31.7,Watch
+ACC-00961,Enterprise,369300.0,2026-12-24,test,True,False,False,78,38.2,Watch
+ACC-00962,Mid-market,72600.0,2026-02-23,train,False,True,False,74,50.0,At risk
+ACC-00963,Mid-market,57800.0,2026-04-18,train,True,False,False,90,68.1,Healthy
+ACC-00964,Enterprise,216000.0,2026-04-15,train,False,True,False,72,50.0,At risk
+ACC-00965,Mid-market,57000.0,2026-04-10,train,False,True,False,79,50.0,Watch
+ACC-00966,Mid-market,69600.0,2026-11-03,test,False,False,False,69,50.0,At risk
+ACC-00967,Enterprise,238100.0,2026-06-17,train,True,False,False,84,61.0,Watch
+ACC-00968,Enterprise,210900.0,2026-11-16,test,False,False,False,67,50.0,At risk
+ACC-00969,Mid-market,24000.0,2026-12-31,test,True,False,False,83,47.3,Watch
+ACC-00970,Enterprise,228000.0,2026-09-03,test,True,False,False,89,50.7,Healthy
+ACC-00971,Mid-market,60900.0,2026-12-24,test,True,False,False,76,49.7,At risk
+ACC-00972,Enterprise,124100.0,2026-08-12,test,False,True,False,80,50.0,Watch
+ACC-00973,Enterprise,314000.0,2026-06-18,train,False,False,False,80,50.0,Watch
+ACC-00974,Enterprise,94700.0,2026-06-10,train,True,False,False,95,85.9,Healthy
+ACC-00975,Mid-market,38500.0,2026-01-26,train,False,False,False,90,50.0,Healthy
+ACC-00976,Enterprise,203700.0,2026-02-15,train,True,False,False,89,70.7,Healthy
+ACC-00977,Enterprise,165000.0,2026-03-08,train,True,False,True,81,81.8,Watch
+ACC-00978,Mid-market,62200.0,2026-04-19,train,False,True,False,77,50.0,At risk
+ACC-00979,Mid-market,115000.0,2026-03-20,train,True,False,False,92,85.7,Healthy
+ACC-00980,Mid-market,30100.0,2026-03-05,train,False,False,False,82,50.0,Watch
+ACC-00981,Enterprise,198200.0,2026-07-02,test,True,False,False,81,45.5,Watch
+ACC-00982,Mid-market,53500.0,2026-08-11,test,False,False,True,77,50.0,At risk
+ACC-00983,Mid-market,36600.0,2026-04-05,train,True,False,False,100,70.7,Healthy
+ACC-00984,Mid-market,79700.0,2026-02-19,train,True,True,False,78,46.2,Watch
+ACC-00985,Mid-market,51900.0,2026-02-28,train,True,True,False,78,29.9,Watch
+ACC-00986,Enterprise,81900.0,2026-11-25,test,False,False,False,85,50.0,Watch
+ACC-00987,Mid-market,60300.0,2026-03-13,train,False,False,False,74,50.0,At risk
+ACC-00988,Mid-market,23400.0,2026-07-03,test,True,False,False,76,48.3,At risk
+ACC-00989,Enterprise,113100.0,2026-03-18,train,False,False,False,79,50.0,Watch
+ACC-00990,Enterprise,90900.0,2026-10-04,test,True,False,True,100,94.2,Healthy
+ACC-00991,Enterprise,110800.0,2026-07-04,test,True,False,False,89,67.5,Healthy
+ACC-00992,Enterprise,193300.0,2026-09-30,test,True,False,True,94,78.8,Healthy
+ACC-00993,Mid-market,59300.0,2026-01-16,train,False,False,False,74,50.0,At risk
+ACC-00994,Enterprise,170800.0,2026-08-19,test,True,False,True,92,58.4,Healthy
+ACC-00995,Enterprise,124600.0,2026-07-14,test,False,True,False,72,50.0,At risk
+ACC-00996,Mid-market,80300.0,2026-01-10,train,False,False,False,90,50.0,Healthy
+ACC-00997,Mid-market,55900.0,2026-03-01,train,True,False,True,92,82.2,Healthy
+ACC-00998,Mid-market,125900.0,2026-01-14,train,False,False,False,77,50.0,At risk
+ACC-00999,Mid-market,68400.0,2026-07-23,test,True,False,False,84,72.5,Watch
+ACC-01000,Mid-market,21300.0,2026-04-23,train,True,False,False,91,51.0,Healthy
+ACC-01001,Mid-market,23900.0,2026-04-02,train,True,False,True,100,91.7,Healthy
+ACC-01002,Mid-market,21500.0,2026-09-15,test,False,False,False,72,50.0,At risk
+ACC-01003,Mid-market,27800.0,2026-04-03,train,True,False,False,94,33.1,Healthy
+ACC-01004,Mid-market,33200.0,2026-06-23,train,False,False,False,69,50.0,At risk
+ACC-01005,Enterprise,99900.0,2026-08-15,test,True,False,False,80,33.3,Watch
+ACC-01006,Enterprise,90900.0,2026-01-02,train,False,True,False,71,50.0,At risk
+ACC-01007,Enterprise,187900.0,2026-09-15,test,False,True,False,74,50.0,At risk
+ACC-01008,Enterprise,174400.0,2026-11-02,test,True,False,False,86,52.5,Watch
+ACC-01009,Mid-market,41000.0,2026-02-22,train,False,False,True,77,50.0,At risk
+ACC-01010,Mid-market,43400.0,2026-06-25,train,True,False,False,88,37.8,Healthy
+ACC-01011,Mid-market,38100.0,2026-09-16,test,True,False,False,100,85.3,Healthy
+ACC-01012,Enterprise,72500.0,2026-06-26,train,False,True,False,72,50.0,At risk
+ACC-01013,Mid-market,22900.0,2026-07-07,test,False,False,False,82,50.0,Watch
+ACC-01014,Enterprise,170700.0,2026-06-24,train,True,False,False,69,32.7,At risk
+ACC-01015,Enterprise,159800.0,2026-03-03,train,True,False,False,86,52.0,Watch
+ACC-01016,Mid-market,22100.0,2026-09-04,test,False,False,False,72,50.0,At risk
+ACC-01017,Mid-market,17900.0,2026-03-17,train,False,False,False,72,50.0,At risk
+ACC-01018,Mid-market,40400.0,2026-06-12,train,False,True,False,69,50.0,At risk
+ACC-01019,Mid-market,43700.0,2026-06-28,train,True,False,False,82,63.8,Watch
+ACC-01020,Enterprise,186800.0,2026-01-07,train,True,False,False,75,41.2,At risk
+ACC-01021,Enterprise,125500.0,2026-03-16,train,False,False,False,82,50.0,Watch
+ACC-01022,Mid-market,49400.0,2026-04-15,train,True,False,False,94,63.4,Healthy
+ACC-01023,Mid-market,34100.0,2026-06-27,train,True,False,False,92,89.0,Healthy
+ACC-01024,Mid-market,41900.0,2026-07-11,test,False,False,False,85,50.0,Watch
+ACC-01025,Mid-market,28400.0,2026-03-18,train,True,True,False,81,46.5,Watch
+ACC-01026,Mid-market,69900.0,2026-09-05,test,False,False,False,67,50.0,At risk
+ACC-01027,Mid-market,33800.0,2026-10-31,test,True,False,False,70,28.2,At risk
+ACC-01028,Mid-market,14200.0,2026-06-14,train,True,True,False,79,75.0,Watch
+ACC-01029,Mid-market,63400.0,2026-05-13,train,False,False,False,82,50.0,Watch
+ACC-01030,Mid-market,41100.0,2026-11-16,test,True,False,False,89,65.5,Healthy
+ACC-01031,Mid-market,52500.0,2026-09-08,test,False,False,False,90,50.0,Healthy
+ACC-01032,Mid-market,103300.0,2026-01-02,train,True,False,False,67,31.7,At risk
+ACC-01033,Mid-market,59000.0,2026-08-23,test,True,False,False,73,47.6,At risk
+ACC-01034,Mid-market,20700.0,2026-01-21,train,False,False,False,72,50.0,At risk
+ACC-01035,Mid-market,31200.0,2026-03-12,train,True,False,False,94,72.1,Healthy
+ACC-01036,Mid-market,27700.0,2026-05-29,train,False,True,False,77,50.0,At risk
+ACC-01037,Mid-market,19400.0,2026-09-22,test,False,False,False,79,50.0,Watch
+ACC-01038,Mid-market,21800.0,2026-09-10,test,True,False,False,100,86.3,Healthy
+ACC-01039,Mid-market,49000.0,2026-05-21,train,False,False,False,90,50.0,Healthy
+ACC-01040,Mid-market,22200.0,2026-10-27,test,False,False,False,85,50.0,Watch
+ACC-01041,Mid-market,28100.0,2026-07-01,test,False,False,False,79,50.0,Watch
+ACC-01042,Enterprise,66600.0,2026-12-21,test,True,True,False,78,33.9,Watch
+ACC-01043,Enterprise,72500.0,2026-11-06,test,True,False,True,100,84.4,Healthy
+ACC-01044,Enterprise,334400.0,2026-08-30,test,True,False,False,73,52.3,At risk
+ACC-01045,Enterprise,236500.0,2026-01-23,train,False,True,False,71,50.0,At risk
+ACC-01046,Mid-market,18800.0,2026-06-02,train,False,False,False,90,50.0,Healthy
+ACC-01047,Mid-market,12800.0,2026-08-04,test,False,False,False,87,50.0,Healthy
+ACC-01048,Mid-market,29100.0,2026-08-23,test,False,True,False,69,50.0,At risk
+ACC-01049,Mid-market,71500.0,2026-11-22,test,False,False,False,80,50.0,Watch
+ACC-01050,Mid-market,28800.0,2026-11-15,test,True,False,False,100,67.3,Healthy
+ACC-01051,Enterprise,253000.0,2026-11-14,test,True,False,True,100,92.0,Healthy
+ACC-01052,Mid-market,47600.0,2026-05-25,train,True,False,False,86,43.4,Watch
+ACC-01053,Mid-market,28800.0,2026-09-16,test,True,True,False,95,63.6,Healthy
+ACC-01054,Mid-market,44000.0,2026-03-09,train,False,False,False,79,50.0,Watch
+ACC-01055,Mid-market,35600.0,2026-06-29,train,True,False,False,82,83.0,Watch
+ACC-01056,Mid-market,37800.0,2026-10-02,test,False,False,False,80,50.0,Watch
+ACC-01057,Mid-market,27000.0,2026-07-23,test,True,True,False,92,60.3,Healthy
+ACC-01058,Mid-market,39000.0,2026-10-06,test,False,False,False,69,50.0,At risk
+ACC-01059,Mid-market,28600.0,2026-04-07,train,True,True,False,73,39.6,At risk
+ACC-01060,Enterprise,118700.0,2026-05-09,train,True,False,True,100,57.0,Healthy
+ACC-01061,Enterprise,49300.0,2026-06-11,train,False,False,False,69,50.0,At risk
+ACC-01062,Enterprise,129100.0,2026-06-07,train,True,False,False,81,51.8,Watch
+ACC-01063,Mid-market,14500.0,2026-09-04,test,True,False,False,92,85.7,Healthy
+ACC-01064,Enterprise,64000.0,2026-12-01,test,False,True,False,67,50.0,At risk
+ACC-01065,Mid-market,52500.0,2026-01-29,train,False,False,False,69,50.0,At risk
+ACC-01066,Enterprise,83200.0,2026-11-16,test,True,False,False,91,58.9,Healthy
+ACC-01067,Mid-market,67500.0,2026-01-05,train,True,False,False,97,75.8,Healthy
+ACC-01068,Enterprise,158900.0,2026-08-15,test,True,False,True,95,87.0,Healthy
+ACC-01069,Mid-market,44900.0,2026-09-21,test,False,True,False,69,50.0,At risk
+ACC-01070,Mid-market,47100.0,2026-03-24,train,True,False,False,90,74.5,Healthy
+ACC-01071,Mid-market,23600.0,2026-03-05,train,True,False,True,100,74.1,Healthy
+ACC-01072,Mid-market,28400.0,2026-04-02,train,True,False,False,88,34.3,Healthy
+ACC-01073,Mid-market,102500.0,2026-12-20,test,True,False,False,92,82.0,Healthy
+ACC-01074,Enterprise,87500.0,2026-03-22,train,True,False,False,81,51.5,Watch
+ACC-01075,Mid-market,56200.0,2026-08-15,test,True,False,False,92,70.7,Healthy
+ACC-01076,Mid-market,44300.0,2026-08-20,test,True,False,False,89,58.2,Healthy
+ACC-01077,Mid-market,51700.0,2026-02-24,train,True,False,False,90,66.9,Healthy
+ACC-01078,Enterprise,159200.0,2026-10-25,test,False,False,False,82,50.0,Watch
+ACC-01079,Mid-market,42600.0,2026-09-30,test,False,False,False,87,50.0,Healthy
+ACC-01080,Mid-market,44100.0,2026-04-02,train,False,False,False,82,50.0,Watch
+ACC-01081,Mid-market,16800.0,2026-07-27,test,True,False,False,76,51.3,At risk
+ACC-01082,Enterprise,124800.0,2026-01-31,train,True,True,False,74,56.4,At risk
+ACC-01083,Mid-market,46600.0,2026-08-24,test,True,False,False,95,63.3,Healthy
+ACC-01084,Enterprise,260700.0,2026-02-11,train,True,False,False,90,65.4,Healthy
+ACC-01085,Mid-market,70300.0,2026-03-19,train,True,False,False,76,43.8,At risk
+ACC-01086,Enterprise,314200.0,2026-11-24,test,False,False,False,74,50.0,At risk
+ACC-01087,Enterprise,150000.0,2026-02-03,train,False,False,False,82,50.0,Watch
+ACC-01088,Mid-market,66200.0,2026-01-04,train,True,False,False,100,89.3,Healthy
+ACC-01089,Enterprise,89600.0,2026-10-12,test,True,False,False,92,56.8,Healthy
+ACC-01090,Enterprise,230800.0,2026-01-23,train,True,False,False,83,41.0,Watch
+ACC-01091,Enterprise,185200.0,2026-01-18,train,True,False,True,84,79.3,Watch
+ACC-01092,Enterprise,92000.0,2026-02-07,train,True,False,False,100,86.8,Healthy
+ACC-01093,Mid-market,30800.0,2026-04-20,train,True,False,False,86,65.5,Watch
+ACC-01094,Mid-market,42400.0,2026-04-17,train,True,False,False,100,48.0,Healthy
+ACC-01095,Enterprise,122300.0,2026-11-09,test,True,False,False,100,73.2,Healthy
+ACC-01096,Mid-market,36000.0,2026-09-10,test,False,False,False,72,50.0,At risk
+ACC-01097,Mid-market,10400.0,2026-08-13,test,False,False,False,87,50.0,Healthy
+ACC-01098,Mid-market,27000.0,2026-08-06,test,False,False,True,90,50.0,Healthy
+ACC-01099,Enterprise,133500.0,2026-10-10,test,False,True,False,77,50.0,At risk
+ACC-01100,Mid-market,47200.0,2026-11-15,test,False,False,False,90,50.0,Healthy
+ACC-01101,Mid-market,36700.0,2026-08-25,test,False,False,False,77,50.0,At risk
+ACC-01102,Enterprise,267400.0,2026-10-07,test,True,False,False,87,70.2,Healthy
+ACC-01103,Mid-market,46300.0,2026-02-08,train,True,True,False,85,30.1,Watch
+ACC-01104,Mid-market,26800.0,2026-06-28,train,True,False,False,92,74.9,Healthy
+ACC-01105,Enterprise,68900.0,2026-06-04,train,True,False,False,92,68.3,Healthy
+ACC-01106,Mid-market,53600.0,2026-02-12,train,True,False,True,92,83.8,Healthy
+ACC-01107,Mid-market,32800.0,2026-01-16,train,True,False,True,80,35.8,Watch
+ACC-01108,Mid-market,26100.0,2026-03-04,train,True,False,False,100,49.4,Healthy
+ACC-01109,Enterprise,150600.0,2026-12-09,test,False,False,False,75,50.0,At risk
+ACC-01110,Mid-market,32700.0,2026-03-31,train,True,False,False,65,34.9,At risk
+ACC-01111,Enterprise,197200.0,2026-07-06,test,True,False,False,94,44.8,Healthy
+ACC-01112,Mid-market,47100.0,2026-03-07,train,False,False,False,79,50.0,Watch
+ACC-01113,Mid-market,48300.0,2026-03-28,train,False,True,False,72,50.0,At risk
+ACC-01114,Mid-market,23100.0,2026-08-12,test,True,False,False,100,69.5,Healthy
+ACC-01115,Mid-market,52700.0,2026-12-30,test,False,False,False,87,50.0,Healthy
+ACC-01116,Mid-market,25100.0,2026-09-28,test,True,False,False,78,32.2,Watch
+ACC-01117,Mid-market,26800.0,2026-12-09,test,False,False,False,79,50.0,Watch
+ACC-01118,Mid-market,48500.0,2026-02-19,train,True,False,False,80,28.1,Watch
+ACC-01119,Mid-market,12300.0,2026-07-27,test,False,False,False,74,50.0,At risk
+ACC-01120,Enterprise,82200.0,2026-10-09,test,True,False,False,91,53.3,Healthy
+ACC-01121,Mid-market,57200.0,2026-08-21,test,True,False,False,95,84.4,Healthy
+ACC-01122,Mid-market,95400.0,2026-06-14,train,False,False,False,90,50.0,Healthy
+ACC-01123,Mid-market,77000.0,2026-11-01,test,False,False,False,82,50.0,Watch
+ACC-01124,Mid-market,13400.0,2026-10-26,test,True,False,True,86,47.1,Watch
+ACC-01125,Enterprise,86200.0,2026-11-05,test,True,False,False,87,83.2,Healthy
+ACC-01126,Mid-market,65000.0,2026-05-21,train,True,False,False,92,54.7,Healthy
+ACC-01127,Mid-market,145400.0,2026-03-27,train,True,False,False,92,64.6,Healthy
+ACC-01128,Mid-market,35900.0,2026-03-14,train,False,False,False,82,50.0,Watch
+ACC-01129,Mid-market,36100.0,2026-11-16,test,True,False,False,89,83.1,Healthy
+ACC-01130,Enterprise,128100.0,2026-10-02,test,True,False,True,94,79.6,Healthy
+ACC-01131,Mid-market,64900.0,2026-07-17,test,True,False,False,78,52.7,Watch
+ACC-01132,Mid-market,34800.0,2026-08-19,test,True,False,False,97,61.5,Healthy
+ACC-01133,Mid-market,52500.0,2026-02-14,train,True,False,True,92,98.2,Healthy
+ACC-01134,Mid-market,43800.0,2026-10-08,test,False,True,False,69,50.0,At risk
+ACC-01135,Mid-market,75900.0,2026-01-17,train,True,False,True,100,67.7,Healthy
+ACC-01136,Mid-market,29700.0,2026-04-07,train,True,True,False,91,53.9,Healthy
+ACC-01137,Enterprise,205200.0,2026-05-07,train,True,False,False,100,72.0,Healthy
+ACC-01138,Enterprise,141400.0,2026-11-20,test,True,False,False,84,48.6,Watch
+ACC-01139,Enterprise,186700.0,2026-07-06,test,True,False,True,100,75.3,Healthy
+ACC-01140,Mid-market,26600.0,2026-06-09,train,True,False,True,76,46.4,At risk
+ACC-01141,Mid-market,47900.0,2026-12-01,test,True,False,False,84,45.0,Watch
+ACC-01142,Mid-market,16000.0,2026-08-24,test,True,False,False,92,59.4,Healthy
+ACC-01143,Enterprise,68700.0,2026-10-08,test,False,False,False,67,50.0,At risk
+ACC-01144,Mid-market,94500.0,2026-01-07,train,True,False,True,82,73.0,Watch
+ACC-01145,Enterprise,159100.0,2026-12-24,test,True,False,False,80,29.9,Watch
+ACC-01146,Mid-market,28400.0,2026-04-06,train,True,False,False,94,39.9,Healthy
+ACC-01147,Mid-market,42100.0,2026-10-21,test,False,False,False,87,50.0,Healthy
+ACC-01148,Enterprise,111900.0,2026-05-05,train,True,False,False,100,94.5,Healthy
+ACC-01149,Mid-market,17400.0,2026-06-24,train,True,False,False,86,52.7,Watch
+ACC-01150,Mid-market,38200.0,2026-10-06,test,True,False,False,92,56.9,Healthy
+ACC-01151,Mid-market,61700.0,2026-06-13,train,False,False,True,69,50.0,At risk
+ACC-01152,Mid-market,48200.0,2026-11-03,test,True,False,False,85,80.0,Watch
+ACC-01153,Enterprise,77500.0,2026-12-13,test,True,False,True,100,86.3,Healthy
+ACC-01154,Enterprise,143700.0,2026-05-27,train,True,False,False,72,35.1,At risk
+ACC-01155,Mid-market,42100.0,2026-12-30,test,True,False,False,91,59.1,Healthy
+ACC-01156,Mid-market,19700.0,2026-04-23,train,True,False,False,89,64.9,Healthy
+ACC-01157,Enterprise,235600.0,2026-06-26,train,True,False,False,100,77.5,Healthy
+ACC-01158,Mid-market,21900.0,2026-08-03,test,True,False,False,94,72.5,Healthy
+ACC-01159,Enterprise,147500.0,2026-08-30,test,False,False,False,69,50.0,At risk
+ACC-01160,Enterprise,82800.0,2026-04-16,train,False,False,False,90,50.0,Healthy
+ACC-01161,Enterprise,164700.0,2026-02-21,train,False,False,True,82,50.0,Watch
+ACC-01162,Mid-market,18500.0,2026-05-08,train,True,False,False,86,70.6,Watch
+ACC-01163,Mid-market,40600.0,2026-04-14,train,False,False,False,90,50.0,Healthy
+ACC-01164,Mid-market,49200.0,2026-07-23,test,False,True,False,66,50.0,At risk
+ACC-01165,Mid-market,21700.0,2026-01-15,train,True,False,False,100,57.5,Healthy
+ACC-01166,Enterprise,419100.0,2026-05-27,train,False,False,False,82,50.0,Watch
+ACC-01167,Mid-market,67900.0,2026-10-05,test,True,False,False,92,64.2,Healthy
+ACC-01168,Mid-market,25100.0,2026-03-06,train,True,False,False,92,66.6,Healthy
+ACC-01169,Mid-market,40300.0,2026-05-30,train,False,False,True,90,50.0,Healthy
+ACC-01170,Mid-market,44100.0,2026-06-06,train,True,False,False,86,48.3,Watch
+ACC-01171,Enterprise,149200.0,2026-12-25,test,False,False,True,82,50.0,Watch
+ACC-01172,Mid-market,27100.0,2026-11-26,test,True,True,False,94,54.6,Healthy
+ACC-01173,Mid-market,15100.0,2026-09-30,test,False,False,False,87,50.0,Healthy
+ACC-01174,Mid-market,75800.0,2026-02-01,train,True,False,True,92,83.3,Healthy
+ACC-01175,Enterprise,224200.0,2026-06-27,train,False,False,False,74,50.0,At risk
+ACC-01176,Enterprise,167300.0,2026-08-22,test,False,False,False,82,50.0,Watch
+ACC-01177,Mid-market,45100.0,2026-04-02,train,False,False,False,77,50.0,At risk
+ACC-01178,Enterprise,105800.0,2026-10-28,test,True,False,False,86,60.9,Watch
+ACC-01179,Enterprise,257000.0,2026-03-30,train,True,True,False,100,65.1,Healthy
+ACC-01180,Mid-market,45500.0,2026-08-29,test,True,False,True,92,54.6,Healthy
+ACC-01181,Enterprise,106100.0,2026-08-26,test,True,False,True,84,60.9,Watch
+ACC-01182,Enterprise,143900.0,2026-10-24,test,True,False,False,86,49.7,Watch
+ACC-01183,Enterprise,465200.0,2026-07-29,test,False,True,False,87,50.0,Healthy
+ACC-01184,Mid-market,45800.0,2026-04-10,train,False,True,False,80,50.0,Watch
+ACC-01185,Enterprise,154600.0,2026-05-09,train,False,False,False,77,50.0,At risk
+ACC-01186,Mid-market,60500.0,2026-01-06,train,False,False,False,82,50.0,Watch
+ACC-01187,Enterprise,135200.0,2026-09-30,test,False,False,False,90,50.0,Healthy
+ACC-01188,Mid-market,37400.0,2026-12-17,test,True,False,False,92,67.5,Healthy
+ACC-01189,Mid-market,23400.0,2026-03-30,train,False,False,False,71,50.0,At risk
+ACC-01190,Mid-market,48000.0,2026-10-12,test,False,False,False,90,50.0,Healthy
+ACC-01191,Enterprise,67000.0,2026-07-10,test,True,False,False,91,45.2,Healthy
+ACC-01192,Mid-market,54700.0,2026-05-26,train,False,False,False,87,50.0,Healthy
+ACC-01193,Enterprise,120700.0,2026-03-30,train,False,False,False,72,50.0,At risk
+ACC-01194,Mid-market,30500.0,2026-08-15,test,True,False,False,92,91.0,Healthy
+ACC-01195,Enterprise,56900.0,2026-01-27,train,False,False,True,87,50.0,Healthy
+ACC-01196,Enterprise,191800.0,2026-08-26,test,True,True,False,82,54.3,Watch
+ACC-01197,Mid-market,78300.0,2026-07-27,test,True,False,False,89,58.6,Healthy
+ACC-01198,Mid-market,61100.0,2026-09-02,test,False,False,False,87,50.0,Healthy
+ACC-01199,Mid-market,66300.0,2026-01-16,train,False,True,False,82,50.0,Watch
+ACC-01200,Mid-market,45000.0,2026-11-24,test,True,False,False,77,30.0,At risk
+ACC-01201,Mid-market,53300.0,2026-01-02,train,True,False,False,90,69.5,Healthy
+ACC-01202,Mid-market,41400.0,2026-10-05,test,True,False,False,79,49.9,Watch
+ACC-01203,Mid-market,57500.0,2026-07-07,test,True,False,False,92,65.5,Healthy
+ACC-01204,Mid-market,43700.0,2026-10-26,test,False,False,False,90,50.0,Healthy
+ACC-01205,Mid-market,38300.0,2026-07-08,test,False,False,False,80,50.0,Watch
+ACC-01206,Mid-market,61300.0,2026-11-25,test,False,False,False,85,50.0,Watch
+ACC-01207,Mid-market,7800.0,2026-09-12,test,True,False,False,70,29.6,At risk
+ACC-01208,Mid-market,14900.0,2026-06-27,train,False,False,True,82,50.0,Watch
+ACC-01209,Mid-market,37300.0,2026-10-04,test,True,False,False,70,29.1,At risk
+ACC-01210,Enterprise,100500.0,2026-06-13,train,False,False,False,87,50.0,Healthy
+ACC-01211,Mid-market,26000.0,2026-12-17,test,True,False,False,100,91.5,Healthy
+ACC-01212,Mid-market,39300.0,2026-01-05,train,False,False,False,90,50.0,Healthy
+ACC-01213,Mid-market,36700.0,2026-06-26,train,True,False,False,94,46.2,Healthy
+ACC-01214,Mid-market,33200.0,2026-06-24,train,True,False,True,100,90.3,Healthy
+ACC-01215,Mid-market,49500.0,2026-04-07,train,True,True,False,67,10.7,At risk
+ACC-01216,Mid-market,43600.0,2026-10-31,test,False,True,False,64,50.0,At risk
+ACC-01217,Mid-market,57200.0,2026-01-09,train,True,False,False,100,67.0,Healthy
+ACC-01218,Mid-market,31700.0,2026-10-12,test,True,True,False,94,61.0,Healthy
+ACC-01219,Mid-market,44200.0,2026-12-14,test,False,True,False,80,50.0,Watch
+ACC-01220,Mid-market,32100.0,2026-11-30,test,True,False,False,97,88.3,Healthy
+ACC-01221,Mid-market,18900.0,2026-09-27,test,False,False,False,90,50.0,Healthy
+ACC-01222,Mid-market,42500.0,2026-06-22,train,True,False,True,78,41.7,Watch
+ACC-01223,Enterprise,258100.0,2026-07-31,test,True,False,True,100,73.9,Healthy
+ACC-01224,Mid-market,29900.0,2026-11-06,test,True,False,False,95,68.7,Healthy
+ACC-01225,Enterprise,335900.0,2026-04-04,train,False,False,True,71,50.0,At risk
+ACC-01226,Mid-market,32600.0,2026-12-26,test,False,True,False,82,50.0,Watch
+ACC-01227,Enterprise,73600.0,2026-01-14,train,False,True,False,72,50.0,At risk
+ACC-01228,Enterprise,150700.0,2026-04-13,train,True,False,False,81,52.5,Watch
+ACC-01229,Mid-market,99100.0,2026-12-09,test,False,False,False,90,50.0,Healthy
+ACC-01230,Enterprise,32200.0,2026-11-19,test,True,False,True,86,66.1,Watch
+ACC-01231,Mid-market,33300.0,2026-04-29,train,True,False,False,92,84.5,Healthy
+ACC-01232,Mid-market,42300.0,2026-10-14,test,True,False,False,75,33.6,At risk
+ACC-01233,Mid-market,23100.0,2026-05-31,train,True,False,False,90,58.0,Healthy
+ACC-01234,Enterprise,141200.0,2026-04-12,train,True,False,True,83,79.7,Watch
+ACC-01235,Enterprise,81700.0,2026-02-17,train,True,False,False,78,45.4,Watch
+ACC-01236,Mid-market,43200.0,2026-06-08,train,True,False,False,81,57.8,Watch
+ACC-01237,Mid-market,41400.0,2026-12-07,test,True,False,False,88,44.6,Healthy
+ACC-01238,Mid-market,64800.0,2026-03-03,train,False,True,False,69,50.0,At risk
+ACC-01239,Mid-market,36000.0,2026-06-04,train,True,False,True,92,92.8,Healthy
+ACC-01240,Mid-market,35400.0,2026-06-20,train,False,False,False,90,50.0,Healthy
+ACC-01241,Mid-market,36900.0,2026-02-22,train,True,False,True,100,76.4,Healthy
+ACC-01242,Mid-market,54700.0,2026-06-10,train,True,False,False,78,48.9,Watch
+ACC-01243,Mid-market,17200.0,2026-12-17,test,True,False,False,100,76.7,Healthy
+ACC-01244,Enterprise,169800.0,2026-01-20,train,False,False,False,71,50.0,At risk
+ACC-01245,Mid-market,25100.0,2026-07-26,test,False,True,False,90,50.0,Healthy
+ACC-01246,Mid-market,39100.0,2026-12-15,test,False,True,False,67,50.0,At risk
+ACC-01247,Mid-market,50000.0,2026-02-24,train,False,True,False,82,50.0,Watch
+ACC-01248,Mid-market,9700.0,2026-05-14,train,False,True,False,82,50.0,Watch
+ACC-01249,Enterprise,135400.0,2026-08-11,test,False,False,False,79,50.0,Watch
+ACC-01250,Mid-market,33500.0,2026-11-17,test,True,False,False,100,90.4,Healthy
+ACC-01251,Mid-market,20500.0,2026-05-03,train,True,False,True,94,53.2,Healthy
+ACC-01252,Mid-market,38400.0,2026-10-26,test,False,False,False,82,50.0,Watch
+ACC-01253,Enterprise,152600.0,2026-03-21,train,True,False,False,68,49.0,At risk
+ACC-01254,Enterprise,155400.0,2026-10-01,test,False,False,False,80,50.0,Watch
+ACC-01255,Enterprise,164700.0,2026-10-08,test,False,False,False,82,50.0,Watch
+ACC-01256,Mid-market,58300.0,2026-03-01,train,False,True,False,80,50.0,Watch
+ACC-01257,Mid-market,24700.0,2026-01-01,train,False,False,True,79,50.0,Watch
+ACC-01258,Mid-market,34900.0,2026-11-18,test,True,False,False,92,68.7,Healthy
+ACC-01259,Mid-market,37300.0,2026-01-01,train,True,False,False,86,59.5,Watch
+ACC-01260,Mid-market,44500.0,2026-02-25,train,False,False,False,74,50.0,At risk
+ACC-01261,Enterprise,153200.0,2026-03-20,train,False,False,False,82,50.0,Watch
+ACC-01262,Mid-market,15700.0,2026-06-19,train,True,False,False,89,72.4,Healthy
+ACC-01263,Mid-market,29200.0,2026-07-09,test,False,True,False,69,50.0,At risk
+ACC-01264,Mid-market,44600.0,2026-09-08,test,True,True,False,81,34.0,Watch
+ACC-01265,Enterprise,162400.0,2026-01-29,train,True,False,False,90,81.2,Healthy
+ACC-01266,Enterprise,74800.0,2026-07-17,test,False,False,True,90,50.0,Healthy
+ACC-01267,Mid-market,59000.0,2026-06-05,train,False,False,True,87,50.0,Healthy
+ACC-01268,Mid-market,42300.0,2026-05-29,train,False,False,False,74,50.0,At risk
+ACC-01269,Enterprise,165200.0,2026-02-21,train,True,True,False,100,67.3,Healthy
+ACC-01270,Enterprise,101800.0,2026-01-15,train,True,False,False,81,44.9,Watch
+ACC-01271,Mid-market,28500.0,2026-01-04,train,False,True,False,69,50.0,At risk
+ACC-01272,Enterprise,310900.0,2026-08-10,test,True,False,False,100,74.2,Healthy
+ACC-01273,Mid-market,49400.0,2026-03-28,train,False,False,False,79,50.0,Watch
+ACC-01274,Mid-market,65500.0,2026-02-24,train,True,False,True,97,92.8,Healthy
+ACC-01275,Mid-market,39900.0,2026-10-31,test,True,True,False,67,25.7,At risk
+ACC-01276,Mid-market,23100.0,2026-05-19,train,False,False,False,80,50.0,Watch
+ACC-01277,Mid-market,37900.0,2026-07-12,test,True,False,False,84,47.8,Watch
+ACC-01278,Enterprise,212700.0,2026-08-17,test,True,True,False,67,31.1,At risk
+ACC-01279,Mid-market,36000.0,2026-05-08,train,True,False,False,86,49.1,Watch
+ACC-01280,Mid-market,125700.0,2026-05-22,train,True,False,False,100,57.7,Healthy
+ACC-01281,Mid-market,37400.0,2026-06-07,train,True,False,False,94,43.8,Healthy
+ACC-01282,Mid-market,86200.0,2026-12-31,test,True,False,False,97,61.2,Healthy
+ACC-01283,Enterprise,180200.0,2026-08-26,test,True,False,False,92,81.7,Healthy
+ACC-01284,Enterprise,53000.0,2026-07-29,test,False,False,False,69,50.0,At risk
+ACC-01285,Mid-market,22000.0,2026-12-01,test,False,False,False,79,50.0,Watch
+ACC-01286,Mid-market,39800.0,2026-11-16,test,True,False,False,94,49.5,Healthy
+ACC-01287,Mid-market,22300.0,2026-04-10,train,False,False,False,82,50.0,Watch
+ACC-01288,Enterprise,193200.0,2026-03-27,train,True,False,True,78,43.9,Watch
+ACC-01289,Enterprise,49400.0,2026-04-14,train,True,False,False,86,53.1,Watch
+ACC-01290,Mid-market,65300.0,2026-10-31,test,False,False,True,90,50.0,Healthy
+ACC-01291,Mid-market,19700.0,2026-08-24,test,False,False,True,82,50.0,Watch
+ACC-01292,Mid-market,42500.0,2026-03-08,train,True,False,False,84,44.7,Watch
+ACC-01293,Enterprise,218500.0,2026-11-23,test,True,False,False,100,66.2,Healthy
+ACC-01294,Mid-market,34300.0,2026-05-31,train,True,False,False,100,73.8,Healthy
+ACC-01295,Mid-market,29500.0,2026-08-25,test,True,False,False,89,63.2,Healthy
+ACC-01296,Mid-market,19600.0,2026-11-21,test,False,False,False,90,50.0,Healthy
+ACC-01297,Mid-market,65400.0,2026-10-03,test,False,True,False,85,50.0,Watch
+ACC-01298,Mid-market,42600.0,2026-03-31,train,True,False,False,92,55.8,Healthy
+ACC-01299,Mid-market,47100.0,2026-01-05,train,True,False,False,83,34.7,Watch
+ACC-01300,Mid-market,42300.0,2026-04-23,train,True,True,False,89,84.4,Healthy
+ACC-01301,Enterprise,125500.0,2026-04-06,train,True,False,False,90,74.2,Healthy
+ACC-01302,Mid-market,5300.0,2026-10-04,test,True,False,False,78,54.6,Watch
+ACC-01303,Enterprise,148200.0,2026-08-28,test,True,False,False,91,72.2,Healthy
+ACC-01304,Mid-market,89400.0,2026-06-27,train,False,True,False,64,50.0,At risk
+ACC-01305,Mid-market,42300.0,2026-12-21,test,False,True,False,71,50.0,At risk
+ACC-01306,Mid-market,51400.0,2026-01-15,train,False,False,True,90,50.0,Healthy
+ACC-01307,Enterprise,151600.0,2026-10-21,test,False,False,False,74,50.0,At risk
+ACC-01308,Mid-market,46800.0,2026-10-08,test,True,False,True,97,89.0,Healthy
+ACC-01309,Enterprise,98900.0,2026-02-10,train,True,False,False,73,40.8,At risk
+ACC-01310,Mid-market,53400.0,2026-11-12,test,True,False,True,97,56.2,Healthy
+ACC-01311,Mid-market,84100.0,2026-10-15,test,True,False,False,89,42.4,Healthy
+ACC-01312,Mid-market,69000.0,2026-03-09,train,True,False,True,92,69.5,Healthy
+ACC-01313,Mid-market,27300.0,2026-12-16,test,False,False,False,80,50.0,Watch
+ACC-01314,Mid-market,38400.0,2026-06-19,train,False,True,False,69,50.0,At risk
+ACC-01315,Mid-market,39200.0,2026-11-02,test,True,False,False,92,66.5,Healthy
+ACC-01316,Mid-market,36700.0,2026-06-03,train,False,False,False,69,50.0,At risk
+ACC-01317,Mid-market,47600.0,2026-07-14,test,True,False,False,89,93.6,Healthy
+ACC-01318,Mid-market,48400.0,2026-12-09,test,False,False,False,72,50.0,At risk
+ACC-01319,Mid-market,29200.0,2026-07-31,test,True,False,False,81,59.0,Watch
+ACC-01320,Mid-market,62000.0,2026-06-08,train,False,False,False,80,50.0,Watch
+ACC-01321,Mid-market,43700.0,2026-01-26,train,False,False,False,90,50.0,Healthy
+ACC-01322,Mid-market,32900.0,2026-10-17,test,True,False,False,100,69.6,Healthy
+ACC-01323,Mid-market,55700.0,2026-10-16,test,True,False,False,94,64.9,Healthy
+ACC-01324,Mid-market,62200.0,2026-02-16,train,True,False,True,100,80.2,Healthy
+ACC-01325,Mid-market,33300.0,2026-01-19,train,True,False,False,84,49.0,Watch
+ACC-01326,Enterprise,92700.0,2026-04-21,train,True,False,False,94,44.0,Healthy
+ACC-01327,Mid-market,29700.0,2026-01-26,train,True,False,False,68,32.9,At risk
+ACC-01328,Enterprise,222500.0,2026-11-12,test,True,False,True,100,95.1,Healthy
+ACC-01329,Mid-market,61100.0,2026-02-08,train,True,False,False,94,61.8,Healthy
+ACC-01330,Enterprise,83700.0,2026-11-06,test,False,True,False,69,50.0,At risk
+ACC-01331,Enterprise,71900.0,2026-10-18,test,False,False,False,90,50.0,Healthy
+ACC-01332,Enterprise,43800.0,2026-10-16,test,False,False,False,77,50.0,At risk
+ACC-01333,Enterprise,140100.0,2026-07-24,test,True,False,True,100,83.0,Healthy
+ACC-01334,Mid-market,39700.0,2026-09-10,test,True,False,False,89,71.7,Healthy
+ACC-01335,Mid-market,71000.0,2026-06-08,train,True,True,False,92,90.5,Healthy
+ACC-01336,Enterprise,189800.0,2026-12-18,test,True,False,False,100,64.1,Healthy
+ACC-01337,Mid-market,27600.0,2026-12-29,test,True,True,False,92,70.5,Healthy
+ACC-01338,Mid-market,30600.0,2026-02-04,train,False,False,False,74,50.0,At risk
+ACC-01339,Mid-market,95800.0,2026-01-17,train,False,True,False,79,50.0,Watch
+ACC-01340,Mid-market,26300.0,2026-11-03,test,True,False,False,95,71.7,Healthy
+ACC-01341,Enterprise,183900.0,2026-05-02,train,False,False,False,90,50.0,Healthy
+ACC-01342,Mid-market,52200.0,2026-04-24,train,False,False,True,90,50.0,Healthy
+ACC-01343,Mid-market,37300.0,2026-03-07,train,False,False,False,69,50.0,At risk
+ACC-01344,Mid-market,60900.0,2026-11-04,test,True,False,False,100,83.2,Healthy
+ACC-01345,Enterprise,191700.0,2026-08-25,test,False,True,False,64,50.0,At risk
+ACC-01346,Mid-market,21400.0,2026-06-21,train,False,False,False,77,50.0,At risk
+ACC-01347,Enterprise,154400.0,2026-11-10,test,False,False,False,90,50.0,Healthy
+ACC-01348,Mid-market,35700.0,2026-08-23,test,False,False,False,82,50.0,Watch
+ACC-01349,Mid-market,116300.0,2026-07-23,test,True,False,False,94,36.2,Healthy
+ACC-01350,Enterprise,370600.0,2026-05-18,train,False,False,False,77,50.0,At risk
+ACC-01351,Mid-market,38900.0,2026-09-12,test,False,False,False,90,50.0,Healthy
+ACC-01352,Mid-market,25300.0,2026-12-01,test,False,False,False,82,50.0,Watch
+ACC-01353,Mid-market,35000.0,2026-11-19,test,False,False,False,72,50.0,At risk
+ACC-01354,Enterprise,259300.0,2026-11-05,test,False,False,False,82,50.0,Watch
+ACC-01355,Enterprise,125500.0,2026-11-09,test,False,False,False,82,50.0,Watch
+ACC-01356,Mid-market,44900.0,2026-12-21,test,True,False,False,86,44.8,Watch
+ACC-01357,Mid-market,36300.0,2026-12-28,test,False,False,False,71,50.0,At risk
+ACC-01358,Enterprise,220700.0,2026-12-08,test,False,False,False,79,50.0,Watch
+ACC-01359,Mid-market,24600.0,2026-02-25,train,True,False,True,94,46.4,Healthy
+ACC-01360,Mid-market,24000.0,2026-04-27,train,True,False,True,100,95.2,Healthy
+ACC-01361,Enterprise,36800.0,2026-11-30,test,False,True,False,72,50.0,At risk
+ACC-01362,Mid-market,33500.0,2026-05-28,train,False,True,False,90,50.0,Healthy
+ACC-01363,Mid-market,10900.0,2026-09-30,test,True,False,False,100,66.1,Healthy
+ACC-01364,Enterprise,88300.0,2026-05-07,train,True,False,False,87,56.7,Healthy
+ACC-01365,Mid-market,51900.0,2026-03-20,train,True,False,False,92,57.4,Healthy
+ACC-01366,Enterprise,88700.0,2026-06-16,train,True,False,True,100,82.5,Healthy
+ACC-01367,Mid-market,72900.0,2026-12-13,test,False,False,False,90,50.0,Healthy
+ACC-01368,Mid-market,19700.0,2026-10-12,test,True,False,False,84,67.0,Watch
+ACC-01369,Mid-market,94800.0,2026-06-19,train,True,False,False,100,67.3,Healthy
+ACC-01370,Mid-market,86200.0,2026-11-22,test,False,False,False,82,50.0,Watch
+ACC-01371,Enterprise,92200.0,2026-05-13,train,True,False,False,92,55.9,Healthy
+ACC-01372,Mid-market,70500.0,2026-09-09,test,True,False,False,95,72.8,Healthy
+ACC-01373,Mid-market,47800.0,2026-09-15,test,True,False,False,100,65.9,Healthy
+ACC-01374,Enterprise,247100.0,2026-01-20,train,True,False,False,95,58.8,Healthy
+ACC-01375,Mid-market,70400.0,2026-01-29,train,True,True,False,73,27.5,At risk
+ACC-01376,Enterprise,456300.0,2026-07-23,test,True,False,False,92,63.5,Healthy
+ACC-01377,Mid-market,17300.0,2026-01-16,train,True,False,False,78,48.2,Watch
+ACC-01378,Mid-market,25700.0,2026-07-25,test,True,False,False,94,79.8,Healthy
+ACC-01379,Mid-market,57400.0,2026-03-12,train,True,False,False,88,30.9,Healthy
+ACC-01380,Mid-market,19700.0,2026-03-07,train,True,False,False,73,45.5,At risk
+ACC-01381,Enterprise,170400.0,2026-09-15,test,False,False,False,90,50.0,Healthy
+ACC-01382,Enterprise,94300.0,2026-05-21,train,False,False,False,79,50.0,Watch
+ACC-01383,Mid-market,36700.0,2026-03-18,train,True,False,False,82,61.8,Watch
+ACC-01384,Enterprise,117800.0,2026-05-02,train,True,False,False,100,79.2,Healthy
+ACC-01385,Enterprise,219900.0,2026-05-15,train,True,False,False,77,33.8,At risk
+ACC-01386,Mid-market,75400.0,2026-02-17,train,True,False,True,90,59.5,Healthy
+ACC-01387,Mid-market,24600.0,2026-03-24,train,False,False,False,85,50.0,Watch
+ACC-01388,Mid-market,34700.0,2026-08-19,test,False,False,True,90,50.0,Healthy
+ACC-01389,Mid-market,36100.0,2026-02-08,train,True,True,False,78,43.3,Watch
+ACC-01390,Mid-market,36100.0,2026-10-17,test,False,True,False,82,50.0,Watch
+ACC-01391,Mid-market,18900.0,2026-02-01,train,True,False,False,92,77.2,Healthy
+ACC-01392,Enterprise,45000.0,2026-04-11,train,True,False,False,76,44.5,At risk
+ACC-01393,Enterprise,157700.0,2026-02-15,train,False,False,False,79,50.0,Watch
+ACC-01394,Mid-market,29300.0,2026-10-30,test,False,False,False,79,50.0,Watch
+ACC-01395,Mid-market,49800.0,2026-05-22,train,False,False,False,90,50.0,Healthy
+ACC-01396,Mid-market,48200.0,2026-09-09,test,True,True,False,86,78.6,Watch
+ACC-01397,Mid-market,48200.0,2026-03-30,train,False,False,False,87,50.0,Healthy
+ACC-01398,Mid-market,33300.0,2026-07-25,test,True,False,False,84,46.7,Watch
+ACC-01399,Mid-market,101000.0,2026-10-24,test,True,False,False,81,62.4,Watch
+ACC-01400,Enterprise,428900.0,2026-08-29,test,False,False,True,90,50.0,Healthy
