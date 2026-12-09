@@ -71,3 +71,13 @@ def test_readme_numbers_match_results():
     ]
     for q in quoted:
         assert q in readme, q
+
+
+def test_early_warning_reports_both_rates():
+    run("retention_metrics.py")
+    w = pd.read_csv(ROOT / "results" / "early_warning.csv")
+    target = w[(w.score == "health_score") & w.rule.str.startswith("lowest cutoff")].iloc[0]
+    assert target.share_of_churned_flagged >= 0.90
+    assert target.share_of_flagged_that_churned < 0.25   # catching 90% means mostly false alarms
+    c = pd.read_csv(ROOT / "results" / "retention_by_cohort.csv").set_index("cohort")
+    assert (c.nrr >= c.grr).all() and c.loc["All 2026 renewals", "accounts"] == 1400
