@@ -1,0 +1,691 @@
+account_id,segment,arr,band,over_licence,keep_value,grow_value,action
+ACC-00033,Enterprise,375900.0,At risk,False,42119.0,1245.0,Save
+ACC-01044,Enterprise,334400.0,At risk,False,37469.0,1108.0,Save
+ACC-01086,Enterprise,314200.0,At risk,False,35206.0,1041.0,Save
+ACC-00053,Enterprise,283800.0,At risk,False,31799.0,940.0,Save
+ACC-00247,Enterprise,281400.0,At risk,False,31530.0,932.0,Save
+ACC-00921,Enterprise,273900.0,At risk,False,30690.0,908.0,Save
+ACC-00606,Enterprise,254700.0,At risk,False,28539.0,844.0,Save
+ACC-00012,Enterprise,229300.0,At risk,False,25693.0,760.0,Save
+ACC-01278,Enterprise,212700.0,At risk,False,23833.0,705.0,Save
+ACC-00627,Enterprise,211800.0,At risk,False,23732.0,702.0,Save
+ACC-00968,Enterprise,210900.0,At risk,False,23631.0,699.0,Save
+ACC-00947,Enterprise,209600.0,At risk,False,23485.0,694.0,Save
+ACC-00195,Enterprise,201800.0,At risk,False,22611.0,669.0,Save
+ACC-00090,Enterprise,198100.0,At risk,False,22197.0,656.0,Save
+ACC-00046,Enterprise,194100.0,At risk,False,21749.0,643.0,Save
+ACC-00593,Enterprise,192100.0,At risk,False,21524.0,636.0,Save
+ACC-01345,Enterprise,191700.0,At risk,False,21480.0,635.0,Save
+ACC-01007,Enterprise,187900.0,At risk,False,21054.0,623.0,Save
+ACC-00870,Enterprise,423200.0,Watch,False,17954.0,3290.0,Save
+ACC-00505,Enterprise,180100.0,At risk,False,20180.0,597.0,Save
+ACC-00066,Enterprise,711200.0,Healthy,False,14800.0,5919.0,Save
+ACC-00523,Enterprise,339400.0,Healthy,True,7063.0,12889.0,Grow
+ACC-00382,Enterprise,165200.0,At risk,False,18510.0,547.0,Save
+ACC-00961,Enterprise,369300.0,Watch,False,15667.0,2871.0,Save
+ACC-01307,Enterprise,151600.0,At risk,False,16987.0,502.0,Save
+ACC-01109,Enterprise,150600.0,At risk,False,16874.0,499.0,Save
+ACC-00030,Enterprise,148800.0,At risk,False,16673.0,493.0,Save
+ACC-00115,Enterprise,147800.0,At risk,False,16561.0,490.0,Save
+ACC-01159,Enterprise,147500.0,At risk,False,16527.0,489.0,Save
+ACC-00086,Enterprise,146700.0,At risk,False,16437.0,486.0,Save
+ACC-00552,Enterprise,145000.0,At risk,False,16247.0,480.0,Save
+ACC-00383,Enterprise,332200.0,Watch,False,14093.0,2583.0,Save
+ACC-00436,Enterprise,330700.0,Watch,False,14030.0,2571.0,Save
+ACC-00949,Enterprise,280300.0,Healthy,True,5833.0,10645.0,Grow
+ACC-01099,Enterprise,133500.0,At risk,False,14958.0,442.0,Save
+ACC-00708,Enterprise,130800.0,At risk,False,14656.0,433.0,Save
+ACC-00385,Enterprise,129100.0,At risk,False,14465.0,428.0,Save
+ACC-01051,Enterprise,253000.0,Healthy,True,5265.0,9608.0,Grow
+ACC-00320,Enterprise,502700.0,Healthy,False,10461.0,4184.0,Save
+ACC-00995,Enterprise,124600.0,At risk,False,13961.0,413.0,Save
+ACC-00319,Enterprise,120100.0,At risk,False,13457.0,398.0,Save
+ACC-00364,Enterprise,468100.0,Healthy,False,9741.0,3896.0,Save
+ACC-00787,Enterprise,117500.0,At risk,False,13166.0,389.0,Save
+ACC-01183,Enterprise,465200.0,Healthy,False,9680.0,3872.0,Save
+ACC-00821,Enterprise,117400.0,At risk,False,13154.0,389.0,Save
+ACC-00626,Enterprise,266800.0,Watch,False,11319.0,2074.0,Save
+ACC-01376,Enterprise,456300.0,Healthy,False,9495.0,3797.0,Save
+ACC-01328,Enterprise,222500.0,Healthy,True,4630.0,8450.0,Grow
+ACC-00468,Enterprise,113000.0,At risk,False,12661.0,374.0,Save
+ACC-01354,Enterprise,259300.0,Watch,False,11001.0,2016.0,Save
+ACC-00039,Enterprise,110200.0,At risk,False,12348.0,365.0,Save
+ACC-01400,Enterprise,428900.0,Healthy,False,8925.0,3569.0,Save
+ACC-00102,Enterprise,245800.0,Watch,False,10428.0,1911.0,Save
+ACC-00634,Enterprise,244900.0,Watch,False,10390.0,1904.0,Save
+ACC-00537,Enterprise,415500.0,Healthy,False,8646.0,3458.0,Save
+ACC-00031,Enterprise,104400.0,At risk,False,11698.0,346.0,Save
+ACC-00148,Enterprise,238100.0,Watch,False,10101.0,1851.0,Save
+ACC-00810,Enterprise,201500.0,Healthy,True,4193.0,7652.0,Grow
+ACC-00268,Enterprise,102000.0,At risk,False,11429.0,338.0,Save
+ACC-00021,Enterprise,233700.0,Watch,False,9915.0,1817.0,Save
+ACC-00858,Enterprise,402000.0,Healthy,False,8365.0,3346.0,Save
+ACC-00542,Enterprise,229600.0,Watch,False,9741.0,1785.0,Save
+ACC-00915,Enterprise,99900.0,At risk,False,11194.0,331.0,Save
+ACC-00469,Enterprise,226900.0,Watch,False,9626.0,1764.0,Save
+ACC-00992,Enterprise,193300.0,Healthy,True,4022.0,7341.0,Grow
+ACC-00815,Enterprise,193100.0,Healthy,True,4018.0,7333.0,Grow
+ACC-00518,Enterprise,98100.0,At risk,False,10992.0,325.0,Save
+ACC-00857,Mid-market,97800.0,At risk,False,10958.0,324.0,Save
+ACC-01358,Enterprise,220700.0,Watch,False,9363.0,1716.0,Save
+ACC-00291,Enterprise,218800.0,Watch,False,9282.0,1701.0,Save
+ACC-00925,Enterprise,218000.0,Watch,False,9248.0,1695.0,Save
+ACC-00454,Enterprise,371900.0,Healthy,False,7739.0,3095.0,Save
+ACC-00850,Enterprise,212400.0,Watch,False,9011.0,1651.0,Save
+ACC-00830,Enterprise,90100.0,At risk,False,10096.0,299.0,Save
+ACC-00841,Enterprise,205100.0,Watch,False,8701.0,1595.0,Save
+ACC-00930,Enterprise,172600.0,Healthy,True,3592.0,6555.0,Grow
+ACC-00035,Enterprise,199500.0,Watch,False,8464.0,1551.0,Save
+ACC-00981,Enterprise,198200.0,Watch,False,8408.0,1541.0,Save
+ACC-00575,Enterprise,339700.0,Healthy,False,7069.0,2827.0,Save
+ACC-00294,Enterprise,84500.0,At risk,False,9468.0,280.0,Save
+ACC-00073,Enterprise,84100.0,At risk,False,9423.0,279.0,Save
+ACC-00834,Mid-market,84000.0,At risk,False,9412.0,278.0,Save
+ACC-01330,Enterprise,83700.0,At risk,False,9378.0,277.0,Save
+ACC-01196,Enterprise,191800.0,Watch,False,8137.0,1491.0,Save
+ACC-00926,Enterprise,190200.0,Watch,False,8069.0,1479.0,Save
+ACC-00740,Enterprise,81200.0,At risk,False,9098.0,269.0,Save
+ACC-01068,Enterprise,158900.0,Healthy,True,3307.0,6034.0,Grow
+ACC-00422,Enterprise,319800.0,Healthy,False,6655.0,2661.0,Save
+ACC-00960,Enterprise,184900.0,Watch,False,7844.0,1438.0,Save
+ACC-00347,Enterprise,315200.0,Healthy,False,6559.0,2623.0,Save
+ACC-01272,Enterprise,310900.0,Healthy,False,6470.0,2587.0,Save
+ACC-00200,Enterprise,179700.0,Watch,False,7624.0,1397.0,Save
+ACC-00074,Enterprise,308300.0,Healthy,False,6415.0,2566.0,Save
+ACC-00775,Enterprise,305400.0,Healthy,False,6355.0,2542.0,Save
+ACC-00796,Enterprise,302300.0,Healthy,False,6291.0,2516.0,Save
+ACC-01008,Enterprise,174400.0,Watch,False,7399.0,1356.0,Save
+ACC-00642,Enterprise,174200.0,Watch,False,7390.0,1354.0,Save
+ACC-00180,Enterprise,172700.0,Watch,False,7327.0,1343.0,Save
+ACC-00813,Enterprise,171900.0,Watch,False,7293.0,1337.0,Save
+ACC-00233,Enterprise,171500.0,Watch,False,7276.0,1333.0,Save
+ACC-00839,Enterprise,170200.0,Watch,False,7221.0,1323.0,Save
+ACC-00934,Enterprise,291600.0,Healthy,False,6068.0,2427.0,Save
+ACC-00757,Enterprise,144500.0,Healthy,True,3007.0,5488.0,Grow
+ACC-01176,Enterprise,167300.0,Watch,False,7098.0,1301.0,Save
+ACC-00227,Enterprise,285800.0,Healthy,False,5947.0,2379.0,Save
+ACC-01255,Enterprise,164700.0,Watch,False,6987.0,1281.0,Save
+ACC-00909,Enterprise,140600.0,Healthy,True,2926.0,5339.0,Grow
+ACC-01333,Enterprise,140100.0,Healthy,True,2915.0,5320.0,Grow
+ACC-00516,Enterprise,71100.0,At risk,False,7967.0,236.0,Save
+ACC-00410,Enterprise,160900.0,Watch,False,6826.0,1251.0,Save
+ACC-01026,Mid-market,69900.0,At risk,False,7832.0,232.0,Save
+ACC-00950,Enterprise,160100.0,Watch,False,6792.0,1245.0,Save
+ACC-00966,Mid-market,69600.0,At risk,False,7799.0,231.0,Save
+ACC-00119,Mid-market,69500.0,At risk,False,7787.0,230.0,Save
+ACC-01078,Enterprise,159200.0,Watch,False,6754.0,1238.0,Save
+ACC-01145,Enterprise,159100.0,Watch,False,6750.0,1237.0,Save
+ACC-00361,Enterprise,272600.0,Healthy,False,5673.0,2269.0,Save
+ACC-01143,Enterprise,68700.0,At risk,False,7698.0,228.0,Save
+ACC-00702,Mid-market,68300.0,At risk,False,7653.0,226.0,Save
+ACC-00457,Enterprise,156100.0,Watch,False,6622.0,1214.0,Save
+ACC-01254,Enterprise,155400.0,Watch,False,6593.0,1208.0,Save
+ACC-01102,Enterprise,267400.0,Healthy,False,5564.0,2225.0,Save
+ACC-00331,Enterprise,265200.0,Healthy,False,5519.0,2207.0,Save
+ACC-00623,Enterprise,65600.0,At risk,False,7350.0,217.0,Save
+ACC-01130,Enterprise,128100.0,Healthy,True,2666.0,4865.0,Grow
+ACC-01223,Enterprise,258100.0,Healthy,False,5371.0,2148.0,Save
+ACC-01171,Enterprise,149200.0,Watch,False,6330.0,1160.0,Save
+ACC-00229,Mid-market,64900.0,At risk,False,7272.0,215.0,Save
+ACC-00416,Enterprise,64700.0,At risk,False,7250.0,214.0,Save
+ACC-00199,Mid-market,64200.0,At risk,False,7193.0,213.0,Save
+ACC-00398,Enterprise,253600.0,Healthy,False,5277.0,2111.0,Save
+ACC-01064,Enterprise,64000.0,At risk,False,7171.0,212.0,Save
+ACC-00388,Enterprise,144200.0,Watch,False,6118.0,1121.0,Save
+ACC-01182,Enterprise,143900.0,Watch,False,6105.0,1119.0,Save
+ACC-00863,Enterprise,142900.0,Watch,False,6062.0,1111.0,Save
+ACC-01138,Enterprise,141400.0,Watch,False,5999.0,1099.0,Save
+ACC-00105,Enterprise,61100.0,At risk,False,6846.0,202.0,Save
+ACC-00144,Enterprise,140300.0,Watch,False,5952.0,1091.0,Save
+ACC-00971,Mid-market,60900.0,At risk,False,6824.0,202.0,Automate
+ACC-00683,Enterprise,117500.0,Healthy,True,2445.0,4462.0,Automate
+ACC-00204,Enterprise,137200.0,Watch,False,5821.0,1067.0,Automate
+ACC-00801,Enterprise,137100.0,Watch,False,5816.0,1066.0,Automate
+ACC-00325,Enterprise,236100.0,Healthy,False,4913.0,1965.0,Automate
+ACC-01033,Mid-market,59000.0,At risk,False,6611.0,195.0,Automate
+ACC-01249,Enterprise,135400.0,Watch,False,5744.0,1053.0,Automate
+ACC-00890,Enterprise,231000.0,Healthy,False,4807.0,1922.0,Automate
+ACC-00317,Enterprise,229600.0,Healthy,False,4778.0,1911.0,Automate
+ACC-00160,Enterprise,228000.0,Healthy,False,4745.0,1898.0,Automate
+ACC-00970,Enterprise,228000.0,Healthy,False,4745.0,1898.0,Automate
+ACC-00933,Mid-market,57500.0,At risk,False,6443.0,191.0,Automate
+ACC-00714,Mid-market,57300.0,At risk,False,6420.0,190.0,Automate
+ACC-00249,Mid-market,56800.0,At risk,False,6364.0,188.0,Automate
+ACC-00329,Enterprise,130400.0,Watch,False,5532.0,1014.0,Automate
+ACC-00684,Enterprise,224400.0,Healthy,False,4670.0,1868.0,Automate
+ACC-00502,Enterprise,221600.0,Healthy,False,4611.0,1844.0,Automate
+ACC-00722,Mid-market,55400.0,At risk,False,6207.0,184.0,Automate
+ACC-01293,Enterprise,218500.0,Healthy,False,4547.0,1818.0,Automate
+ACC-00904,Enterprise,218300.0,Healthy,False,4543.0,1817.0,Automate
+ACC-00402,Enterprise,217800.0,Healthy,False,4532.0,1813.0,Automate
+ACC-01355,Enterprise,125500.0,Watch,False,5324.0,976.0,Automate
+ACC-00498,Mid-market,54600.0,At risk,False,6118.0,181.0,Automate
+ACC-00800,Enterprise,125100.0,Watch,False,5307.0,973.0,Automate
+ACC-00607,Enterprise,214200.0,Healthy,False,4457.0,1783.0,Automate
+ACC-00972,Enterprise,124100.0,Watch,False,5265.0,965.0,Automate
+ACC-00982,Mid-market,53500.0,At risk,False,5995.0,177.0,Automate
+ACC-01284,Enterprise,53000.0,At risk,False,5939.0,176.0,Automate
+ACC-00908,Mid-market,52900.0,At risk,False,5927.0,175.0,Automate
+ACC-00814,Mid-market,119200.0,Watch,False,5057.0,927.0,Automate
+ACC-00123,Enterprise,118000.0,Watch,False,5006.0,917.0,Automate
+ACC-00900,Enterprise,199900.0,Healthy,False,4160.0,1664.0,Automate
+ACC-00559,Enterprise,199800.0,Healthy,False,4158.0,1663.0,Automate
+ACC-00477,Enterprise,115900.0,Watch,False,4917.0,901.0,Automate
+ACC-00302,Enterprise,114900.0,Watch,False,4875.0,893.0,Automate
+ACC-00045,Enterprise,114700.0,Watch,False,4866.0,892.0,Automate
+ACC-01111,Enterprise,197200.0,Healthy,False,4104.0,1641.0,Automate
+ACC-00649,Enterprise,114300.0,Watch,False,4849.0,889.0,Automate
+ACC-00418,Enterprise,195300.0,Healthy,False,4064.0,1625.0,Automate
+ACC-00852,Mid-market,49200.0,At risk,False,5513.0,163.0,Automate
+ACC-01164,Mid-market,49200.0,At risk,False,5513.0,163.0,Automate
+ACC-00004,Enterprise,194100.0,Healthy,False,4039.0,1615.0,Automate
+ACC-00009,Mid-market,48800.0,At risk,False,5468.0,162.0,Automate
+ACC-00025,Enterprise,95700.0,Healthy,True,1991.0,3634.0,Automate
+ACC-00262,Mid-market,48600.0,At risk,False,5446.0,161.0,Automate
+ACC-00426,Mid-market,48400.0,At risk,False,5423.0,160.0,Automate
+ACC-01318,Mid-market,48400.0,At risk,False,5423.0,160.0,Automate
+ACC-01336,Enterprise,189800.0,Healthy,False,3950.0,1580.0,Automate
+ACC-00533,Mid-market,109900.0,Watch,False,4662.0,854.0,Automate
+ACC-01139,Enterprise,186700.0,Healthy,False,3885.0,1554.0,Automate
+ACC-00425,Enterprise,107400.0,Watch,False,4556.0,835.0,Automate
+ACC-00037,Enterprise,184400.0,Healthy,False,3837.0,1535.0,Automate
+ACC-00359,Enterprise,184100.0,Healthy,False,3831.0,1532.0,Automate
+ACC-00353,Enterprise,106700.0,Watch,False,4527.0,830.0,Automate
+ACC-00990,Enterprise,90900.0,Healthy,True,1892.0,3452.0,Automate
+ACC-01181,Enterprise,106100.0,Watch,False,4501.0,825.0,Automate
+ACC-01178,Enterprise,105800.0,Watch,False,4488.0,823.0,Automate
+ACC-00349,Enterprise,182200.0,Healthy,False,3791.0,1516.0,Automate
+ACC-01283,Enterprise,180200.0,Healthy,False,3750.0,1500.0,Automate
+ACC-00609,Mid-market,45400.0,At risk,False,5087.0,150.0,Automate
+ACC-01200,Mid-market,45000.0,At risk,False,5042.0,149.0,Automate
+ACC-00620,Mid-market,178000.0,Healthy,False,3704.0,1481.0,Automate
+ACC-01069,Mid-market,44900.0,At risk,False,5031.0,149.0,Automate
+ACC-00040,Enterprise,176700.0,Healthy,False,3677.0,1471.0,Automate
+ACC-00688,Mid-market,44600.0,At risk,False,4997.0,148.0,Automate
+ACC-00463,Mid-market,101400.0,Watch,False,4302.0,788.0,Automate
+ACC-01399,Mid-market,101000.0,Watch,False,4285.0,785.0,Automate
+ACC-01134,Mid-market,43800.0,At risk,False,4908.0,145.0,Automate
+ACC-01332,Enterprise,43800.0,At risk,False,4908.0,145.0,Automate
+ACC-00526,Enterprise,100200.0,Watch,False,4251.0,779.0,Automate
+ACC-01216,Mid-market,43600.0,At risk,False,4885.0,144.0,Automate
+ACC-00380,Mid-market,100000.0,Watch,False,4242.0,777.0,Automate
+ACC-01005,Enterprise,99900.0,Watch,False,4238.0,777.0,Automate
+ACC-00994,Enterprise,170800.0,Healthy,False,3554.0,1421.0,Automate
+ACC-01381,Enterprise,170400.0,Healthy,False,3546.0,1418.0,Automate
+ACC-00819,Enterprise,169600.0,Healthy,False,3529.0,1411.0,Automate
+ACC-00697,Mid-market,42800.0,At risk,False,4796.0,142.0,Automate
+ACC-00360,Enterprise,98300.0,Watch,False,4170.0,764.0,Automate
+ACC-00727,Enterprise,98200.0,Watch,False,4166.0,763.0,Automate
+ACC-00808,Enterprise,98200.0,Watch,False,4166.0,763.0,Automate
+ACC-00923,Enterprise,97800.0,Watch,False,4149.0,760.0,Automate
+ACC-00836,Enterprise,97700.0,Watch,False,4145.0,760.0,Automate
+ACC-01305,Mid-market,42300.0,At risk,False,4740.0,140.0,Automate
+ACC-01232,Mid-market,42300.0,At risk,False,4740.0,140.0,Automate
+ACC-00725,Enterprise,166900.0,Healthy,False,3473.0,1389.0,Automate
+ACC-00570,Mid-market,41800.0,At risk,False,4684.0,138.0,Automate
+ACC-00826,Mid-market,41700.0,At risk,False,4672.0,138.0,Automate
+ACC-00032,Enterprise,95400.0,Watch,False,4047.0,742.0,Automate
+ACC-00871,Enterprise,94900.0,Watch,False,4026.0,738.0,Automate
+ACC-00885,Enterprise,94700.0,Watch,False,4018.0,736.0,Automate
+ACC-00495,Mid-market,41100.0,At risk,False,4605.0,136.0,Automate
+ACC-00522,Enterprise,161700.0,Healthy,False,3365.0,1346.0,Automate
+ACC-00935,Enterprise,161300.0,Healthy,False,3357.0,1342.0,Automate
+ACC-00632,Enterprise,93600.0,Watch,False,3971.0,728.0,Automate
+ACC-00296,Enterprise,160700.0,Healthy,False,3344.0,1337.0,Automate
+ACC-00806,Mid-market,92300.0,Watch,False,3916.0,718.0,Automate
+ACC-00767,Enterprise,158800.0,Healthy,False,3305.0,1322.0,Automate
+ACC-00379,Mid-market,92000.0,Watch,False,3903.0,715.0,Automate
+ACC-01275,Mid-market,39900.0,At risk,False,4471.0,132.0,Automate
+ACC-00372,Mid-market,39900.0,At risk,False,4471.0,132.0,Automate
+ACC-00005,Mid-market,39600.0,At risk,False,4437.0,131.0,Automate
+ACC-01153,Enterprise,77500.0,Healthy,True,1613.0,2943.0,Automate
+ACC-00927,Mid-market,39300.0,At risk,False,4403.0,130.0,Automate
+ACC-00718,Enterprise,90000.0,Watch,False,3818.0,700.0,Automate
+ACC-01246,Mid-market,39100.0,At risk,False,4381.0,130.0,Automate
+ACC-00742,Mid-market,89800.0,Watch,False,3810.0,698.0,Automate
+ACC-01058,Mid-market,39000.0,At risk,False,4370.0,129.0,Automate
+ACC-01347,Enterprise,154400.0,Healthy,False,3213.0,1285.0,Automate
+ACC-00323,Mid-market,38700.0,At risk,False,4336.0,128.0,Automate
+ACC-00676,Enterprise,152600.0,Healthy,False,3175.0,1270.0,Automate
+ACC-00130,Enterprise,150500.0,Healthy,False,3132.0,1253.0,Automate
+ACC-00206,Enterprise,150200.0,Healthy,False,3126.0,1250.0,Automate
+ACC-01370,Mid-market,86200.0,Watch,False,3657.0,670.0,Automate
+ACC-01303,Enterprise,148200.0,Healthy,False,3084.0,1233.0,Automate
+ACC-01396,Mid-market,48200.0,Watch,True,2045.0,2272.0,Automate
+ACC-01209,Mid-market,37300.0,At risk,False,4179.0,124.0,Automate
+ACC-00397,Enterprise,147500.0,Healthy,False,3069.0,1228.0,Automate
+ACC-01043,Enterprise,72500.0,Healthy,True,1509.0,2753.0,Automate
+ACC-00334,Mid-market,36900.0,At risk,False,4135.0,122.0,Automate
+ACC-01361,Enterprise,36800.0,At risk,False,4123.0,122.0,Automate
+ACC-01101,Mid-market,36700.0,At risk,False,4112.0,122.0,Automate
+ACC-00647,Enterprise,83800.0,Watch,False,3555.0,652.0,Automate
+ACC-01357,Mid-market,36300.0,At risk,False,4067.0,120.0,Automate
+ACC-00513,Mid-market,82800.0,Watch,False,3513.0,644.0,Automate
+ACC-01096,Mid-market,36000.0,At risk,False,4034.0,119.0,Automate
+ACC-00986,Enterprise,81900.0,Watch,False,3475.0,637.0,Automate
+ACC-00892,Enterprise,140700.0,Healthy,False,2928.0,1171.0,Automate
+ACC-00764,Enterprise,81200.0,Watch,False,3445.0,631.0,Automate
+ACC-00717,Mid-market,35100.0,At risk,False,3933.0,116.0,Automate
+ACC-01353,Mid-market,35000.0,At risk,False,3922.0,116.0,Automate
+ACC-00494,Enterprise,137200.0,Healthy,False,2855.0,1142.0,Automate
+ACC-00164,Mid-market,67700.0,Healthy,True,1409.0,2571.0,Automate
+ACC-00081,Enterprise,135600.0,Healthy,False,2822.0,1129.0,Automate
+ACC-01187,Enterprise,135200.0,Healthy,False,2813.0,1125.0,Automate
+ACC-01027,Mid-market,33800.0,At risk,False,3787.0,112.0,Automate
+ACC-00579,Enterprise,133000.0,Healthy,False,2768.0,1107.0,Automate
+ACC-01123,Mid-market,77000.0,Watch,False,3267.0,599.0,Automate
+ACC-00931,Enterprise,76900.0,Watch,False,3262.0,598.0,Automate
+ACC-00803,Enterprise,132400.0,Healthy,False,2755.0,1102.0,Automate
+ACC-00884,Mid-market,33300.0,At risk,False,3731.0,110.0,Automate
+ACC-00781,Enterprise,130800.0,Healthy,False,2722.0,1089.0,Automate
+ACC-00485,Mid-market,32900.0,At risk,False,3686.0,109.0,Automate
+ACC-00554,Enterprise,64300.0,Healthy,True,1338.0,2442.0,Automate
+ACC-00553,Mid-market,32700.0,At risk,False,3664.0,108.0,Automate
+ACC-00762,Mid-market,32500.0,At risk,False,3642.0,108.0,Automate
+ACC-00882,Mid-market,32300.0,At risk,False,3619.0,107.0,Automate
+ACC-00879,Mid-market,32200.0,At risk,False,3608.0,107.0,Automate
+ACC-00695,Enterprise,126800.0,Healthy,False,2639.0,1055.0,Automate
+ACC-00704,Enterprise,126800.0,Healthy,False,2639.0,1055.0,Automate
+ACC-00082,Enterprise,125900.0,Healthy,False,2620.0,1048.0,Automate
+ACC-00691,Enterprise,125400.0,Healthy,False,2609.0,1044.0,Automate
+ACC-00564,Mid-market,72000.0,Watch,False,3055.0,560.0,Automate
+ACC-01049,Mid-market,71500.0,Watch,False,3033.0,556.0,Automate
+ACC-00848,Mid-market,30900.0,At risk,False,3462.0,102.0,Automate
+ACC-00079,Enterprise,122300.0,Healthy,False,2545.0,1018.0,Automate
+ACC-00132,Enterprise,122300.0,Healthy,False,2545.0,1018.0,Automate
+ACC-01095,Enterprise,122300.0,Healthy,False,2545.0,1018.0,Automate
+ACC-00208,Mid-market,69800.0,Watch,False,2961.0,543.0,Automate
+ACC-00371,Enterprise,119300.0,Healthy,False,2483.0,993.0,Automate
+ACC-00999,Mid-market,68400.0,Watch,False,2902.0,532.0,Automate
+ACC-00065,Enterprise,116900.0,Healthy,False,2433.0,973.0,Automate
+ACC-00350,Mid-market,29400.0,At risk,False,3294.0,97.0,Automate
+ACC-00924,Mid-market,67500.0,Watch,False,2864.0,525.0,Automate
+ACC-01349,Mid-market,116300.0,Healthy,False,2420.0,968.0,Automate
+ACC-00728,Enterprise,116200.0,Healthy,False,2418.0,967.0,Automate
+ACC-00255,Enterprise,115800.0,Healthy,False,2410.0,964.0,Automate
+ACC-01263,Mid-market,29200.0,At risk,False,3272.0,97.0,Automate
+ACC-01048,Mid-market,29100.0,At risk,False,3261.0,96.0,Automate
+ACC-00346,Mid-market,66700.0,Watch,False,2830.0,519.0,Automate
+ACC-01042,Enterprise,66600.0,Watch,False,2825.0,518.0,Automate
+ACC-00739,Mid-market,66400.0,Watch,False,2817.0,516.0,Automate
+ACC-00556,Enterprise,112800.0,Healthy,False,2347.0,939.0,Automate
+ACC-01297,Mid-market,65400.0,Watch,False,2775.0,508.0,Automate
+ACC-01131,Mid-market,64900.0,Watch,False,2753.0,505.0,Automate
+ACC-00453,Mid-market,64700.0,Watch,False,2745.0,503.0,Automate
+ACC-00991,Enterprise,110800.0,Healthy,False,2306.0,922.0,Automate
+ACC-00217,Mid-market,27900.0,At risk,False,3126.0,92.0,Automate
+ACC-00198,Mid-market,110200.0,Healthy,False,2293.0,917.0,Automate
+ACC-00209,Mid-market,52900.0,Healthy,True,1101.0,2009.0,Automate
+ACC-00313,Mid-market,26900.0,At risk,False,3014.0,89.0,Automate
+ACC-01206,Mid-market,61300.0,Watch,False,2601.0,477.0,Automate
+ACC-00103,Enterprise,105600.0,Healthy,False,2197.0,879.0,Automate
+ACC-00479,Enterprise,105500.0,Healthy,False,2195.0,878.0,Automate
+ACC-00414,Enterprise,104900.0,Healthy,False,2183.0,873.0,Automate
+ACC-00272,Enterprise,102800.0,Healthy,False,2139.0,856.0,Automate
+ACC-00735,Enterprise,59500.0,Watch,False,2524.0,463.0,Automate
+ACC-01073,Mid-market,102500.0,Healthy,False,2133.0,853.0,Automate
+ACC-00703,Mid-market,59300.0,Watch,False,2516.0,461.0,Automate
+ACC-00769,Mid-market,25800.0,At risk,False,2891.0,85.0,Automate
+ACC-00668,Enterprise,102000.0,Healthy,False,2123.0,849.0,Automate
+ACC-00638,Enterprise,101700.0,Healthy,False,2116.0,846.0,Automate
+ACC-00340,Enterprise,100300.0,Healthy,False,2087.0,835.0,Automate
+ACC-00189,Mid-market,25300.0,At risk,False,2835.0,84.0,Automate
+ACC-00027,Mid-market,57700.0,Watch,False,2448.0,449.0,Automate
+ACC-01229,Mid-market,99100.0,Healthy,False,2062.0,825.0,Automate
+ACC-00732,Mid-market,57500.0,Watch,False,2439.0,447.0,Automate
+ACC-00776,Enterprise,98100.0,Healthy,False,2041.0,816.0,Automate
+ACC-00043,Enterprise,97300.0,Healthy,False,2025.0,810.0,Automate
+ACC-00450,Mid-market,24500.0,At risk,False,2745.0,81.0,Automate
+ACC-00213,Mid-market,48000.0,Healthy,True,999.0,1823.0,Automate
+ACC-00644,Mid-market,55800.0,Watch,False,2367.0,434.0,Automate
+ACC-00059,Enterprise,95500.0,Healthy,False,1987.0,795.0,Automate
+ACC-01308,Mid-market,46800.0,Healthy,True,974.0,1777.0,Automate
+ACC-00159,Mid-market,46600.0,Healthy,True,970.0,1770.0,Automate
+ACC-00946,Mid-market,93600.0,Healthy,False,1948.0,779.0,Automate
+ACC-00988,Mid-market,23400.0,At risk,False,2622.0,78.0,Automate
+ACC-00278,Mid-market,53700.0,Watch,False,2278.0,418.0,Automate
+ACC-00326,Mid-market,53500.0,Watch,False,2270.0,416.0,Automate
+ACC-00861,Enterprise,91400.0,Healthy,False,1902.0,761.0,Automate
+ACC-00629,Enterprise,90500.0,Healthy,False,1883.0,753.0,Automate
+ACC-00958,Mid-market,90500.0,Healthy,False,1883.0,753.0,Automate
+ACC-00377,Enterprise,90000.0,Healthy,False,1873.0,749.0,Automate
+ACC-00395,Mid-market,22700.0,At risk,False,2543.0,75.0,Automate
+ACC-00341,Mid-market,22700.0,At risk,False,2543.0,75.0,Automate
+ACC-00015,Enterprise,89600.0,Healthy,False,1865.0,746.0,Automate
+ACC-01089,Enterprise,89600.0,Healthy,False,1865.0,746.0,Automate
+ACC-00153,Mid-market,88900.0,Healthy,False,1850.0,740.0,Automate
+ACC-00068,Mid-market,87800.0,Healthy,False,1827.0,731.0,Automate
+ACC-01016,Mid-market,22100.0,At risk,False,2476.0,73.0,Automate
+ACC-00914,Mid-market,50200.0,Watch,False,2130.0,390.0,Automate
+ACC-01282,Mid-market,86200.0,Healthy,False,1794.0,717.0,Automate
+ACC-01125,Enterprise,86200.0,Healthy,False,1794.0,717.0,Automate
+ACC-01002,Mid-market,21500.0,At risk,False,2409.0,71.0,Automate
+ACC-00955,Mid-market,49300.0,Watch,False,2092.0,383.0,Automate
+ACC-01311,Mid-market,84100.0,Healthy,False,1750.0,700.0,Automate
+ACC-01066,Enterprise,83200.0,Healthy,False,1731.0,692.0,Automate
+ACC-00546,Mid-market,83200.0,Healthy,False,1731.0,692.0,Automate
+ACC-01152,Mid-market,48200.0,Watch,False,2045.0,375.0,Automate
+ACC-01141,Mid-market,47900.0,Watch,False,2032.0,372.0,Automate
+ACC-00166,Mid-market,47800.0,Watch,False,2028.0,372.0,Automate
+ACC-01120,Enterprise,82200.0,Healthy,False,1711.0,684.0,Automate
+ACC-00147,Mid-market,82200.0,Healthy,False,1711.0,684.0,Automate
+ACC-00713,Mid-market,20700.0,At risk,False,2319.0,69.0,Automate
+ACC-00235,Mid-market,20700.0,At risk,False,2319.0,69.0,Automate
+ACC-00354,Mid-market,47400.0,Watch,False,2011.0,369.0,Automate
+ACC-00869,Mid-market,47400.0,Watch,False,2011.0,369.0,Automate
+ACC-00461,Mid-market,81400.0,Healthy,False,1694.0,677.0,Automate
+ACC-00823,Mid-market,47200.0,Watch,False,2002.0,367.0,Automate
+ACC-00682,Mid-market,81300.0,Healthy,False,1692.0,677.0,Automate
+ACC-00101,Mid-market,46400.0,Watch,False,1968.0,361.0,Automate
+ACC-00951,Mid-market,79800.0,Healthy,False,1661.0,664.0,Automate
+ACC-00117,Mid-market,45900.0,Watch,False,1947.0,357.0,Automate
+ACC-00225,Enterprise,79000.0,Healthy,False,1644.0,657.0,Automate
+ACC-01197,Mid-market,78300.0,Healthy,False,1629.0,652.0,Automate
+ACC-00939,Mid-market,45400.0,Watch,False,1926.0,353.0,Automate
+ACC-00281,Mid-market,77900.0,Healthy,False,1621.0,648.0,Automate
+ACC-00093,Mid-market,45000.0,Watch,False,1909.0,350.0,Automate
+ACC-01356,Mid-market,44900.0,Watch,False,1905.0,349.0,Automate
+ACC-00016,Mid-market,38300.0,Healthy,True,797.0,1454.0,Automate
+ACC-00666,Mid-market,19500.0,At risk,False,2185.0,65.0,Automate
+ACC-00403,Mid-market,44800.0,Watch,False,1901.0,348.0,Automate
+ACC-00409,Enterprise,77000.0,Healthy,False,1602.0,641.0,Automate
+ACC-01264,Mid-market,44600.0,Watch,False,1892.0,347.0,Automate
+ACC-00755,Mid-market,44200.0,Watch,False,1875.0,344.0,Automate
+ACC-01219,Mid-market,44200.0,Watch,False,1875.0,344.0,Automate
+ACC-00274,Mid-market,44100.0,Watch,False,1871.0,343.0,Automate
+ACC-00022,Mid-market,75600.0,Healthy,False,1573.0,629.0,Automate
+ACC-00566,Mid-market,43800.0,Watch,False,1858.0,341.0,Automate
+ACC-00029,Enterprise,75100.0,Healthy,False,1563.0,625.0,Automate
+ACC-00391,Mid-market,37200.0,Healthy,True,774.0,1413.0,Automate
+ACC-01266,Enterprise,74800.0,Healthy,False,1557.0,623.0,Automate
+ACC-00737,Mid-market,43300.0,Watch,False,1837.0,337.0,Automate
+ACC-00044,Mid-market,43100.0,Watch,False,1828.0,335.0,Automate
+ACC-00220,Mid-market,42900.0,Watch,False,1820.0,334.0,Automate
+ACC-00337,Mid-market,73800.0,Healthy,False,1536.0,614.0,Automate
+ACC-00878,Mid-market,73700.0,Healthy,False,1534.0,613.0,Automate
+ACC-01367,Mid-market,72900.0,Healthy,False,1517.0,607.0,Automate
+ACC-01024,Mid-market,41900.0,Watch,False,1778.0,326.0,Automate
+ACC-01331,Enterprise,71900.0,Healthy,False,1496.0,598.0,Automate
+ACC-00650,Mid-market,41700.0,Watch,False,1769.0,324.0,Automate
+ACC-00827,Mid-market,41500.0,Watch,False,1761.0,323.0,Automate
+ACC-01202,Mid-market,41400.0,Watch,False,1756.0,322.0,Automate
+ACC-00913,Mid-market,71200.0,Healthy,False,1482.0,593.0,Automate
+ACC-00048,Mid-market,41200.0,Watch,False,1748.0,320.0,Automate
+ACC-01372,Mid-market,70500.0,Healthy,False,1467.0,587.0,Automate
+ACC-00743,Mid-market,40800.0,Watch,False,1731.0,317.0,Automate
+ACC-00178,Mid-market,34700.0,Healthy,True,722.0,1318.0,Automate
+ACC-00369,Mid-market,69800.0,Healthy,False,1452.0,581.0,Automate
+ACC-00794,Mid-market,40300.0,Watch,False,1710.0,313.0,Automate
+ACC-00543,Enterprise,69300.0,Healthy,False,1442.0,577.0,Automate
+ACC-00646,Mid-market,68700.0,Healthy,False,1430.0,572.0,Automate
+ACC-00917,Mid-market,67900.0,Healthy,False,1413.0,565.0,Automate
+ACC-01167,Mid-market,67900.0,Healthy,False,1413.0,565.0,Automate
+ACC-00866,Mid-market,39300.0,Watch,False,1667.0,306.0,Automate
+ACC-00218,Mid-market,67700.0,Healthy,False,1409.0,563.0,Automate
+ACC-00185,Mid-market,39000.0,Watch,False,1655.0,303.0,Automate
+ACC-01191,Enterprise,67000.0,Healthy,False,1394.0,558.0,Automate
+ACC-01081,Mid-market,16800.0,At risk,False,1882.0,56.0,Automate
+ACC-00205,Enterprise,66400.0,Healthy,False,1382.0,553.0,Automate
+ACC-00750,Enterprise,66400.0,Healthy,False,1382.0,553.0,Automate
+ACC-00184,Mid-market,32900.0,Healthy,True,685.0,1249.0,Automate
+ACC-00521,Mid-market,38500.0,Watch,False,1633.0,299.0,Automate
+ACC-01252,Mid-market,38400.0,Watch,False,1629.0,299.0,Automate
+ACC-01205,Mid-market,38300.0,Watch,False,1625.0,298.0,Automate
+ACC-00315,Mid-market,65900.0,Healthy,False,1371.0,548.0,Automate
+ACC-00765,Mid-market,65700.0,Healthy,False,1367.0,547.0,Automate
+ACC-00549,Enterprise,65600.0,Healthy,False,1365.0,546.0,Automate
+ACC-00270,Mid-market,37900.0,Watch,False,1608.0,295.0,Automate
+ACC-01277,Mid-market,37900.0,Watch,False,1608.0,295.0,Automate
+ACC-01290,Mid-market,65300.0,Healthy,False,1359.0,543.0,Automate
+ACC-01056,Mid-market,37800.0,Watch,False,1604.0,294.0,Automate
+ACC-00528,Enterprise,64900.0,Healthy,False,1351.0,540.0,Automate
+ACC-00574,Enterprise,64700.0,Healthy,False,1346.0,538.0,Automate
+ACC-00386,Mid-market,37200.0,Watch,False,1578.0,289.0,Automate
+ACC-00041,Mid-market,63600.0,Healthy,False,1323.0,529.0,Automate
+ACC-00488,Mid-market,63300.0,Healthy,False,1317.0,527.0,Automate
+ACC-00075,Mid-market,62700.0,Healthy,False,1305.0,522.0,Automate
+ACC-00222,Mid-market,15800.0,At risk,False,1770.0,52.0,Automate
+ACC-00190,Mid-market,62500.0,Healthy,False,1301.0,520.0,Automate
+ACC-01390,Mid-market,36100.0,Watch,False,1532.0,281.0,Automate
+ACC-00584,Mid-market,35800.0,Watch,False,1519.0,278.0,Automate
+ACC-01348,Mid-market,35700.0,Watch,False,1515.0,278.0,Automate
+ACC-00365,Mid-market,61500.0,Healthy,False,1280.0,512.0,Automate
+ACC-01198,Mid-market,61100.0,Healthy,False,1271.0,508.0,Automate
+ACC-01344,Mid-market,60900.0,Healthy,False,1267.0,507.0,Automate
+ACC-00063,Mid-market,30000.0,Healthy,True,624.0,1139.0,Automate
+ACC-00007,Mid-market,29900.0,Healthy,True,622.0,1135.0,Automate
+ACC-00308,Mid-market,35000.0,Watch,False,1485.0,272.0,Automate
+ACC-00393,Mid-market,60200.0,Healthy,False,1253.0,501.0,Automate
+ACC-00663,Mid-market,34900.0,Watch,False,1481.0,271.0,Automate
+ACC-00116,Mid-market,59900.0,Healthy,False,1246.0,499.0,Automate
+ACC-00219,Mid-market,59500.0,Healthy,False,1238.0,495.0,Automate
+ACC-00761,Mid-market,34500.0,Watch,False,1464.0,268.0,Automate
+ACC-00773,Enterprise,59400.0,Healthy,False,1236.0,494.0,Automate
+ACC-00577,Mid-market,34300.0,Watch,False,1455.0,267.0,Automate
+ACC-00698,Mid-market,59100.0,Healthy,False,1230.0,492.0,Automate
+ACC-00376,Mid-market,14900.0,At risk,False,1670.0,49.0,Automate
+ACC-00622,Mid-market,14900.0,At risk,False,1670.0,49.0,Automate
+ACC-00560,Mid-market,59000.0,Healthy,False,1228.0,491.0,Automate
+ACC-00766,Mid-market,58900.0,Healthy,False,1226.0,490.0,Automate
+ACC-00163,Enterprise,58800.0,Healthy,False,1224.0,489.0,Automate
+ACC-00375,Mid-market,58300.0,Healthy,False,1213.0,485.0,Automate
+ACC-01203,Mid-market,57500.0,Healthy,False,1197.0,479.0,Automate
+ACC-01398,Mid-market,33300.0,Watch,False,1413.0,259.0,Automate
+ACC-01121,Mid-market,57200.0,Healthy,False,1190.0,476.0,Automate
+ACC-00458,Mid-market,56900.0,Healthy,False,1184.0,474.0,Automate
+ACC-00952,Mid-market,28000.0,Healthy,True,583.0,1063.0,Automate
+ACC-01075,Mid-market,56200.0,Healthy,False,1169.0,468.0,Automate
+ACC-01226,Mid-market,32600.0,Watch,False,1383.0,253.0,Automate
+ACC-01323,Mid-market,55700.0,Healthy,False,1159.0,464.0,Automate
+ACC-01230,Enterprise,32200.0,Watch,False,1366.0,250.0,Automate
+ACC-00283,Mid-market,55300.0,Healthy,False,1151.0,460.0,Automate
+ACC-00886,Mid-market,27400.0,Healthy,True,570.0,1041.0,Automate
+ACC-00588,Mid-market,54900.0,Healthy,False,1142.0,457.0,Automate
+ACC-00922,Mid-market,54800.0,Healthy,False,1140.0,456.0,Automate
+ACC-00026,Mid-market,31600.0,Watch,False,1341.0,246.0,Automate
+ACC-00594,Mid-market,31400.0,Watch,False,1332.0,244.0,Automate
+ACC-00873,Mid-market,53600.0,Healthy,False,1115.0,446.0,Automate
+ACC-01310,Mid-market,53400.0,Healthy,False,1111.0,444.0,Automate
+ACC-00433,Mid-market,30900.0,Watch,False,1311.0,240.0,Automate
+ACC-00786,Mid-market,30600.0,Watch,False,1298.0,238.0,Automate
+ACC-01115,Mid-market,52700.0,Healthy,False,1097.0,439.0,Automate
+ACC-01031,Mid-market,52500.0,Healthy,False,1092.0,437.0,Automate
+ACC-01211,Mid-market,26000.0,Healthy,True,541.0,987.0,Automate
+ACC-00203,Mid-market,52400.0,Healthy,False,1090.0,436.0,Automate
+ACC-00273,Enterprise,52200.0,Healthy,False,1086.0,434.0,Automate
+ACC-00020,Mid-market,30100.0,Watch,False,1277.0,234.0,Automate
+ACC-01378,Mid-market,25700.0,Healthy,True,535.0,976.0,Automate
+ACC-00545,Mid-market,30000.0,Watch,False,1273.0,233.0,Automate
+ACC-00573,Mid-market,51500.0,Healthy,False,1072.0,429.0,Automate
+ACC-01394,Mid-market,29300.0,Watch,False,1243.0,228.0,Automate
+ACC-00535,Mid-market,50400.0,Healthy,False,1049.0,419.0,Automate
+ACC-00770,Mid-market,29200.0,Watch,False,1239.0,227.0,Automate
+ACC-01319,Mid-market,29200.0,Watch,False,1239.0,227.0,Automate
+ACC-00279,Mid-market,50100.0,Healthy,False,1043.0,417.0,Automate
+ACC-00539,Mid-market,49600.0,Healthy,False,1032.0,413.0,Automate
+ACC-00720,Mid-market,28600.0,Watch,False,1213.0,222.0,Automate
+ACC-00837,Mid-market,49100.0,Healthy,False,1022.0,409.0,Automate
+ACC-00748,Mid-market,48800.0,Healthy,False,1015.0,406.0,Automate
+ACC-01119,Mid-market,12300.0,At risk,False,1378.0,41.0,Automate
+ACC-01041,Mid-market,28100.0,Watch,False,1192.0,218.0,Automate
+ACC-00558,Mid-market,27900.0,Watch,False,1184.0,217.0,Automate
+ACC-01190,Mid-market,48000.0,Healthy,False,999.0,399.0,Automate
+ACC-01373,Mid-market,47800.0,Healthy,False,995.0,398.0,Automate
+ACC-01317,Mid-market,47600.0,Healthy,False,991.0,396.0,Automate
+ACC-00780,Mid-market,47400.0,Healthy,False,986.0,394.0,Automate
+ACC-00201,Mid-market,47300.0,Healthy,False,984.0,394.0,Automate
+ACC-01100,Mid-market,47200.0,Healthy,False,982.0,393.0,Automate
+ACC-00524,Mid-market,47100.0,Healthy,False,980.0,392.0,Automate
+ACC-01313,Mid-market,27300.0,Watch,False,1158.0,212.0,Automate
+ACC-00243,Enterprise,46800.0,Healthy,False,974.0,389.0,Automate
+ACC-00685,Enterprise,46700.0,Healthy,False,972.0,389.0,Automate
+ACC-00151,Mid-market,27100.0,Watch,False,1150.0,211.0,Automate
+ACC-01083,Mid-market,46600.0,Healthy,False,970.0,388.0,Automate
+ACC-00862,Mid-market,46500.0,Healthy,False,968.0,387.0,Automate
+ACC-00234,Mid-market,46200.0,Healthy,False,961.0,384.0,Automate
+ACC-01117,Mid-market,26800.0,Watch,False,1137.0,208.0,Automate
+ACC-00875,Mid-market,26600.0,Watch,False,1128.0,207.0,Automate
+ACC-00309,Mid-market,45800.0,Healthy,False,953.0,381.0,Automate
+ACC-00282,Mid-market,45600.0,Healthy,False,949.0,380.0,Automate
+ACC-01180,Mid-market,45500.0,Healthy,False,947.0,379.0,Automate
+ACC-00277,Mid-market,45400.0,Healthy,False,945.0,378.0,Automate
+ACC-00266,Mid-market,45300.0,Healthy,False,943.0,377.0,Automate
+ACC-00645,Mid-market,22300.0,Healthy,True,464.0,847.0,Automate
+ACC-00709,Mid-market,26000.0,Watch,False,1103.0,202.0,Automate
+ACC-00129,Mid-market,25900.0,Watch,False,1099.0,201.0,Automate
+ACC-01076,Mid-market,44300.0,Healthy,False,922.0,369.0,Automate
+ACC-00778,Mid-market,44300.0,Healthy,False,922.0,369.0,Automate
+ACC-00430,Mid-market,44000.0,Healthy,False,916.0,366.0,Automate
+ACC-00155,Mid-market,43800.0,Healthy,False,911.0,365.0,Automate
+ACC-01204,Mid-market,43700.0,Healthy,False,909.0,364.0,Automate
+ACC-00604,Mid-market,43700.0,Healthy,False,909.0,364.0,Automate
+ACC-01352,Mid-market,25300.0,Watch,False,1073.0,197.0,Automate
+ACC-00734,Mid-market,25200.0,Watch,False,1069.0,196.0,Automate
+ACC-01116,Mid-market,25100.0,Watch,False,1065.0,195.0,Automate
+ACC-00849,Mid-market,42800.0,Healthy,False,891.0,356.0,Automate
+ACC-00660,Mid-market,24800.0,Watch,False,1052.0,193.0,Automate
+ACC-00056,Mid-market,42700.0,Healthy,False,889.0,355.0,Automate
+ACC-01079,Mid-market,42600.0,Healthy,False,886.0,355.0,Automate
+ACC-00008,Mid-market,42500.0,Healthy,False,884.0,354.0,Automate
+ACC-00228,Mid-market,42400.0,Healthy,False,882.0,353.0,Automate
+ACC-01147,Mid-market,42100.0,Healthy,False,876.0,350.0,Automate
+ACC-01155,Mid-market,42100.0,Healthy,False,876.0,350.0,Automate
+ACC-00820,Mid-market,41900.0,Healthy,False,872.0,349.0,Automate
+ACC-00920,Mid-market,41600.0,Healthy,False,866.0,346.0,Automate
+ACC-00018,Mid-market,41500.0,Healthy,False,864.0,345.0,Automate
+ACC-01237,Mid-market,41400.0,Healthy,False,862.0,345.0,Automate
+ACC-00062,Mid-market,41400.0,Healthy,False,862.0,345.0,Automate
+ACC-00679,Mid-market,20500.0,Healthy,True,427.0,779.0,Automate
+ACC-00969,Mid-market,24000.0,Watch,False,1018.0,187.0,Automate
+ACC-00330,Mid-market,20400.0,Healthy,True,425.0,775.0,Automate
+ACC-00756,Mid-market,41100.0,Healthy,False,855.0,342.0,Automate
+ACC-01030,Mid-market,41100.0,Healthy,False,855.0,342.0,Automate
+ACC-00300,Mid-market,20200.0,Healthy,True,420.0,767.0,Automate
+ACC-00002,Mid-market,40700.0,Healthy,False,847.0,339.0,Automate
+ACC-00557,Mid-market,23500.0,Watch,False,997.0,183.0,Automate
+ACC-00069,Mid-market,40000.0,Healthy,False,832.0,333.0,Automate
+ACC-00911,Mid-market,39900.0,Healthy,False,830.0,332.0,Automate
+ACC-01286,Mid-market,39800.0,Healthy,False,828.0,331.0,Automate
+ACC-01334,Mid-market,39700.0,Healthy,False,826.0,330.0,Automate
+ACC-00599,Mid-market,39700.0,Healthy,False,826.0,330.0,Automate
+ACC-01013,Mid-market,22900.0,Watch,False,972.0,178.0,Automate
+ACC-00929,Mid-market,39400.0,Healthy,False,820.0,328.0,Automate
+ACC-00669,Mid-market,39300.0,Healthy,False,818.0,327.0,Automate
+ACC-01315,Mid-market,39200.0,Healthy,False,816.0,326.0,Automate
+ACC-00061,Mid-market,22700.0,Watch,False,963.0,176.0,Automate
+ACC-00336,Mid-market,39000.0,Healthy,False,812.0,325.0,Automate
+ACC-01351,Mid-market,38900.0,Healthy,False,809.0,324.0,Automate
+ACC-00351,Mid-market,38900.0,Healthy,False,809.0,324.0,Automate
+ACC-00483,Mid-market,38400.0,Healthy,False,799.0,320.0,Automate
+ACC-01040,Mid-market,22200.0,Watch,False,942.0,173.0,Automate
+ACC-01150,Mid-market,38200.0,Healthy,False,795.0,318.0,Automate
+ACC-01011,Mid-market,38100.0,Healthy,False,793.0,317.0,Automate
+ACC-00242,Mid-market,38000.0,Healthy,False,791.0,316.0,Automate
+ACC-01285,Mid-market,22000.0,Watch,False,933.0,171.0,Automate
+ACC-00692,Mid-market,37800.0,Healthy,False,787.0,315.0,Automate
+ACC-00251,Mid-market,37600.0,Healthy,False,782.0,313.0,Automate
+ACC-01188,Mid-market,37400.0,Healthy,False,778.0,311.0,Automate
+ACC-00936,Mid-market,21700.0,Watch,False,921.0,169.0,Automate
+ACC-00057,Mid-market,18500.0,Healthy,True,385.0,703.0,Automate
+ACC-00352,Mid-market,37300.0,Healthy,False,776.0,310.0,Automate
+ACC-00099,Mid-market,21000.0,Watch,False,891.0,163.0,Automate
+ACC-01129,Mid-market,36100.0,Healthy,False,751.0,300.0,Automate
+ACC-00651,Mid-market,35900.0,Healthy,False,747.0,299.0,Automate
+ACC-00797,Mid-market,35700.0,Healthy,False,743.0,297.0,Automate
+ACC-00583,Mid-market,35400.0,Healthy,False,737.0,295.0,Automate
+ACC-00307,Mid-market,35400.0,Healthy,False,737.0,295.0,Automate
+ACC-00596,Mid-market,35100.0,Healthy,False,730.0,292.0,Automate
+ACC-00186,Mid-market,35100.0,Healthy,False,730.0,292.0,Automate
+ACC-01258,Mid-market,34900.0,Healthy,False,726.0,290.0,Automate
+ACC-00771,Mid-market,34800.0,Healthy,False,724.0,290.0,Automate
+ACC-01132,Mid-market,34800.0,Healthy,False,724.0,290.0,Automate
+ACC-01388,Mid-market,34700.0,Healthy,False,722.0,289.0,Automate
+ACC-00087,Mid-market,34000.0,Healthy,False,708.0,283.0,Automate
+ACC-01368,Mid-market,19700.0,Watch,False,836.0,153.0,Automate
+ACC-01291,Mid-market,19700.0,Watch,False,836.0,153.0,Automate
+ACC-00844,Mid-market,33900.0,Healthy,False,705.0,282.0,Automate
+ACC-00492,Mid-market,33800.0,Healthy,False,703.0,281.0,Automate
+ACC-00207,Mid-market,33700.0,Healthy,False,701.0,280.0,Automate
+ACC-01250,Mid-market,33500.0,Healthy,False,697.0,279.0,Automate
+ACC-00214,Mid-market,33500.0,Healthy,False,697.0,279.0,Automate
+ACC-01037,Mid-market,19400.0,Watch,False,823.0,151.0,Automate
+ACC-01322,Mid-market,32900.0,Healthy,False,685.0,274.0,Automate
+ACC-00941,Mid-market,32500.0,Healthy,False,676.0,270.0,Automate
+ACC-00551,Mid-market,18700.0,Watch,False,793.0,145.0,Automate
+ACC-01220,Mid-market,32100.0,Healthy,False,668.0,267.0,Automate
+ACC-00530,Mid-market,18600.0,Watch,False,789.0,145.0,Automate
+ACC-00445,Mid-market,32000.0,Healthy,False,666.0,266.0,Automate
+ACC-00275,Mid-market,31800.0,Healthy,False,662.0,265.0,Automate
+ACC-01218,Mid-market,31700.0,Healthy,False,660.0,264.0,Automate
+ACC-00711,Mid-market,31400.0,Healthy,False,653.0,261.0,Automate
+ACC-00675,Mid-market,31300.0,Healthy,False,651.0,260.0,Automate
+ACC-00003,Mid-market,30900.0,Healthy,False,643.0,257.0,Automate
+ACC-01207,Mid-market,7800.0,At risk,False,874.0,26.0,Automate
+ACC-00259,Mid-market,17800.0,Watch,False,755.0,138.0,Automate
+ACC-01194,Mid-market,30500.0,Healthy,False,635.0,254.0,Automate
+ACC-00442,Mid-market,30300.0,Healthy,False,631.0,252.0,Automate
+ACC-00078,Mid-market,30300.0,Healthy,False,631.0,252.0,Automate
+ACC-00555,Mid-market,30100.0,Healthy,False,626.0,251.0,Automate
+ACC-01224,Mid-market,29900.0,Healthy,False,622.0,249.0,Automate
+ACC-00731,Mid-market,29900.0,Healthy,False,622.0,249.0,Automate
+ACC-01295,Mid-market,29500.0,Healthy,False,614.0,246.0,Automate
+ACC-00230,Mid-market,29400.0,Healthy,False,612.0,245.0,Automate
+ACC-00520,Mid-market,29300.0,Healthy,False,610.0,244.0,Automate
+ACC-01063,Mid-market,14500.0,Healthy,True,302.0,551.0,Automate
+ACC-00343,Mid-market,28900.0,Healthy,False,601.0,241.0,Automate
+ACC-00783,Mid-market,28800.0,Healthy,False,599.0,240.0,Automate
+ACC-01050,Mid-market,28800.0,Healthy,False,599.0,240.0,Automate
+ACC-01053,Mid-market,28800.0,Healthy,False,599.0,240.0,Automate
+ACC-00616,Mid-market,28000.0,Healthy,False,583.0,233.0,Automate
+ACC-00768,Mid-market,27800.0,Healthy,False,578.0,231.0,Automate
+ACC-00738,Mid-market,27700.0,Healthy,False,576.0,231.0,Automate
+ACC-01337,Mid-market,27600.0,Healthy,False,574.0,230.0,Automate
+ACC-00171,Mid-market,27100.0,Healthy,False,564.0,226.0,Automate
+ACC-01172,Mid-market,27100.0,Healthy,False,564.0,226.0,Automate
+ACC-01098,Mid-market,27000.0,Healthy,False,562.0,225.0,Automate
+ACC-01057,Mid-market,27000.0,Healthy,False,562.0,225.0,Automate
+ACC-01340,Mid-market,26300.0,Healthy,False,547.0,219.0,Automate
+ACC-00804,Mid-market,26100.0,Healthy,False,543.0,217.0,Automate
+ACC-00509,Mid-market,25800.0,Healthy,False,537.0,215.0,Automate
+ACC-00605,Mid-market,25700.0,Healthy,False,535.0,214.0,Automate
+ACC-00752,Mid-market,25700.0,Healthy,False,535.0,214.0,Automate
+ACC-00019,Mid-market,25500.0,Healthy,False,531.0,212.0,Automate
+ACC-01245,Mid-market,25100.0,Healthy,False,522.0,209.0,Automate
+ACC-00394,Mid-market,24800.0,Healthy,False,516.0,206.0,Automate
+ACC-00109,Mid-market,24800.0,Healthy,False,516.0,206.0,Automate
+ACC-00759,Mid-market,23400.0,Healthy,False,487.0,195.0,Automate
+ACC-00013,Mid-market,23300.0,Healthy,False,485.0,194.0,Automate
+ACC-00710,Mid-market,23300.0,Healthy,False,485.0,194.0,Automate
+ACC-00665,Mid-market,23200.0,Healthy,False,483.0,193.0,Automate
+ACC-00089,Mid-market,23100.0,Healthy,False,481.0,192.0,Automate
+ACC-01114,Mid-market,23100.0,Healthy,False,481.0,192.0,Automate
+ACC-01124,Mid-market,13400.0,Watch,False,568.0,104.0,Automate
+ACC-00641,Mid-market,22900.0,Healthy,False,477.0,191.0,Automate
+ACC-00314,Mid-market,22500.0,Healthy,False,468.0,187.0,Automate
+ACC-01158,Mid-market,21900.0,Healthy,False,456.0,182.0,Automate
+ACC-01038,Mid-market,21800.0,Healthy,False,454.0,181.0,Automate
+ACC-00216,Mid-market,21400.0,Healthy,False,445.0,178.0,Automate
+ACC-00500,Mid-market,12100.0,Watch,False,513.0,94.0,Automate
+ACC-00534,Mid-market,20100.0,Healthy,False,418.0,167.0,Automate
+ACC-00531,Mid-market,20000.0,Healthy,False,416.0,166.0,Automate
+ACC-00238,Mid-market,19800.0,Healthy,False,412.0,165.0,Automate
+ACC-00482,Mid-market,19700.0,Healthy,False,410.0,164.0,Automate
+ACC-01296,Mid-market,19600.0,Healthy,False,408.0,163.0,Automate
+ACC-00536,Mid-market,19500.0,Healthy,False,406.0,162.0,Automate
+ACC-01221,Mid-market,18900.0,Healthy,False,393.0,157.0,Automate
+ACC-00749,Mid-market,18800.0,Healthy,False,391.0,156.0,Automate
+ACC-00236,Mid-market,18100.0,Healthy,False,377.0,151.0,Automate
+ACC-00162,Mid-market,10300.0,Watch,False,437.0,80.0,Automate
+ACC-00050,Mid-market,17600.0,Healthy,False,366.0,146.0,Automate
+ACC-01243,Mid-market,17200.0,Healthy,False,358.0,143.0,Automate
+ACC-00240,Mid-market,16600.0,Healthy,False,345.0,138.0,Automate
+ACC-00943,Mid-market,16300.0,Healthy,False,339.0,136.0,Automate
+ACC-01142,Mid-market,16000.0,Healthy,False,333.0,133.0,Automate
+ACC-01173,Mid-market,15100.0,Healthy,False,314.0,126.0,Automate
+ACC-00194,Mid-market,14100.0,Healthy,False,293.0,117.0,Automate
+ACC-00466,Mid-market,13400.0,Healthy,False,279.0,112.0,Automate
+ACC-00447,Mid-market,13200.0,Healthy,False,275.0,110.0,Automate
+ACC-01047,Mid-market,12800.0,Healthy,False,266.0,107.0,Automate
+ACC-01363,Mid-market,10900.0,Healthy,False,227.0,91.0,Automate
+ACC-01097,Mid-market,10400.0,Healthy,False,216.0,87.0,Automate
+ACC-01302,Mid-market,5300.0,Watch,False,225.0,41.0,Automate

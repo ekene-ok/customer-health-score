@@ -1,0 +1,10 @@
+setting,save_rate,lift_from_call,method,accounts,churned_on_list,expanded_on_list,revenue_in_play,focus_list_gain
+Low,0.2,0.1,Focus list,138,29,23,1045120,
+Low,0.2,0.1,Largest first,138,17,26,906958,0.152
+Low,0.2,0.1,Riskiest first,138,48,4,751243,0.391
+Middle,0.3,0.2,Focus list,138,29,24,1647546,
+Middle,0.3,0.2,Largest first,138,17,26,1442746,0.142
+Middle,0.3,0.2,Riskiest first,138,48,4,1132436,0.455
+High,0.4,0.3,Focus list,138,29,25,2256142,
+High,0.4,0.3,Largest first,138,17,26,1978533,0.14
+High,0.4,0.3,Riskiest first,138,48,4,1513629,0.491
