@@ -11,6 +11,7 @@ A health score tells the customer success team which customers are at risk of le
 - **The risk groups mean what they say:** "At risk" customers left at 35%, "Watch" at 16% and "Healthy" at 6%
 - **Using more than they pay for signals growth:** those customers expanded 71% of the time
 - **A 90% early-warning target needs a partner measure.** The score flags accounts 120 days before renewal. Its "At risk" group is 19% of accounts and holds 48% of those that later left. To flag 90% of them, it would have to flag 77% of all accounts, and only 17% of those would actually leave
+- **Who the team calls matters as much as the score.** If the team can work one account in five, a list that weighs each account's risk of leaving and its room to grow puts about $1.65M of revenue in play. That's 14% more than calling the biggest accounts and 45% more than calling only the riskiest, which misses almost every account that would grow
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/01_churned_arr_in_view_dark.png">
@@ -31,9 +32,18 @@ A health score tells the customer success team which customers are at risk of le
 
 **How to read it:** the grey bars show how many of all accounts get flagged, and the coloured bars how many of the accounts that later left were among them. A target on the coloured bar alone can be hit by flagging almost everyone.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/06_focus_list_dark.png">
+  <img alt="A focus list that weighs risk and room to grow puts $1.65M in play, more than calling the largest or riskiest accounts" src="charts/06_focus_list.png">
+</picture>
+
+**How to read it:** each bar is one way to pick the same 138 accounts. The longer the bar, the more revenue a call could save or grow. The grey lines under each name count how many accounts on that list later left and how many grew.
+
 ## Why it matters
 
 The new score puts an extra $3.09M a year of at-risk revenue in front of the team. If they save 20% to 40% of it (an assumption), that's $0.6M to $1.2M a year kept.
+
+Proving that calls work takes longer than most teams expect. A fair test, with similar accounts left uncalled, needs about 575 accounts in each group, more than four times the team's list. So the team should judge calls on early signs first, such as meetings held and add-ons started, and test its automated outreach on the larger group of accounts nobody calls.
 
 ## Words used here
 
@@ -41,6 +51,7 @@ The new score puts an extra $3.09M a year of at-risk revenue in front of the tea
 - **ARR (annual recurring revenue):** what customers pay per year
 - **CS (customer success):** the team that helps customers succeed and renew
 - **Telemetry:** usage data the software sends back to the company
+- **Expansion:** customers who buy more when they renew
 - **GRR and NRR (gross and net revenue retention):** the share of last year's ARR kept, before and after customers expanded
 
 <details>
@@ -129,6 +140,26 @@ Every signal is read 120 days before renewal, so every flag comes at least 90 da
 
 A target such as "90% of churned accounts flagged 90 days ahead" is easy to hit by flagging nearly everyone, and the CS team would soon ignore the flags. It needs a partner measure: the share of flagged accounts that actually leave, and a cap on how many accounts CS can work. For this book, the honest pairing is the At risk band (catches about half of churned accounts, a third of flagged accounts leave) plus the Watch band for lighter-touch follow-up. The current usage-only score's "at risk" group is large because it rates every account without usage data as neutral, so many accounts tie at the cutoff.
 
+## Who the team should call
+
+From `scripts/focus_list.py`. The team can work 20% of the July to December renewals (138 of 690 accounts). Three ways to pick them:
+
+- **Largest first:** the biggest ARR
+- **Riskiest first:** the lowest health score
+- **Focus list:** each account's expected value of a call, ARR x (chance of churn x save rate + chance of expanding x expansion size x lift from a call). Chances come from January to June renewals: churn by health band, expansion by band and whether the account is over its licence. Expansion size is 27.5% of ARR, the middle of the 15% to 40% used for NRR
+
+Each list is scored on what actually happened: churned ARR on the list times the save rate, plus expanded ARR times expansion size times the lift from a call. The save rate and the lift are not in the data, so they run at three settings:
+
+| Setting | Save rate | Lift from a call | Focus list | Largest first | Riskiest first | Focus list vs largest | Focus list vs riskiest |
+|---|---|---|---|---|---|---|---|
+| Low | 20% | 10% | $1.05M | $0.91M | $0.75M | +15% | +39% |
+| Middle | 30% | 20% | $1.65M | $1.44M | $1.13M | +14% | +45% |
+| High | 40% | 30% | $2.26M | $1.98M | $1.51M | +14% | +49% |
+
+The order holds at every setting. Largest first catches only 17 of the accounts that later left; riskiest first catches 48 of them but only 4 that grew. The focus list's 138 accounts split into 125 to save and 13 to grow (`results/focus_list.csv`); every other account goes to automated in-app and email programs.
+
+**How long a fair test takes.** On the focus list, 21% of accounts churned. Showing that calls cut that to 14.7% (the middle save rate) with a two-sided 5% test and 80% power needs 575 accounts in each group (`results/focus_list_test_size.csv`), more than four times the list. Read calls on leading signs (meetings held, add-ons started, renewal intent) and pool results across halves; run the randomised test on the automated programs, where the groups are large enough.
+
 ## Method
 
 1. **Data:** 1,400 accounts renewing across 2026, with signals captured 120 days before each renewal. The data is synthetic, generated with planted effects (see `scripts/generate_data.py`)
@@ -144,6 +175,7 @@ pip install -r requirements.txt
 python scripts/generate_data.py
 python scripts/run_analysis.py
 python scripts/retention_metrics.py
+python scripts/focus_list.py
 python scripts/make_charts.py
 pytest tests
 ```
@@ -156,7 +188,8 @@ pytest tests
 | `sql/` | Load, flag, signal validation, telemetry gap, expansion signal and the current usage-only score |
 | `scripts/run_analysis.py` | Fits the points, sets bands, runs the held-back test and bootstrap |
 | `scripts/retention_metrics.py` | GRR and NRR by cohort, and the early-warning check |
-| `scripts/make_charts.py` | The five charts |
+| `scripts/focus_list.py` | Who the team should call: the focus list, its comparison and the test size |
+| `scripts/make_charts.py` | The six charts |
 | `results/` | Every table the README quotes |
 | `docs/` | Metric dictionary and signal playbooks |
 | `tests/` | Reproducibility and result checks |
