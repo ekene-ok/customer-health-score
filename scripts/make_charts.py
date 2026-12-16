@@ -73,6 +73,20 @@ def main():
                    names=("All accounts", "Churned"))
     bs.credit(fig, SRC)
     bs.save(fig, OUT / "05_early_warning_tradeoff.png")
+
+    # 6. Which accounts the team should work
+    f = pd.read_csv(RES / "focus_list_comparison.csv").query("setting == 'Middle'").set_index("method")
+    order = ["Focus list", "Largest first", "Riskiest first"]
+    f = f.loc[order]
+    fig, ax = bs.chart(height=3.8, label_in=2.3)
+    bs.titles(fig, "Weighing risk and room to grow puts the most revenue in front of the team",
+              "Revenue a call could move with 138 accounts worked, July to December renewals (middle assumptions)")
+    bs.hbar(ax, order, list(f.revenue_in_play / 1e6), {0}, lambda v: f"${v:.2f}M", C,
+            xmax=f.revenue_in_play.max() / 1e6 * 1.15,
+            sublabels=[f"{r.churned_on_list} leaving, {r.expanded_on_list} growing" for r in f.itertuples()])
+    ax.set_xticks([])
+    bs.credit(fig, SRC)
+    bs.save(fig, OUT / "06_focus_list.png")
     print("charts saved")
 
 
