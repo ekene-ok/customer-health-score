@@ -81,3 +81,13 @@ def test_early_warning_reports_both_rates():
     assert target.share_of_flagged_that_churned < 0.25   # catching 90% means mostly false alarms
     c = pd.read_csv(ROOT / "results" / "retention_by_cohort.csv").set_index("cohort")
     assert (c.nrr >= c.grr).all() and c.loc["All 2026 renewals", "accounts"] == 1400
+
+
+def test_focus_list_beats_both_simple_rules():
+    run("focus_list.py")
+    comp = pd.read_csv(ROOT / "results" / "focus_list_comparison.csv")
+    for _, g in comp.groupby("setting"):
+        best = g.set_index("method").revenue_in_play
+        assert best["Focus list"] > best["Largest first"] > best["Riskiest first"]
+    size = pd.read_csv(ROOT / "results" / "focus_list_test_size.csv").iloc[0]
+    assert size.accounts_per_group > 138
